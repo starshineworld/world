@@ -1,0 +1,25 @@
+# Example SPARQL queries — the consistency oracle.
+# Run with rdflib:  python3 -c "import rdflib,sys; g=rdflib.Graph(); \
+#   g.parse('ontology/schema.ttl'); g.parse('ontology/store.ttl'); \
+#   print([dict(r.asdict()) for r in g.query(open('ontology/queries/examples.rq').read().split('### ')[1].split('\n',1)[1])])"
+# (or paste a single block into any SPARQL tool)
+
+### all-characters
+PREFIX w: <http://world.local/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?name ?file WHERE { ?c a w:Character ; rdfs:label ?name ; w:canonFile ?file . }
+
+### who-is-allied-with-whom
+PREFIX w: <http://world.local/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?a ?b WHERE { ?fa w:alliedWith ?fb . ?fa rdfs:label ?a . ?fb rdfs:label ?b . }
+
+### timeline-order (events before a given event)
+PREFIX w: <http://world.local/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?earlier ?later WHERE { ?e w:occursBefore ?l . ?e rdfs:label ?earlier . ?l rdfs:label ?later . }
+
+### provenance (every canon entity → ratifying proposal)
+PREFIX w: <http://world.local/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?entity ?proposal WHERE { ?e w:introducedBy ?p . ?e rdfs:label ?entity . BIND(STR(?p) AS ?proposal) }

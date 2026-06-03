@@ -1,0 +1,55 @@
+@prefix rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl:  <http://www.w3.org/2002/07/owl#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+@prefix w:    <http://world.local/ontology#> .
+
+# ============================================================
+# World Ontology Schema
+# Domain: an original authored speculative-fiction universe.
+# The ontology is the STRUCTURED projection of canon/ — the
+# consistency oracle. Every instance in store.ttl carries
+# w:introducedBy → the ratifying proposal (provenance).
+# ============================================================
+
+# --- Entity classes ---
+w:Entity     a owl:Class ; rdfs:label "Entity" ; rdfs:comment "Anything in the universe that can be referenced." .
+w:Character  a owl:Class ; rdfs:subClassOf w:Entity ; rdfs:label "Character" .
+w:Faction    a owl:Class ; rdfs:subClassOf w:Entity ; rdfs:label "Faction" ; rdfs:comment "People, institution, order, polity." .
+w:Location   a owl:Class ; rdfs:subClassOf w:Entity ; rdfs:label "Location" .
+w:Event      a owl:Class ; rdfs:subClassOf w:Entity ; rdfs:label "Event" .
+w:Era        a owl:Class ; rdfs:subClassOf w:Entity ; rdfs:label "Era" ; rdfs:comment "A period of the timeline." .
+w:System     a owl:Class ; rdfs:subClassOf w:Entity ; rdfs:label "System" ; rdfs:comment "A world rule-set: magic / tech / economic / social." .
+w:Artifact   a owl:Class ; rdfs:subClassOf w:Entity ; rdfs:label "Artifact" .
+w:Concept    a owl:Class ; rdfs:subClassOf w:Entity ; rdfs:label "Concept" ; rdfs:comment "A coined term (glossary entry)." .
+
+# --- Process classes ---
+w:Proposal   a owl:Class ; rdfs:label "Proposal" ; rdfs:comment "A canon decision in proposals/." .
+w:Verdict    a owl:Class ; rdfs:label "Verdict" .
+
+# --- Verdict individuals ---
+w:CANON  a w:Verdict ; rdfs:label "CANON" .
+w:REJECT a w:Verdict ; rdfs:label "REJECT" .
+w:REVISE a w:Verdict ; rdfs:label "REVISE" .
+w:PARK   a w:Verdict ; rdfs:label "PARK" .
+
+# --- Object properties (relations) ---
+w:introducedBy  a owl:ObjectProperty ; rdfs:domain w:Entity ; rdfs:range w:Proposal ;
+    rdfs:comment "Provenance: which ratified proposal made this entity canon." .
+w:hasVerdict    a owl:ObjectProperty ; rdfs:domain w:Proposal ; rdfs:range w:Verdict .
+w:locatedIn     a owl:ObjectProperty ; rdfs:range w:Location ; rdfs:comment "Character/Faction/Location → Location." .
+w:memberOf      a owl:ObjectProperty ; rdfs:domain w:Character ; rdfs:range w:Faction .
+w:alliedWith    a owl:ObjectProperty ; rdfs:domain w:Faction ; rdfs:range w:Faction .
+w:opposedTo     a owl:ObjectProperty ; rdfs:domain w:Faction ; rdfs:range w:Faction .
+w:relatedTo     a owl:ObjectProperty ; rdfs:domain w:Character ; rdfs:range w:Character .
+w:participatesIn a owl:ObjectProperty ; rdfs:domain w:Character ; rdfs:range w:Event .
+w:occursIn      a owl:ObjectProperty ; rdfs:domain w:Event ; rdfs:range w:Era .
+w:occursBefore  a owl:ObjectProperty ; rdfs:domain w:Event ; rdfs:range w:Event .
+w:occursAfter   a owl:ObjectProperty ; rdfs:domain w:Event ; rdfs:range w:Event .
+w:governedBy    a owl:ObjectProperty ; rdfs:range w:System ; rdfs:comment "Location/Faction → System it obeys." .
+
+# --- Data properties ---
+w:summary   a owl:DatatypeProperty ; rdfs:range xsd:string .
+w:status    a owl:DatatypeProperty ; rdfs:range xsd:string ; rdfs:comment "CANON | PARK | DRAFT." .
+w:updated   a owl:DatatypeProperty ; rdfs:range xsd:date .
+w:canonFile a owl:DatatypeProperty ; rdfs:range xsd:string ; rdfs:comment "Path to the prose source of truth in canon/." .
