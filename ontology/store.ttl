@@ -1,0 +1,50 @@
+@prefix rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+@prefix w:    <http://world.local/ontology#> .
+
+# Instance data — структурная проекция canon/. Засеяно предложением c001.
+
+w:proposal_c001 a w:Proposal ; rdfs:label "c001 — Основание мира" ; w:hasVerdict w:CANON ; w:updated "2026-06-03"^^xsd:date .
+
+# --- Концепты ---
+w:concept_ether a w:Concept ; rdfs:label "Эфир (Звёздное Сияние)" ;
+    w:summary "Всепроникающее физическое поле — основа цивилизации." ;
+    w:canonFile "canon/cosmology/ether-chaos.md" ; w:introducedBy w:proposal_c001 ; w:status "CANON" .
+w:concept_chaos a w:Concept ; rdfs:label "Хаос" ;
+    w:summary "Обратная сторона эфира; заражение и прорывы." ;
+    w:canonFile "canon/cosmology/ether-chaos.md" ; w:introducedBy w:proposal_c001 ; w:status "CANON" .
+
+# --- Системы (методы-фильтры) ---
+w:system_filter_faith  a w:System ; rdfs:label "Фильтр: вера" ; w:introducedBy w:proposal_c001 .
+w:system_filter_masses a w:System ; rdfs:label "Фильтр: массовое сознание" ; w:introducedBy w:proposal_c001 .
+w:system_filter_tech   a w:System ; rdfs:label "Фильтр: техника" ; w:introducedBy w:proposal_c001 .
+
+# --- Локации ---
+w:location_earth a w:Location ; rdfs:label "Земля (Солнечная система)" ;
+    w:summary "Оспариваемая колыбель; разделена тремя державами." ;
+    w:canonFile "canon/locations/cosmography.md" ; w:introducedBy w:proposal_c001 ; w:status "CANON" .
+
+# --- Державы ---
+w:faction_empire a w:Faction ; rdfs:label "Святая Империя Земли" ;
+    w:governedBy w:system_filter_faith ; w:locatedIn w:location_earth ;
+    w:canonFile "canon/cultures/holy-empire-of-earth.md" ; w:introducedBy w:proposal_c001 ; w:status "CANON" .
+w:faction_republic a w:Faction ; rdfs:label "Звёздная Народная Республика" ;
+    w:governedBy w:system_filter_masses ; w:locatedIn w:location_earth ;
+    w:canonFile "canon/cultures/star-peoples-republic.md" ; w:introducedBy w:proposal_c001 ; w:status "CANON" .
+w:faction_confederation a w:Faction ; rdfs:label "Конфедерация Соединённых Систем" ;
+    w:governedBy w:system_filter_tech ; w:locatedIn w:location_earth ;
+    w:canonFile "canon/cultures/confederation-of-united-systems.md" ; w:introducedBy w:proposal_c001 ; w:status "CANON" .
+w:faction_caliphate a w:Faction ; rdfs:label "Звёздный Халифат" ; w:introducedBy w:proposal_c001 ; w:status "CANON" .
+w:faction_traders a w:Faction ; rdfs:label "Вольная торговая лига" ; w:introducedBy w:proposal_c001 ; w:status "CANON" .
+
+# Все три великие державы взаимно противостоят (оспаривают Землю).
+w:faction_empire        w:opposedTo w:faction_republic, w:faction_confederation .
+w:faction_republic      w:opposedTo w:faction_empire, w:faction_confederation .
+w:faction_confederation w:opposedTo w:faction_empire, w:faction_republic .
+
+# --- Эпохи ---
+w:era_1 a w:Era ; rdfs:label "Эпоха I — Открытие (≈2090–2310)" ; w:introducedBy w:proposal_c001 .
+w:era_2 a w:Era ; rdfs:label "Эпоха II — Расцвет и Раскол (≈2310–3110)" ; w:introducedBy w:proposal_c001 .
+w:era_3 a w:Era ; rdfs:label "Эпоха III — Сходящаяся буря (≈3110–3400)" ; w:introducedBy w:proposal_c001 .
+w:era_1 w:occursBefore w:era_2 . w:era_2 w:occursBefore w:era_3 .
