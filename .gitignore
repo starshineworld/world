@@ -1,0 +1,11 @@
+.env
+.env.*
+*.key
+*.pem
+.cc/
+.claude.json
+.credentials.json
+sessions/
+__pycache__/
+.venv/
+node_modules/
