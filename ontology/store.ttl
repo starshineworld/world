@@ -8,12 +8,20 @@
 w:proposal_c001 a w:Proposal ; rdfs:label "c001 — Основание мира" ; w:hasVerdict w:CANON ; w:updated "2026-06-03"^^xsd:date .
 
 # --- Концепты ---
+w:proposal_c002 a w:Proposal ; rdfs:label "c002 — Поток и Долг" ; w:hasVerdict w:CANON ; w:updated "2026-06-03"^^xsd:date .
+
+w:concept_flow a w:Concept ; rdfs:label "Поток" ;
+    w:summary "Единое поле в основе мира; эфир и хаос — две его стороны." ;
+    w:canonFile "canon/cosmology/ether-chaos.md" ; w:introducedBy w:proposal_c002 ; w:status "CANON" .
 w:concept_ether a w:Concept ; rdfs:label "Эфир (Звёздное Сияние)" ;
-    w:summary "Всепроникающее физическое поле — основа цивилизации." ;
+    w:summary "Светлая сторона Потока — сила/благо." ;
     w:canonFile "canon/cosmology/ether-chaos.md" ; w:introducedBy w:proposal_c001 ; w:status "CANON" .
 w:concept_chaos a w:Concept ; rdfs:label "Хаос" ;
-    w:summary "Обратная сторона эфира; заражение и прорывы." ;
+    w:summary "Тёмная сторона Потока; заражение и прорывы." ;
     w:canonFile "canon/cosmology/ether-chaos.md" ; w:introducedBy w:proposal_c001 ; w:status "CANON" .
+w:concept_debt a w:Concept ; rdfs:label "Долг" ;
+    w:summary "Хаос, рождаемый использованием эфира; копится, не обнуляется. Институты: мученики, жертвы, свалки, отсрочка." ;
+    w:canonFile "canon/systems/ether-methods.md" ; w:introducedBy w:proposal_c002 ; w:status "CANON" .
 
 # --- Системы (методы-фильтры) ---
 w:system_filter_faith  a w:System ; rdfs:label "Фильтр: вера" ; w:introducedBy w:proposal_c001 .
