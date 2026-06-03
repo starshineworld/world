@@ -225,6 +225,7 @@ A lesson is not promoted to a binding rule unilaterally inside the work that pro
 ### Git rules
 
 - **Never push to `main`** — feature branches + PRs only; no merges without owner approval.
+- **One concern per branch/PR.** Canon, global-rule, and knowledge-base changes go on their **own** branch — do not bundle them into a *story* PR that's still under critique. A story may sit unmerged for a while; its branch must not strand canon clauses, lessons, `owner-taste`, or `decisions` updates off `main`. (Tightly-related docs may ride along; world/process knowledge should not.)
 - Commit only worldbuilding content — never runtime state or secrets (see *dual role*).
 
 ## Current state
