@@ -1,11 +1,39 @@
+# world repo = its own CLAUDE_CONFIG_DIR. Keep runtime state & secrets out of git.
+# Secrets
+.credentials.json
 .env
 .env.*
 *.key
 *.pem
-.cc/
+# Claude Code runtime / personal state
 .claude.json
-.credentials.json
+.claude.json.backup
+mcp-needs-auth-cache.json
+settings.local.json
 sessions/
+session-env/
+session-history/
+shell-snapshots/
+history.jsonl
+file-history/
+statsig/
+cache/
+backups/
+plans/
+plugins/
+tasks/
+*.lock
+*.tmp
+*.pid
+.remote-control.log
+# Session transcripts under projects/ (keep only memory/ if one ever exists)
+/projects/*
+!/projects/-home/
+/projects/-home/*
+!/projects/-home/memory/
+# tooling
 __pycache__/
+*.pyc
 .venv/
-node_modules/
+.rag/
+.DS_Store
