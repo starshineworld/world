@@ -21,5 +21,10 @@ Living record of the owner's editorial taste — what to chase and what to avoid
 ## Prose / style notes
 - _(TBD — fill once we write the first vignettes. The owner explicitly wants Phase 0 short stories partly to calibrate prose style.)_
 
+## Working relationship
+- Owner explicitly embraces **debate-driven creation**: «на то мы и соавторы, чтобы в споре рождался лучший текст». Pitch ideas boldly; expect (welcome) pushback at the draft stage.
+- **Conceptual "yes" ≠ text-level "yes".** Owner may like an idea in principle yet reject its execution in prose. Don't treat buy-in on a concept as buy-in on the page.
+- Owner liked the co-author's symmetry-breaking / asymmetry instinct in principle (final call at text level reserved).
+
 ## Recurring feedback log
-- _(append dated lines as the owner reacts: what they praised, what they cut, phrasings they disliked)_
+- 2026-06-03 — «мне нравятся твои идеи… в споре рождается лучший текст» — endorsed the co-author debate model + the asymmetry instinct, conceptually.
