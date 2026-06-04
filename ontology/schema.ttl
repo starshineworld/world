@@ -47,6 +47,7 @@ w:occursIn      a owl:ObjectProperty ; rdfs:domain w:Event ; rdfs:range w:Era .
 w:occursBefore  a owl:ObjectProperty ; rdfs:domain w:Event ; rdfs:range w:Event .
 w:occursAfter   a owl:ObjectProperty ; rdfs:domain w:Event ; rdfs:range w:Event .
 w:governedBy    a owl:ObjectProperty ; rdfs:range w:System ; rdfs:comment "Location/Faction → System it obeys." .
+w:holdsDoctrine a owl:ObjectProperty ; rdfs:domain w:Faction ; rdfs:range w:Concept ; rdfs:comment "Faction → Concept it holds as доктрина (оспариваемое убеждение, не закон мира)." .
 
 # --- Works (произведения) + provenance from works ---
 w:Work a owl:Class ; rdfs:label "Work" ; rdfs:comment "Рассказ/книга/сцена — нарративное произведение." .

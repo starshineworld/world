@@ -105,6 +105,11 @@ w:org_inquisition w:opposedTo w:org_imperial_secret .
 w:concept_sincerity_law a w:Concept ; rdfs:label "Подлинность держит" ;
     w:summary "Вера держится только на подлинном (искренняя вера, настоящее единство); цинично не подделать; Конфедерация-техника — холодное исключение." ;
     w:canonFile "canon/systems/ether-methods.md" ; w:introducedBy w:proposal_c007 ; w:status "CANON" .
+w:proposal_c009 a w:Proposal ; rdfs:label "c009 — Догмат о святых (ложный святой приближает хаос)" ; w:hasVerdict w:CANON ; w:updated "2026-06-04"^^xsd:date .
+w:concept_false_saint_doctrine a w:Concept ; rdfs:label "Догмат о святых" ;
+    w:summary "Убеждение Инквизиции: культ на ложном святом не держит, а притягивает хаос; истинный — отводит → канонизация = оборона. Догмат, НЕ доказанный закон (святость непроверяема); народ его не знает, его нужда в святом та же." ;
+    w:canonFile "canon/systems/ether-methods.md" ; w:introducedBy w:proposal_c009 ; w:status "CANON" .
+w:org_inquisition w:holdsDoctrine w:concept_false_saint_doctrine .
 
 # ============================================================
 # c004 — экономика эфира (выработка/потребление); c005 — Конфедерация 451°F
