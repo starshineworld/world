@@ -106,6 +106,7 @@ The quality engine, borrowed from the research lab. After a draft, a reviewer is
 
 - **Contradiction** — conflicts with `canon-rules.md`, existing `canon/`, or the ontology graph.
 - **Logic/plot holes** — does the world fact hold together; does it create unanswerable questions?
+- **Internal continuity** — does the prose contradict *itself*: props that teleport, a cup crushed then standing whole, "полчаса" over a three-minute fight, a man who "sat at the wrong table" while at the right one, a friend met an hour ago? This is the `continuity-checker`'s lens, and it is **separate from canon** — a scene can be perfectly canon-true and still break its own internal logic. **Mandatory lens for any prose**; for longer works, reconstruct an explicit scene timeline.
 - **Thematic violation** — does it betray the premise/tone?
 - **Unoriginality** — any echo of Starshine or known IP (this is *blocking*).
 
@@ -137,11 +138,12 @@ Keeper model (from Starshine) + delegate-everything (from the research lab):
 - **Director** — plans a non-trivial proposal into concrete drafting/review steps, then stops.
 - **Specialists (defined in `.claude/agents/`):**
   - **`prose-drafter`** — writes prose/canon drafts in the owner's target style.
-  - **ROAST panel** — run both as the adversarial review (two complementary lenses):
+  - **ROAST panel** — run as the adversarial review (complementary lenses, each owns a different failure mode):
     - **`mirror-editor`** — the *owner's mirror*: a professional editor + discerning reader that judges craft, tone, and meaning the way the owner would. It calibrates against `notes/owner-taste.md`.
-    - **`canon-checker`** — the pedantic *canon/consistency* enforcer ("канондрочер"): verifies every world-claim against `canon/`, the ontology, glossary, timeline, and numbers.
+    - **`canon-checker`** — the pedantic *canon/consistency* enforcer ("канондрочер"): verifies every world-claim against `canon/`, the ontology, glossary, timeline, and numbers (the WORLD's truth).
+    - **`continuity-checker`** — the *script-supervisor*: verifies the text against ITSELF — props, blocking (who-sits-where), elapsed-time/timing, who-knows-what-when, set-up↔pay-off. Ignores the world bible; asks only "does this scene contradict itself?" Mandatory on any prose longer than a vignette. (Distinct from `canon-checker`: world-truth vs in-story logic.)
   - **`librarian`** — performs close-the-loop (wiki, ontology, decisions, owner-taste, RAG reindex).
-- **Fan out.** Run independent subagents in parallel when there is no data dependency (e.g. several drafters exploring different design options; the two ROAST lenses concurrently). Decompose non-trivial work into proposal stages rather than editing canon inline.
+- **Fan out.** Run independent subagents in parallel when there is no data dependency (e.g. several drafters exploring different design options; the ROAST lenses — mirror / canon / continuity — concurrently). Decompose non-trivial work into proposal stages rather than editing canon inline.
 
 **The mirror's learning loop — RULE (MANDATORY).** `mirror-editor` only gets sharper because the owner's real reactions are distilled into `notes/owner-taste.md`. **Every time the owner comments on a draft, a review, or any prose/world choice — praise, cut, correction, or stated preference — the keeper records it in `notes/owner-taste.md` in the same turn** (directly or via `librarian`). This is not optional: that file *is* the mirror's memory and overrides the agent's priors. Skipping it is a process bug — the mirror stops learning.
 - **"Substantial proposal" trigger** (any one: touches `canon-rules.md`; affects ≥3 existing canon files; introduces a foundational system/era/faction; spans a whole book). For these, an **adversarial ROAST subagent is mandatory**, and a **second independent review pass** is required before CANON.
