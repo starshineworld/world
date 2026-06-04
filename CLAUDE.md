@@ -157,6 +157,7 @@ Four layers, mirroring the research lab — each canon fact lives in prose (`can
 | **Wiki** | `wiki/index.md` → `wiki/topics/` | human-readable status: canon, open questions, dead-ends, glossary |
 | **Ontology** | `ontology/schema.ttl`, `store.ttl`, `queries/` | RDF knowledge graph of the universe: entities (Character, Faction, Location, Event, Era, System, Artifact, Concept) and relations (locatedIn, memberOf, alliedWith, occursBefore, governedBy, participatesIn…). Each instance carries `introducedBy` → the ratifying proposal (provenance). Query for consistency checks ("who is allied with whom", "what happens before event X", "every element governed by system Y") |
 | **RAG** | (add `scripts/rag_search.py` once the corpus is large) | semantic search over canon + wiki + proposals |
+| **Topology & chronicle** | `wiki/topics/atlas.md` (places), `wiki/topics/chronicle.md` (dated events) | navigable **hierarchy** of the world's places (Система→Мир→Локаль) and timeline. Built up incrementally from canon AND works — *every place/date/event named in a story is recorded here* (provenance `w:appearsIn` in the ontology, distinct from canon `w:introducedBy`). Read the index, drill into one branch — don't load it all. (Supersedes the earlier "don't ontology-ize local names" stance.) |
 | **Reflections** | `notes/decisions.md`, `notes/reflections/` | decision log + per-session reflections |
 
 ### Retrieval protocol
@@ -184,6 +185,7 @@ While the corpus is small, `wiki/index.md` and `ontology/store.ttl` are the entr
 | **REJECT** | `wiki/topics/dead-ends.md` (idea + reason — so it is never re-litigated) |
 | **PARK / REVISE** | `wiki/topics/open-questions.md` (with revisit conditions) |
 | **New named entity / relationship** | `ontology/store.ttl` (even if the task was nominally about something else) |
+| **New place / date / event named in a work or canon** | `wiki/topics/atlas.md` (places, hierarchical) + `wiki/topics/chronicle.md` (dated events) + `ontology/store.ttl` (Location/Event with `w:locatedIn`/`w:occursIn` + `w:appearsIn` provenance to the work) |
 | **New craft/worldbuilding insight** | `notes/lessons.md` (with status tier + anchor) |
 | **Owner reacts to a draft/review** (praise, cut, correction) | `notes/owner-taste.md` (so `mirror-editor` learns) |
 | **Session of substance ended** | `notes/reflections/YYYY-MM-DD_<slug>.md` |
