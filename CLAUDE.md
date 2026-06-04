@@ -112,6 +112,9 @@ Output is **blocking** vs **non-blocking** objections, each with a proposed fix.
 
 To keep different scenes and works in **one reproducible language**, prose styles live as **style cards** in `styles/` (whose manner / DNA / technique / touchstone examples). **At planning any prose text, choosing a style card (or a deliberate combination) is a mandatory step** — record it in the piece's frontmatter/plan. `prose-drafter` reads the chosen card and reproduces its voice from the examples; `stylist` enforces it **plus** the universal economy in `styles/README.md` (the «и»-density / redundant-pronoun / particle discipline). Styles are many, chosen per task and combinable — but each must be reproducible and high-quality. Current cards: окопная баллада (Ремарк×Гроссман) · тёплый сказ (Гоголь×Чехов) · холодный системный (ДеЛилло×Гибсон).
 
+### Настольный референс прозы — Нора Галь (всегда)
+Стандартная опора **для всей прозы** — **Нора Галь, «Слово живое и мёртвое»** (плюс К. Чуковский, «Живой как жизнь»). Держать в уме всегда: **глагол вместо канцелярита** (долой отглагольные существительные и цепочки родительного падежа, избыток причастий/деепричастий); **проверять каждое местоимение/притяжательное** (его/её/свой/он — чаще лишнее) и **опускать подлежащее в цепочке об одном лице**; живой, краткий, конкретный язык; слышать фразу вслух. Формализовано в `styles/_ekonomiya.md`; `stylist` гонит это каждым проходом.
+
 ## Consistency & plausibility (MANDATORY)
 
 The world is **bright and comic-book in texture but rigorously coherent underneath** — clichéd/"клюквенный" imagery is welcome; incoherent scale or contradictory facts are a defect. Every canon element is checked at pre-registration (gate 7) and at ROAST against:
