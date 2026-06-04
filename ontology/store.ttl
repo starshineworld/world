@@ -73,6 +73,17 @@ w:era_1 w:occursBefore w:era_2 . w:era_2 w:occursBefore w:era_3 .
 # --- Произведения ---
 w:work_raschet a w:Work ; rdfs:label "«Расчёт» (story-08)" .
 w:work_svadba  a w:Work ; rdfs:label "«Сговор» (story-02)" .
+w:work_razmeshchenie a w:Work ; rdfs:label "«Размещение» (story-05)" .
+
+# --- Латтрелл (Конфедерация; [WORK: «Размещение»]) ---
+w:location_lattrell_hab a w:Location ; rdfs:label "Латтрелл-Хаб" ;
+    w:appearsIn w:work_razmeshchenie ; w:status "WORK" ; w:summary "Деловая станция Конфедерации; 4 яруса по кастам дохода." .
+w:location_lattrell_doki a w:Location ; rdfs:label "Латтрелл-Доки" ; w:locatedIn w:location_lattrell_hab ;
+    w:appearsIn w:work_razmeshchenie ; w:status "WORK" ; w:summary "Доки/верфи нижней касты; фуникулёр→эфир-турникеты; «дно»." .
+w:location_kerrow_spit a w:Location ; rdfs:label "Кэрроу-Спит" ;
+    w:appearsIn w:work_razmeshchenie ; w:status "WORK" ; w:summary "Гос. «льготный могильник»: Долг-сток + казённое содержание неимущих." .
+w:event_kane_underwriting a w:Event ; rdfs:label "Поручительство Кейна за размещение Мейв Доран" ;
+    w:occursIn w:era_2 ; w:appearsIn w:work_razmeshchenie ; w:status "WORK" ; w:summary "≈3090; андеррайтер ценой собственного подъёма." .
 
 # --- Места ---
 w:system_sol a w:Location ; rdfs:label "Солнечная система" ;
