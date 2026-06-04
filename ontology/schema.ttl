@@ -48,6 +48,11 @@ w:occursBefore  a owl:ObjectProperty ; rdfs:domain w:Event ; rdfs:range w:Event 
 w:occursAfter   a owl:ObjectProperty ; rdfs:domain w:Event ; rdfs:range w:Event .
 w:governedBy    a owl:ObjectProperty ; rdfs:range w:System ; rdfs:comment "Location/Faction → System it obeys." .
 
+# --- Works (произведения) + provenance from works ---
+w:Work a owl:Class ; rdfs:label "Work" ; rdfs:comment "Рассказ/книга/сцена — нарративное произведение." .
+w:appearsIn a owl:ObjectProperty ; rdfs:domain w:Entity ; rdfs:range w:Work ;
+    rdfs:comment "Сущность УПОМЯНУТА в произведении (провенанс из works, в отличие от introducedBy → канон-proposal). Места/события из рассказов записываются с этим свойством." .
+
 # --- Data properties ---
 w:summary   a owl:DatatypeProperty ; rdfs:range xsd:string .
 w:status    a owl:DatatypeProperty ; rdfs:range xsd:string ; rdfs:comment "CANON | PARK | DRAFT." .

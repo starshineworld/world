@@ -63,3 +63,36 @@ w:era_1 a w:Era ; rdfs:label "Эпоха I — Открытие (≈2090–2310)
 w:era_2 a w:Era ; rdfs:label "Эпоха II — Расцвет и Раскол (≈2310–3110)" ; w:introducedBy w:proposal_c001 .
 w:era_3 a w:Era ; rdfs:label "Эпоха III — Сходящаяся буря (≈3110–3400)" ; w:introducedBy w:proposal_c001 .
 w:era_1 w:occursBefore w:era_2 . w:era_2 w:occursBefore w:era_3 .
+
+# ============================================================
+# ТОПОЛОГИЯ + ХРОНИКА (строится по произведениям; навигация — wiki/topics/atlas.md, chronicle.md)
+# Иерархия мест: Система → Мир/станция → Локаль (через w:locatedIn).
+# Провенанс: w:introducedBy → канон-proposal (CANON); w:appearsIn → произведение (WORK).
+# ============================================================
+
+# --- Произведения ---
+w:work_raschet a w:Work ; rdfs:label "«Расчёт» (story-08)" .
+w:work_svadba  a w:Work ; rdfs:label "«Сговор» (story-02)" .
+
+# --- Места ---
+w:system_sol a w:Location ; rdfs:label "Солнечная система" ;
+    w:summary "Оспариваемая колыбель человечества." ; w:introducedBy w:proposal_c001 ; w:status "CANON" .
+w:location_earth w:locatedIn w:system_sol .
+
+w:system_frontier_disputed a w:Location ; rdfs:label "Спорный фронтир (система не названа)" ;
+    w:appearsIn w:work_raschet ; w:status "WORK" ; w:summary "Дальний оспариваемый сектор Республики. Имя — TBD." .
+w:location_sector12 a w:Location ; rdfs:label "Сектор «Двенадцатый»" ; w:locatedIn w:system_frontier_disputed ;
+    w:appearsIn w:work_raschet ; w:status "WORK" ; w:summary "Забытая оборонительная позиция; прорыв хаоса ~3090." .
+
+w:location_tikhaya a w:Location ; rdfs:label "Колония Тихая" ;
+    w:appearsIn w:work_svadba ; w:status "WORK" ; w:summary "Колониальный мир Империи; небо с двумя лунами. Уточнить статус системы/планеты." .
+w:location_pokrovskoye a w:Location ; rdfs:label "Покровское-на-Тихой" ; w:locatedIn w:location_tikhaya ;
+    w:appearsIn w:work_svadba ; w:status "WORK" ; w:summary "Городок; орбитальные доки, эфир-маршруты, свадьба ~3090." .
+w:location_tikhaya_shipyard a w:Location ; rdfs:label "Эфирная верфь Тихой (дальняя луна)" ; w:locatedIn w:location_tikhaya ;
+    w:appearsIn w:work_svadba ; w:status "WORK" ; w:summary "Строит корпус корабля-собора." .
+
+# --- События ---
+w:event_breakthrough12 a w:Event ; rdfs:label "Прорыв хаоса на секторе «Двенадцатый»" ;
+    w:occursIn w:era_2 ; w:appearsIn w:work_raschet ; w:status "WORK" ; w:summary "≈3090, поздняя Эпоха II; локальный прорыв, Долг к оплате." .
+w:event_wedding_pokrovskoye a w:Event ; rdfs:label "Свадьба Лошкарёвой и Бельского" ;
+    w:occursIn w:era_2 ; w:appearsIn w:work_svadba ; w:status "WORK" ; w:summary "≈3090; купеческо-дворянский брак, Покровское-на-Тихой." .

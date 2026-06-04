@@ -18,6 +18,8 @@ Entry point for "what do we know / what's decided?" Start here, not with grep.
 - [Open questions](topics/open-questions.md) — parked / undecided
 - [Dead-ends](topics/dead-ends.md) — rejected ideas (do not re-litigate)
 - [Glossary](topics/glossary.md) — coined terms of the universe
+- [Atlas](topics/atlas.md) — топология: места (Система→Мир→Локаль), из канона и произведений
+- [Chronicle](topics/chronicle.md) — хроника: датированные события
 
 Source of truth: prose lives in `canon/`; this wiki and the ontology are kept in
 sync with it by close-the-loop.
