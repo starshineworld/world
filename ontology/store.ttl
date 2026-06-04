@@ -30,10 +30,10 @@ w:concept_blood_line_register a w:Concept ; rdfs:label "Регистр родо�
     w:canonFile "canon/cultures/holy-empire-of-earth.md" ; w:introducedBy w:proposal_c003 ; w:status "CANON" .
 w:concept_blood_line_register w:governedBy w:system_filter_faith .
 
-# --- Системы (методы-фильтры) ---
-w:system_filter_faith  a w:System ; rdfs:label "Фильтр: вера" ; w:introducedBy w:proposal_c001 .
-w:system_filter_masses a w:System ; rdfs:label "Фильтр: массовое сознание" ; w:introducedBy w:proposal_c001 .
-w:system_filter_tech   a w:System ; rdfs:label "Фильтр: техника" ; w:introducedBy w:proposal_c001 .
+# --- Системы (способы нести Долг) ---
+w:system_filter_faith  a w:System ; rdfs:label "Способ нести Долг: вера (несёт в святость, рассеивает)" ; w:introducedBy w:proposal_c001 .
+w:system_filter_masses a w:System ; rdfs:label "Способ нести Долг: массовое сознание (размыкает на всех)" ; w:introducedBy w:proposal_c001 .
+w:system_filter_tech   a w:System ; rdfs:label "Способ нести Долг: техника (выносит прочь)" ; w:introducedBy w:proposal_c001 .
 
 # --- Локации ---
 w:location_earth a w:Location ; rdfs:label "Земля (Солнечная система)" ;
@@ -89,8 +89,9 @@ w:proposal_c006 a w:Proposal ; rdfs:label "c006 — Честная Конфед�
 
 # --- c007 — устройство Империи ---
 w:proposal_c007 a w:Proposal ; rdfs:label "c007 — Устройство Империи (двоевластие, Инквизиция) + искренность-закон" ; w:hasVerdict w:CANON ; w:updated "2026-06-04"^^xsd:date .
+w:proposal_c008 a w:Proposal ; rdfs:label "c008 — Убрать «фильтр» / живая практика без зонтика" ; w:hasVerdict w:CANON ; w:updated "2026-06-04"^^xsd:date .
 w:faction_church a w:Faction ; rdfs:label "Церковь Священной Империи" ;
-    w:summary "Держит фильтр-веру (экзистенциальная инфраструктура) и Регистр родовых линий; глава — Патриарх." ;
+    w:summary "Несёт веру — то, чем держава удерживает хаос (экзистенциальная опора), и Регистр родовых линий; глава — Патриарх." ;
     w:canonFile "canon/cultures/holy-empire-order.md" ; w:introducedBy w:proposal_c007 ; w:status "CANON" .
 w:org_inquisition a w:Faction ; rdfs:label "Инквизиция (гвардия Церкви)" ;
     w:summary "Армия Церкви против хаоса; крылья: боевое (+«левые отряды»), дознаватели, проповедники; выше обычных иерархий." ;
@@ -101,8 +102,8 @@ w:org_imperial_secret a w:Faction ; rdfs:label "Тайная служба Гос
     w:summary "Мирской сыск Короны; трётся с Инквизицией (Дюма-трение)." ; w:canonFile "canon/cultures/holy-empire-order.md" ; w:introducedBy w:proposal_c007 ; w:status "CANON" .
 w:org_inquisition w:governedBy w:system_filter_faith .
 w:org_inquisition w:opposedTo w:org_imperial_secret .
-w:concept_sincerity_law a w:Concept ; rdfs:label "Искренность фильтра" ;
-    w:summary "Вера-фильтры держатся только подлинной практикой; цинично не подделать; Конфедерация-техника — холодное исключение." ;
+w:concept_sincerity_law a w:Concept ; rdfs:label "Подлинность держит" ;
+    w:summary "Вера держится только на подлинном (искренняя вера, настоящее единство); цинично не подделать; Конфедерация-техника — холодное исключение." ;
     w:canonFile "canon/systems/ether-methods.md" ; w:introducedBy w:proposal_c007 ; w:status "CANON" .
 
 # ============================================================
@@ -152,7 +153,7 @@ w:event_wedding_pokrovskoye a w:Event ; rdfs:label "Свадьба Лошкар�
 # ============================================================
 # «Третья кружка» (story-07) — фронтирный порт Империи [WORK]
 # Палитра эфира этого рассказа (де-факто, КАНОН ЦВЕТ НЕ ЗАКРЕПЛЯЛ — кандидат на ратификацию):
-#   золочёные борта кораблей-соборов · ГОЛУБОЕ пламя благословлённой стали / света вера-фильтра ·
+#   золочёные борта кораблей-соборов · ГОЛУБОЕ пламя благословлённой стали / света веры ·
 #   БЕЛАЯ вспышка сырого прямого черпания.
 # ============================================================
 
