@@ -81,7 +81,9 @@ w:location_lattrell_hab a w:Location ; rdfs:label "Латтрелл-Хаб" ;
 w:location_lattrell_doki a w:Location ; rdfs:label "Латтрелл-Доки" ; w:locatedIn w:location_lattrell_hab ;
     w:appearsIn w:work_razmeshchenie ; w:status "WORK" ; w:summary "Доки/верфи нижнего уровня гражданства; фуникулёр→эфир-турникеты; «дно»." .
 w:location_tihaya_gavan a w:Location ; rdfs:label "«Тихая гавань»" ;
-    w:appearsIn w:work_razmeshchenie ; w:status "WORK" ; w:summary "Гос. «программа заботы»: припудренный слив-носитель (люди несут экспортированный Долг, не зная, считая себя «важными членами общества»). См. c005." .
+    w:appearsIn w:work_razmeshchenie ; w:status "WORK" ; w:summary "Гос. «программа заботы»: структурно незаметный слив-носитель — человек сам отдал долю себя по честной сделке и несёт экспортированный Долг, не осознавая (не спрятано ложью). См. c005+c006." .
+
+w:proposal_c006 a w:Proposal ; rdfs:label "c006 — Честная Конфедерация + «ни одной плохой державы»" ; w:hasVerdict w:CANON ; w:updated "2026-06-04"^^xsd:date .
 
 # ============================================================
 # c004 — экономика эфира (выработка/потребление); c005 — Конфедерация 451°F
