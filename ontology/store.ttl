@@ -76,6 +76,9 @@ w:work_svadba  a w:Work ; rdfs:label "«Сговор» (story-02)" .
 w:work_razmeshchenie a w:Work ; rdfs:label "«Размещение» (story-05)" .
 w:work_tretya_kruzhka a w:Work ; rdfs:label "«Третья кружка» (story-07)" ;
     w:summary "Pulp-боевик (Говард×Дюма): кабацкий прорыв хаоса на имперском фронтире; гвардеец-богатырь и инквизитор боевого крыла. Держава: Святая Империя Земли." .
+w:work_kanonizatsiya a w:Work ; rdfs:label "«Канонизация» (story-01)" ;
+    w:summary "Литературный (Достоевский×Эко): дознание о канонизации мученика на имперском фронтире. Простец Самоня Грач понёс чудовищный Долг прямым черпанием, спас колонию Триокова Пристань и погиб; в последний миг отвернулся от хоругви и оборвал «Я не…». Дознаватель Ладо (верующий) должен заверить святость над неразрешимым незнанием. Тема: вера vs сомнение, цена решать в темноте; интрига подвешена (тайного ответа нет). Держава: Святая Империя Земли. Рассказ ДРАМАТИЗИРУЕТ догмат о святых (c009), его не вводит." .
+w:work_kanonizatsiya w:dramatizes w:concept_false_saint_doctrine .
 
 # --- Латтрелл (Конфедерация; [WORK: «Размещение»]) ---
 w:location_lattrell_hab a w:Location ; rdfs:label "Латтрелл-Хаб" ;
@@ -204,3 +207,49 @@ w:event_proryv_dvuh_lun a w:Event ; rdfs:label "Прорыв в кабаке «�
     w:appearsIn w:work_tretya_kruzhka ; w:status "WORK" ; w:locatedIn w:location_kabak_dvuh_lun ;
     w:summary "Один скрытый носитель (Пров) ломается в тварь; убит инквизитором через прямое личное черпание (исключение c004, цена — Долг). Дата/эпоха в рассказе не названа." .
 w:event_proryv_dvuh_lun w:participatesIn w:character_prov, w:character_inquisitor_kruzhka, w:character_syoma_radov .
+
+# ============================================================
+# «Канонизация» (story-01) — фронтирная колония Триокова Пристань [WORK]
+# Драматизирует догмат о святых (c009); канон НЕ вводит.
+# Имена, которых НЕТ в прозе, сознательно НЕ выдуманы: митрополит и ревнитель безымянны;
+# корабль-собор без имени; POV-дознаватель назван в прозе только «Ладо».
+# ============================================================
+
+# --- Места ---
+w:location_triokova_pristan a w:Location ; rdfs:label "Колония Триокова Пристань" ;
+    w:appearsIn w:work_kanonizatsiya ; w:status "WORK" ;
+    w:summary "Фронтирная имперская колония-эфир-мир у самого фарватера; в небе штопаный шрам прорыва (полгода затягивается, по краям тлеет); в воздухе тонкий гнилостный след прорыва; на площади самозародившийся народный культ мученика Грача (лампады, образок). Система не названа." .
+w:location_korabl_sobor_kanonizatsiya a w:Location ; rdfs:label "Корабль-собор трибунала канонизации (безымянный)" ;
+    w:locatedIn w:location_triokova_pristan ;
+    w:appearsIn w:work_kanonizatsiya ; w:status "WORK" ;
+    w:summary "Летучий храм с куполами, светящимися изнутри звёздным сиянием; висит над Пристанью; трибунал канонизации. Имя в прозе сознательно не дано." .
+
+# --- Персонажи ---
+w:character_lado a w:Character ; rdfs:label "Ладо (дознаватель)" ;
+    w:appearsIn w:work_kanonizatsiya ; w:status "WORK" ; w:memberOf w:org_inquisition ;
+    w:summary "Дознаватель Инквизиции; верующий (молится, знает чин, прикладывается к образку); POV. Заверяет канонизацию Грача над незнанием. Душа святого — необычное для его крыла поручение (крыло обыкновенно читает тайных хаоситов, порчу, ложь). В прозе назван только «Ладо»." .
+w:character_samonya_grach a w:Character ; rdfs:label "Самоня Грач" ;
+    w:appearsIn w:work_kanonizatsiya ; w:status "WORK" ; w:locatedIn w:location_triokova_pristan ;
+    w:summary "Кандидат-мученик; простец (в Регистре крови нет ни строки — святость на голой вере). Всю жизнь тихий богомолец при храме. В час прорыва понёс весь обрушившийся Долг разом прямым черпанием, спас колонию, выгорел и погиб; в последний миг отвернулся от хоругви и оборвал «Я не…» (свят/сломался — неразрешимо). Канонизирован Ладо." .
+w:character_otets_vlas a w:Character ; rdfs:label "Отец Влас" ;
+    w:appearsIn w:work_kanonizatsiya ; w:status "WORK" ; w:locatedIn w:location_triokova_pristan ;
+    w:summary "Колонийский священник; единственный свидетель — держал хоругвь (образ Спаса) над обороной, видел отворот Грача от хоругви. Ему нужно, чтобы спаситель был свят (иначе его стояние под прорывом — зря); рассказ наклонён туда." .
+w:character_mitropolit_kanonizatsiya a w:Character ; rdfs:label "Митрополит окраины (безымянный)" ;
+    w:appearsIn w:work_kanonizatsiya ; w:status "WORK" ; w:memberOf w:faction_church ; w:locatedIn w:location_triokova_pristan ;
+    w:summary "Местная рука Патриарха (держит веру на ~40 звёздных систем вокруг); промотор канонизации — колонии нужен свет. Прав по-своему. Имя в прозе не дано." .
+w:character_revnitel_kanonizatsiya a w:Character ; rdfs:label "Ревнитель (местный церковный, безымянный)" ;
+    w:appearsIn w:work_kanonizatsiya ; w:status "WORK" ; w:memberOf w:faction_church ; w:locatedIn w:location_triokova_pristan ;
+    w:summary "Местный ревнитель чистоты; давит на дознавателя: «сомнение есть гордыня; кто ты, чтобы переспрашивать мученика?» Сам судит со стороны. Имя в прозе не дано." .
+w:character_emissar_korony_kanonizatsiya a w:Character ; rdfs:label "Эмиссар Короны (безымянный)" ;
+    w:appearsIn w:work_kanonizatsiya ; w:status "WORK" ; w:locatedIn w:location_triokova_pristan ;
+    w:summary "Молодой эмиссар Короны в дорожном мундире; объехал окраину; прагматик — окраине нужен святой, как хлеб (иначе бунт и кровь). Прав изнутри заботы об окраине. Имя в прозе не дано." .
+
+# --- Событие ---
+w:event_proryv_pristan a w:Event ; rdfs:label "Прорыв над Триоковой Пристанью" ;
+    w:appearsIn w:work_kanonizatsiya ; w:status "WORK" ; w:locatedIn w:location_triokova_pristan ;
+    w:summary "≈полгода до действия рассказа: небо лопнуло, лезли твари; Самоня Грач понёс весь обрушившийся Долг разом прямым черпанием, спас колонию, выгорел и погиб; в последний миг отвернулся от хоругви и оборвал «Я не…». Эпоха/дата не названа." .
+w:event_proryv_pristan w:participatesIn w:character_samonya_grach, w:character_otets_vlas .
+w:event_kanonizatsiya_grach a w:Event ; rdfs:label "Канонизация Самони Грача" ;
+    w:appearsIn w:work_kanonizatsiya ; w:status "WORK" ; w:locatedIn w:location_korabl_sobor_kanonizatsiya ;
+    w:summary "≈полгода после прорыва: дознание Ладо и заверение святости над незнанием (оборванное «Я не…» не разрешено; подпись + печать как телесная цена). Дата не названа." .
+w:event_kanonizatsiya_grach w:participatesIn w:character_lado, w:character_samonya_grach, w:character_mitropolit_kanonizatsiya, w:character_emissar_korony_kanonizatsiya .
