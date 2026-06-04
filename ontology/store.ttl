@@ -81,7 +81,26 @@ w:location_lattrell_hab a w:Location ; rdfs:label "Латтрелл-Хаб" ;
 w:location_lattrell_doki a w:Location ; rdfs:label "Латтрелл-Доки" ; w:locatedIn w:location_lattrell_hab ;
     w:appearsIn w:work_razmeshchenie ; w:status "WORK" ; w:summary "Доки/верфи нижней касты; фуникулёр→эфир-турникеты; «дно»." .
 w:location_kerrow_spit a w:Location ; rdfs:label "Кэрроу-Спит" ;
-    w:appearsIn w:work_razmeshchenie ; w:status "WORK" ; w:summary "Гос. «льготный могильник»: Долг-сток + казённое содержание неимущих." .
+    w:appearsIn w:work_razmeshchenie ; w:status "WORK" ; w:summary "Гос. «программа заботы»: припудренный слив-носитель (люди несут экспортированный Долг, не зная) + казённое содержание. См. c005." .
+
+# ============================================================
+# c004 — экономика эфира (выработка/потребление); c005 — Конфедерация 451°F
+# ============================================================
+w:proposal_c004 a w:Proposal ; rdfs:label "c004 — Экономика эфира" ; w:hasVerdict w:CANON ; w:updated "2026-06-04"^^xsd:date .
+w:proposal_c005 a w:Proposal ; rdfs:label "c005 — Конфедерация (451°F)" ; w:hasVerdict w:CANON ; w:updated "2026-06-04"^^xsd:date .
+
+w:concept_supply_layer a w:Concept ; rdfs:label "Слой выработки/потребления" ;
+    w:summary "Долг ложится на выработке (кто извлекает эфир); потребление запасённого Долга не добавляет — «как электричество»." ;
+    w:canonFile "canon/cosmology/ether-chaos.md" ; w:introducedBy w:proposal_c004 ; w:status "CANON" .
+w:concept_ether_grid a w:Concept ; rdfs:label "Эфиросеть / эфироячейка" ;
+    w:summary "Рукотворная сеть и батареи запасённого эфира; не природный Фарватер." ; w:introducedBy w:proposal_c004 ; w:status "CANON" .
+w:concept_razmeshchenie a w:Concept ; rdfs:label "Размещение" ;
+    w:summary "Фин. инструмент Конфедерации: продажа доли будущего дохода за средства сейчас; инвесторы голосуют по жизни; выкуп необязателен." ;
+    w:canonFile "canon/cultures/confederation-of-united-systems.md" ; w:introducedBy w:proposal_c005 ; w:status "CANON" .
+w:concept_citizenship_level a w:Concept ; rdfs:label "Уровень гражданства" ;
+    w:summary "Мера ценности человека в Конфедерации; статус-лояльность, не сословие (замена «касты»)." ; w:introducedBy w:proposal_c005 ; w:status "CANON" .
+w:concept_slate a w:Concept ; rdfs:label "Слейт" ;
+    w:summary "Общемировой термин личного устройства-интерфейса (единый во всех произведениях)." ; w:introducedBy w:proposal_c005 ; w:status "CANON" .
 w:event_kane_underwriting a w:Event ; rdfs:label "Поручительство Кейна за размещение Мейв Доран" ;
     w:occursIn w:era_2 ; w:appearsIn w:work_razmeshchenie ; w:status "WORK" ; w:summary "≈3090; андеррайтер ценой собственного подъёма." .
 
