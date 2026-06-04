@@ -74,6 +74,8 @@ w:era_1 w:occursBefore w:era_2 . w:era_2 w:occursBefore w:era_3 .
 w:work_raschet a w:Work ; rdfs:label "«Расчёт» (story-08)" .
 w:work_svadba  a w:Work ; rdfs:label "«Сговор» (story-02)" .
 w:work_razmeshchenie a w:Work ; rdfs:label "«Размещение» (story-05)" .
+w:work_tretya_kruzhka a w:Work ; rdfs:label "«Третья кружка» (story-07)" ;
+    w:summary "Pulp-боевик (Говард×Дюма): кабацкий прорыв хаоса на имперском фронтире; гвардеец-богатырь и инквизитор боевого крыла. Держава: Святая Империя Земли." .
 
 # --- Латтрелл (Конфедерация; [WORK: «Размещение»]) ---
 w:location_lattrell_hab a w:Location ; rdfs:label "Латтрелл-Хаб" ;
@@ -146,3 +148,53 @@ w:event_breakthrough12 a w:Event ; rdfs:label "Прорыв хаоса на се
     w:occursIn w:era_2 ; w:appearsIn w:work_raschet ; w:status "WORK" ; w:summary "≈3090, поздняя Эпоха II; локальный прорыв, Долг к оплате." .
 w:event_wedding_pokrovskoye a w:Event ; rdfs:label "Свадьба Лошкарёвой и Бельского" ;
     w:occursIn w:era_2 ; w:appearsIn w:work_svadba ; w:status "WORK" ; w:summary "≈3090; купеческо-дворянский брак, Покровское-на-Тихой." .
+
+# ============================================================
+# «Третья кружка» (story-07) — фронтирный порт Империи [WORK]
+# Палитра эфира этого рассказа (де-факто, КАНОН ЦВЕТ НЕ ЗАКРЕПЛЯЛ — кандидат на ратификацию):
+#   золочёные борта кораблей-соборов · ГОЛУБОЕ пламя благословлённой стали / света вера-фильтра ·
+#   БЕЛАЯ вспышка сырого прямого черпания.
+# ============================================================
+
+# --- Места ---
+w:location_frontier_port_kruzhka a w:Location ; rdfs:label "Фронтирный порт у фарватера (безымянный)" ;
+    w:appearsIn w:work_tretya_kruzhka ; w:status "WORK" ;
+    w:summary "Перевалочный порт Империи на краю фарватера; имя в рассказе сознательно не дано. Небо — две луны (большая в рыжих пятнах + щербатая поменьше); канон НЕ утверждает тождество с системой Тихой." .
+w:location_upper_pier_kruzhka a w:Location ; rdfs:label "Верхний причал (фронтирный порт)" ;
+    w:locatedIn w:location_frontier_port_kruzhka ;
+    w:appearsIn w:work_tretya_kruzhka ; w:status "WORK" ;
+    w:summary "Где корабли-соборы встают на ремонт; здесь стоит «Нерушимый»." .
+w:location_lower_port_kruzhka a w:Location ; rdfs:label "Нижний порт / ремонтные причалы" ;
+    w:locatedIn w:location_frontier_port_kruzhka ;
+    w:appearsIn w:work_tretya_kruzhka ; w:status "WORK" ;
+    w:summary "Куда сходят команды; грузчики, конопатчики, причальные." .
+w:location_kabak_dvuh_lun a w:Location ; rdfs:label "Кабак «У двух лун»" ;
+    w:locatedIn w:location_lower_port_kruzhka ;
+    w:appearsIn w:work_tretya_kruzhka ; w:status "WORK" ;
+    w:summary "Кабак в нижнем порту, назван по двум лунам в окне; место кабацкого прорыва хаоса." .
+w:location_zastava_kruzhka a w:Location ; rdfs:label "Застава у верхнего причала" ;
+    w:locatedIn w:location_frontier_port_kruzhka ;
+    w:appearsIn w:work_tretya_kruzhka ; w:status "WORK" ;
+    w:summary "Фронтирный пост Инквизиции: дознание, повестки свидетелям прорыва." .
+
+# --- Персонажи ---
+w:character_syoma_radov a w:Character ; rdfs:label "Сёма Радов" ;
+    w:appearsIn w:work_tretya_kruzhka ; w:status "WORK" ; w:memberOf w:org_imperial_army ;
+    w:summary "Молодой гвардеец-богатырь (открытый меч Короны), команда корабля-собора «Нерушимый»; POV. Искренне презирает Инквизицию — слухи про дознавателей." .
+w:character_prov a w:Character ; rdfs:label "Пров" ;
+    w:appearsIn w:work_tretya_kruzhka ; w:status "WORK" ; w:locatedIn w:location_frontier_port_kruzhka ;
+    w:summary "Местный весельчак; скрытый носитель заражения хаосом, чуял в себе неправильность, но дотянул вместо похода к проповеднику → перелом в тварь; убит. Иллюстрация c004 («заражение часто скрытое, может сам не зная»)." .
+w:character_inquisitor_kruzhka a w:Character ; rdfs:label "Безымянный инквизитор (боевое крыло)" ;
+    w:appearsIn w:work_tretya_kruzhka ; w:status "WORK" ; w:memberOf w:org_inquisition ;
+    w:summary "Одиночный фронтирный оператор боевого крыла (розыск+бой); пас Прова четыре дня; убил тварь прямым личным черпанием (исключение c004), заплатив цену — выжат, сер, в нём что-то осело (Долг)." .
+
+# --- Корабль ---
+w:ship_nerushimy a w:Artifact ; rdfs:label "Корабль-собор «Нерушимый»" ;
+    w:appearsIn w:work_tretya_kruzhka ; w:status "WORK" ; w:locatedIn w:location_upper_pier_kruzhka ;
+    w:summary "Имперский корабль-собор, золочёный борт ободран тварью на прошлом прорыве; в ремонте у верхнего причала. Команда Сёмы." .
+
+# --- Событие ---
+w:event_proryv_dvuh_lun a w:Event ; rdfs:label "Прорыв в кабаке «У двух лун»" ;
+    w:appearsIn w:work_tretya_kruzhka ; w:status "WORK" ; w:locatedIn w:location_kabak_dvuh_lun ;
+    w:summary "Один скрытый носитель (Пров) ломается в тварь; убит инквизитором через прямое личное черпание (исключение c004, цена — Долг). Дата/эпоха в рассказе не названа." .
+w:event_proryv_dvuh_lun w:participatesIn w:character_prov, w:character_inquisitor_kruzhka, w:character_syoma_radov .
