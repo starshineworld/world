@@ -108,6 +108,10 @@ The quality engine, borrowed from the research lab. After a draft, a reviewer is
 
 Output is **blocking** vs **non-blocking** objections, each with a proposed fix. The author responds, revises, and re-roasts. **N=2 hard cap** (no infinite recursion); if not converged, PARK. Aim for substance: at least half of surviving objections must be substantive, not nitpicks. For substantial proposals, run the roaster as a **separate subagent** (and prefer ≥2 roasters with different lenses — continuity, theme, originality).
 
+## Prose style — the style library (`styles/`) — MANDATORY
+
+To keep different scenes and works in **one reproducible language**, prose styles live as **style cards** in `styles/` (whose manner / DNA / technique / touchstone examples). **At planning any prose text, choosing a style card (or a deliberate combination) is a mandatory step** — record it in the piece's frontmatter/plan. `prose-drafter` reads the chosen card and reproduces its voice from the examples; `stylist` enforces it **plus** the universal economy in `styles/README.md` (the «и»-density / redundant-pronoun / particle discipline). Styles are many, chosen per task and combinable — but each must be reproducible and high-quality. Current cards: окопная баллада (Ремарк×Гроссман) · тёплый сказ (Гоголь×Чехов) · холодный системный (ДеЛилло×Гибсон).
+
 ## Consistency & plausibility (MANDATORY)
 
 The world is **bright and comic-book in texture but rigorously coherent underneath** — clichéd/"клюквенный" imagery is welcome; incoherent scale or contradictory facts are a defect. Every canon element is checked at pre-registration (gate 7) and at ROAST against:
