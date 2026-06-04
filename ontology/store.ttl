@@ -85,6 +85,24 @@ w:location_tihaya_gavan a w:Location ; rdfs:label "«Тихая гавань»" 
 
 w:proposal_c006 a w:Proposal ; rdfs:label "c006 — Честная Конфедерация + «ни одной плохой державы»" ; w:hasVerdict w:CANON ; w:updated "2026-06-04"^^xsd:date .
 
+# --- c007 — устройство Империи ---
+w:proposal_c007 a w:Proposal ; rdfs:label "c007 — Устройство Империи (двоевластие, Инквизиция) + искренность-закон" ; w:hasVerdict w:CANON ; w:updated "2026-06-04"^^xsd:date .
+w:faction_church a w:Faction ; rdfs:label "Церковь Священной Империи" ;
+    w:summary "Держит фильтр-веру (экзистенциальная инфраструктура) и Регистр родовых линий; глава — Патриарх." ;
+    w:canonFile "canon/cultures/holy-empire-order.md" ; w:introducedBy w:proposal_c007 ; w:status "CANON" .
+w:org_inquisition a w:Faction ; rdfs:label "Инквизиция (гвардия Церкви)" ;
+    w:summary "Армия Церкви против хаоса; крылья: боевое (+«левые отряды»), дознаватели, проповедники; выше обычных иерархий." ;
+    w:canonFile "canon/cultures/holy-empire-order.md" ; w:introducedBy w:proposal_c007 ; w:status "CANON" .
+w:org_imperial_army a w:Faction ; rdfs:label "Имперская армия + богатыри + гвардия" ;
+    w:summary "Открытый меч Короны против явного врага." ; w:canonFile "canon/cultures/holy-empire-order.md" ; w:introducedBy w:proposal_c007 ; w:status "CANON" .
+w:org_imperial_secret a w:Faction ; rdfs:label "Тайная служба Государя + светская полиция" ;
+    w:summary "Мирской сыск Короны; трётся с Инквизицией (Дюма-трение)." ; w:canonFile "canon/cultures/holy-empire-order.md" ; w:introducedBy w:proposal_c007 ; w:status "CANON" .
+w:org_inquisition w:governedBy w:system_filter_faith .
+w:org_inquisition w:opposedTo w:org_imperial_secret .
+w:concept_sincerity_law a w:Concept ; rdfs:label "Искренность фильтра" ;
+    w:summary "Вера-фильтры держатся только подлинной практикой; цинично не подделать; Конфедерация-техника — холодное исключение." ;
+    w:canonFile "canon/systems/ether-methods.md" ; w:introducedBy w:proposal_c007 ; w:status "CANON" .
+
 # ============================================================
 # c004 — экономика эфира (выработка/потребление); c005 — Конфедерация 451°F
 # ============================================================
