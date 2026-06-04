@@ -48,6 +48,9 @@ Three layers, kept strictly separate.
 canon/                # RATIFIED world bible — the single source of prose truth
   canon-rules.md      #   hard invariants the whole universe must obey
   cosmology/  systems/  cultures/  characters/  locations/  timeline/
+  # Convention: keep type-organization. As a power/element DEEPENS, split into
+  # an OVERVIEW file (e.g. cultures/holy-empire-of-earth.md) + a DETAIL file
+  # (cultures/<slug>-order.md for governance/institutions). Read overview → drill in.
 series/               # NARRATIVE works built FROM canon (never redefine canon here)
   <series-slug>/books/book-N/{structure,scenes,characters,elements}
   templates/
