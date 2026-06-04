@@ -7,7 +7,7 @@
 | canon-rules | Инварианты вселенной + тема | cosmology | c001 · c002 | 2026-06-03 |
 | ether-chaos | Поток — эфир, хаос и Долг | cosmology | c001 · c002 | 2026-06-03 |
 | ether-methods | Фильтры и институты Долга | system | c001 · c002 | 2026-06-03 |
-| holy-empire-of-earth | Святая Империя Земли | culture | c001 | 2026-06-03 |
+| holy-empire-of-earth | Святая Империя Земли (+ Регистр родовых линий) | culture | c001 · c003 | 2026-06-04 |
 | star-peoples-republic | Звёздная Народная Республика (+ блок «Народ»: многонац., китайское ядро) | culture | c001 · уточн. 2026-06-03 | 2026-06-03 |
 | confederation-of-united-systems | Конфедерация Соединённых Систем | culture | c001 | 2026-06-03 |
 | minor-powers | Малые державы и ксеносы | culture | c001 | 2026-06-03 |

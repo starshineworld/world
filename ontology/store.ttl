@@ -23,6 +23,13 @@ w:concept_debt a w:Concept ; rdfs:label "Долг" ;
     w:summary "Хаос, рождаемый использованием эфира; копится, не обнуляется. Институты: мученики, жертвы, свалки, отсрочка." ;
     w:canonFile "canon/systems/ether-methods.md" ; w:introducedBy w:proposal_c002 ; w:status "CANON" .
 
+# --- Институты ---
+w:proposal_c003 a w:Proposal ; rdfs:label "c003 — Регистр родовых линий" ; w:hasVerdict w:CANON ; w:updated "2026-06-04"^^xsd:date .
+w:concept_blood_line_register a w:Concept ; rdfs:label "Регистр родовых линий" ;
+    w:summary "Родословный реестр Империи, который ведёт Церковь; дворянство = занесённая линия; запись по крови, не за деньги." ;
+    w:canonFile "canon/cultures/holy-empire-of-earth.md" ; w:introducedBy w:proposal_c003 ; w:status "CANON" .
+w:concept_blood_line_register w:governedBy w:system_filter_faith .
+
 # --- Системы (методы-фильтры) ---
 w:system_filter_faith  a w:System ; rdfs:label "Фильтр: вера" ; w:introducedBy w:proposal_c001 .
 w:system_filter_masses a w:System ; rdfs:label "Фильтр: массовое сознание" ; w:introducedBy w:proposal_c001 .
