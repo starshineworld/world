@@ -391,3 +391,76 @@ w:character_nenila a w:Character ; rdfs:label "Ненила (прежняя по
 w:character_glasha a w:Character ; rdfs:label "Глаша (ученица)" ;
     w:appearsIn w:work_obihod ; w:status "WORK" ; w:locatedIn w:location_posad_obihod ;
     w:summary "~15; сирота, Прасковья взяла два года назад. Ученица, которую натаскивают на смену; мутит от крови и мёртвых — и приходит снова и снова, сама не зная почему (тот же бессловесный зов). Вера молодая, на словах (крестится, плачет); руками веры ещё нет — но сегодня, по локтю, перенимает чин (держит голову), как Прасковья когда-то от Ненилы. Следующее звено цепи передачи из рук в руки." .
+
+# ============================================================
+# c014 — Сословный строй Святой Империи Земли (сословия, три меры статуса, местничество)
+# Углубляет c003 (Регистр крови = лестница крови) и c007 (двоевластие/Инквизиция).
+# Три несводимые оси: чин (Корона) / кровь+сан (Церковь) / мандат против хаоса (Инквизиция, вне лестниц).
+# Не дублируем: Регистр = w:concept_blood_line_register (c003); Инквизиция = w:org_inquisition (c007);
+# «выпетый» как термин введён c012 — здесь даём ему СОСЛОВНЫЙ смысл (Concept, c012·c014, связь с c012-коинажем).
+# ============================================================
+w:proposal_c014 a w:Proposal ; rdfs:label "c014 — Сословия, чины, привилегии" ; w:hasVerdict w:CANON ; w:updated "2026-06-05"^^xsd:date .
+
+# --- Строй в целом ---
+w:concept_estate_system a w:Concept ; rdfs:label "Сословный строй Империи" ;
+    w:summary "Общественный строй Святой Империи — двоевластие, данное телом. Человека меряют тремя несводимыми мерами статуса разом (чин / кровь+сан / мандат); 6 сословий, каждое двусторонне (своя правда и тень). Русско-православный обиход (бояре, чин, местничество) — обёртка имперской культуры поверх межзвёздной хайтек-державы (c010)." ;
+    w:canonFile "canon/cultures/imperial-estates.md" ; w:introducedBy w:proposal_c014 ; w:status "CANON" .
+
+# --- Три меры статуса (три несводимые оси) ---
+w:concept_status_chin a w:Concept ; rdfs:label "Мера статуса: чин (лестница Короны)" ;
+    w:summary "Подлинность ДЕЛА: поднимаешься службой и делом, жалуют за дело либо милостью Государя; держат выслугой, походом, управленным миром, проверяет результат. Можно выслужить и выпросить по протекции (оттого клир косится на чиновного как на «может, пустого» — взгляд клира, не приговор: худородный воевода, взявший мир, не пустее родовитого)." ;
+    w:canonFile "canon/cultures/imperial-estates.md" ; w:introducedBy w:proposal_c014 ; w:status "CANON" .
+w:concept_status_chin w:governedBy w:faction_empire .
+w:concept_status_krov_san a w:Concept ; rdfs:label "Мера статуса: кровь и сан (лестница Церкви)" ;
+    w:summary "Кровь — линия в Регистре (c003: дворянство по рождению, не за деньги, ведёт Церковь) = преемство. Сан — церковный/монашеский ранг, растёт ТОЛЬКО подлинной верой (не выслужишь, не выпросишь — фальшь не несёт, c011). Подлинность СЕРДЦА." ;
+    w:canonFile "canon/cultures/imperial-estates.md" ; w:introducedBy w:proposal_c014 ; w:status "CANON" .
+w:concept_status_krov_san w:governedBy w:faction_church .
+w:concept_status_krov_san w:relatedTo w:concept_blood_line_register .
+w:concept_status_mandat a w:Concept ; rdfs:label "Мера статуса: мандат против хаоса (третья ось)" ;
+    w:summary "Инквизиция (гвардия Церкви, c007) стоит ВНЕ обеих лестниц: дознаватель может ни кровью, ни высоким чином не блистать — а богатырь-герой ему кланяется, потому что за ним мандат против хаоса, а не сан и не чин. Третья сила, что путает местничество." ;
+    w:canonFile "canon/cultures/imperial-estates.md" ; w:introducedBy w:proposal_c014 ; w:status "CANON" .
+w:concept_status_mandat w:heldBy w:org_inquisition .
+w:concept_estate_system w:hasPart w:concept_status_chin, w:concept_status_krov_san, w:concept_status_mandat .
+
+# --- Сословия (6; каждое — Concept с провенансом c014) ---
+w:estate_dvoryanstvo a w:Concept ; rdfs:label "Сословие: дворянство (родовая знать)" ;
+    w:summary "Линии в Регистре: бояре (древние великие роды, имена старше иных миров) и дворяне (служилая знать с занесённой кровью). Сила — преемство (помнят державу на тысячу лет, держат её собой; земля/миры под рукой, право командовать и носить латы). Тень — неподвижность (кровью силён, да ею и связан, выше неё не прыгнешь и ниже не падёшь)." ;
+    w:canonFile "canon/cultures/imperial-estates.md" ; w:introducedBy w:proposal_c014 ; w:status "CANON" .
+w:estate_dvoryanstvo w:partOf w:concept_estate_system .
+w:estate_dvoryanstvo w:relatedTo w:concept_blood_line_register .
+w:estate_klir a w:Concept ; rdfs:label "Сословие: духовенство и монашество (клир)" ;
+    w:summary "Белое (приходские, женатые — служат миру) и чёрное (монахи, иеромонахи, обители — отданы Богу). Растут саном по подлинности; держат веру, которой держава удерживает хаос, и ведут Регистр. Сила — подлинность, какой не подделать; тень — та же подлинность, свернувшая в гордыню и косность." ;
+    w:canonFile "canon/cultures/imperial-estates.md" ; w:introducedBy w:proposal_c014 ; w:status "CANON" .
+w:estate_klir w:partOf w:concept_estate_system .
+w:estate_klir w:memberOf w:faction_church .
+w:estate_sluzhilye a w:Concept ; rdfs:label "Сословие: служилые" ;
+    w:summary "Живут ЧИНОМ, не кровью: дьяки и приказные (светский аппарат, правит мирами и тяглом), офицеры, воеводы. Сила — движение вверх делом (поднялся службой, не рождением; держит на себе управление державы). Тень — «новая кость» без древней крови, вечно меряется с родовитыми. Дознаватели — НЕ сюда (они Инквизиция, ось мандата)." ;
+    w:canonFile "canon/cultures/imperial-estates.md" ; w:introducedBy w:proposal_c014 ; w:status "CANON" .
+w:estate_sluzhilye w:partOf w:concept_estate_system .
+w:estate_sluzhilye w:relatedTo w:concept_status_chin .
+w:estate_kuptsy a w:Concept ; rdfs:label "Сословие: купцы (торговое сословие)" ;
+    w:summary "Недворяне с капиталом — гости (крупные, чьи караваны ходят меж мирами) и торговые люди. Правда — движение и цена: гонят серебро и товар по державе, без капитала ни поход не встанет, ни обитель не отстроится; он движет миры, не тоскует, что не боярин. Тень — серебром можно купить всё, кроме крови и святости (c003) → вечная грызня с лестницей крови, что глядит сверху, а живёт на его деньги." ;
+    w:canonFile "canon/cultures/imperial-estates.md" ; w:introducedBy w:proposal_c014 ; w:status "CANON" .
+w:estate_kuptsy w:partOf w:concept_estate_system .
+w:estate_prostetsy a w:Concept ; rdfs:label "Сословие: простецы" ;
+    w:summary "Посадские (ремесло, торг помельче), крестьяне-страдники (земля и хлеб на аграрных мирах, birchpunk-уклад), работные (заводы, эфир-промысел). Правда — тягло и хлеб державы (на них стоит всё). Дверь вверх (в клир) открыта по-настоящему: даровитого мальца берут служкой → путём голоса и веры худородный поднимается туда, куда барину хода нет. Тень — тягло тяжело, привязан к миру и доле." ;
+    w:canonFile "canon/cultures/imperial-estates.md" ; w:introducedBy w:proposal_c014 ; w:status "CANON" .
+w:estate_prostetsy w:partOf w:concept_estate_system .
+w:estate_vypetye a w:Concept ; rdfs:label "Сословие: выпетые и особые" ;
+    w:summary "Отдавшие невозвратную долю (ветераны-певчие c012, увечные приношением) + блаженные/юродивые. ВНЕ мирской лестницы вовсе — уже отдали то, чем меряются другие. Мирского чина нет, но их кормят и чтут как святыню (ими держава и стоит); в местничестве увечного певчего сажают выше боярина, что не отдал ничего. (Сословный смысл термина «выпетый», введённого c012.)" ;
+    w:canonFile "canon/cultures/imperial-estates.md" ; w:introducedBy w:proposal_c014 ; w:status "CANON" .
+w:estate_vypetye w:partOf w:concept_estate_system .
+# Связь с коинажем c012: «выпетый» (истончённый ветеран-певчий) обретает здесь сословный разряд.
+w:estate_vypetye w:relatedTo w:concept_choral_perecherp .
+
+# --- Местничество (живой узел при трёх мерах) ---
+w:concept_mestnichestvo a w:Concept ; rdfs:label "Местничество" ;
+    w:summary "При трёх несводимых мерах «кто выше» не очевидно — спорят насмерть о том, кому где сесть, кому под кем служить. Богатырь-герой кланяется молодому дознавателю (мандат); худородный воевода с высоким чином не желает под родовитым боярином пониже чином; купец-богач сидит ниже нищего, но родовитого дворянина; выпетого калеку сажают выше всех. Тяжбы о старшинстве разбирают годами; державе вечно мешает и неустранимо (мер три, ни одна не главнее)." ;
+    w:canonFile "canon/cultures/imperial-estates.md" ; w:introducedBy w:proposal_c014 ; w:status "CANON" .
+w:concept_mestnichestvo w:relatedTo w:concept_status_chin, w:concept_status_krov_san, w:concept_status_mandat .
+
+# --- Занесение линии (ennoblement; механизм мобильности — новое c014, сшито с c003) ---
+w:concept_ennoblement a w:Concept ; rdfs:label "Занесение линии (ennoblement)" ;
+    w:summary "Первое занесение дворянской линии в Регистр (c003): не разом и не за деньги. Корона жалует ЧИН за дело; но КРОВЬ Церковь признаёт лишь роду, что выслужил и доказал себя поколениями, и прирастает потомству через БРАК в родовитый род (деньги покупают брак, но не строку). Личной заслугой строку крови не выслужить разом и не купить → «новая кость» (высокий чин, молодая кровь) и «старая кость» (родовитые) грызутся поколениями. Падение: опала (Корона лишает чина/имений, ссылает) и расстрижение/анафема (Церковь) — но кровь не вычёркивают (опальный бывает родовитее судьи)." ;
+    w:canonFile "canon/cultures/imperial-estates.md" ; w:introducedBy w:proposal_c014 ; w:status "CANON" .
+w:concept_ennoblement w:relatedTo w:concept_blood_line_register, w:concept_status_chin .
