@@ -139,6 +139,72 @@ w:concept_svetovye_riznitsy a w:Concept ; rdfs:label "Световые ризн�
     w:canonFile "canon/systems/ether-methods.md" ; w:introducedBy w:proposal_c011 ; w:status "CANON" .
 
 # ============================================================
+# c012 — Флот Святой Империи Земли (таксономия, командная пара, анатомия собора)
+# Углубляет c010/c011; собор-как-эфир-машина (c011) = w:concept_ether_warship.
+# Классы кораблей — Concept'ы, связаны с w:concept_ether_warship (хоровая линия)
+# или различены от него (линейный накопительный — НЕ хоровой). Все — w:introducedBy c012.
+# ============================================================
+w:proposal_c012 a w:Proposal ; rdfs:label "c012 — Флот Святой Империи Земли" ; w:hasVerdict w:CANON ; w:updated "2026-06-05"^^xsd:date .
+
+# --- Класс: собор (= w:concept_ether_warship из c011; c012 даёт ему таксономический ранг и анатомию) ---
+# Не раздваиваем: собор как эфир-машина уже есть в w:concept_ether_warship.
+w:concept_ether_warship w:detailedBy w:proposal_c012 ; w:canonFileAlt "canon/cultures/sobor-ship.md" .
+
+# --- Класс: киновия ---
+w:class_kinoviya a w:Concept ; rdfs:label "Киновия (класс)" ;
+    w:summary "Тяжёлый храм-крейсер хоровой линии: хор в сотни, малый перечерп (перечерп выживаем, есть хор-носитель), «мы не собор». ~100–150 на державу. Младший брат собора." ;
+    w:canonFile "canon/cultures/imperial-fleet.md" ; w:introducedBy w:proposal_c012 ; w:status "CANON" .
+w:class_kinoviya w:variantOf w:concept_ether_warship .
+
+# --- Класс: линейный накопительный флот (НЕ хоровой: перечерп = смерть команды) ---
+w:class_linear_fleet a w:Concept ; rdfs:label "Линейный накопительный флот (крейсер/эсминец)" ;
+    w:summary "Честные военные корабли: дерутся бронёй и стволами на накопленном эфире; костяк линии, кадровые служилые Короны, сотни кораблей. НЕ поют и собой не платят — третья грань двоевластия (гордость честного железа + тихая обида второго сорта). Перечерп без хора-носителя = летальный срыв-жертвоприношение, не приношение." ;
+    w:canonFile "canon/cultures/imperial-fleet.md" ; w:introducedBy w:proposal_c012 ; w:status "CANON" .
+
+# --- Класс: часовня (автономный сторож/разведчик фронтира) ---
+w:class_chasovnya a w:Concept ; rdfs:label "Часовня (класс)" ;
+    w:summary "Малый автономный сторож/разведчик фронтира: малый клир тихо самозаряжается и малый Долг этой выработки несёт приношением сам (оттого полумонахи) → автономен годами; одичалые полумонахи-пограничники." ;
+    w:canonFile "canon/cultures/imperial-fleet.md" ; w:introducedBy w:proposal_c012 ; w:status "CANON" .
+
+# --- Класс: ковчег + стрижи ---
+w:class_kovcheg a w:Concept ; rdfs:label "Ковчег + стрижи (матка и катера)" ;
+    w:summary "Ковчег (матка) + стрижи (одноместные катера), бьют световым копьём; мальчишки на одном запасе, кураж без приношения, «не в счёт» по высокому счёту." ;
+    w:canonFile "canon/cultures/imperial-fleet.md" ; w:introducedBy w:proposal_c012 ; w:status "CANON" .
+
+# --- Роль: архистратиг + командная пара (двоевластие во плоти) ---
+w:role_arhistratig a w:Concept ; rdfs:label "(Великий) архистратиг" ;
+    w:summary "Военный глава флота от Короны; на корабле ведёт бой (наводка, манёвр, цель, «именем государевым»). Формальное первенство за Короной, но петь приказом не заставишь — в час ноты вес смещается к навигатору." ;
+    w:canonFile "canon/cultures/imperial-fleet.md" ; w:introducedBy w:proposal_c012 ; w:status "CANON" .
+w:role_arhistratig w:memberOf w:org_imperial_army .
+w:role_navigator a w:Concept ; rdfs:label "Иеромонах-навигатор" ;
+    w:summary "От Церкви; ведёт хор и сам ход сквозь эфир (запевала); пара архистратигу." ;
+    w:canonFile "canon/cultures/imperial-fleet.md" ; w:introducedBy w:proposal_c012 ; w:status "CANON" .
+w:role_navigator w:memberOf w:faction_church .
+w:concept_command_pair a w:Concept ; rdfs:label "Командная пара архистратиг↔навигатор (двоевластие во плоти)" ;
+    w:summary "Власть на корабле надвое: архистратиг (Корона) ведёт бой, иеромонах-навигатор (Церковь) ведёт хор и ход. Хор — сила, Корона — направление; ни один без другого не воюет. Трещина «второй перечерп» решается не уставом, а тем, кто между, под огнём — третья грань двоевластия." ;
+    w:canonFile "canon/cultures/imperial-fleet.md" ; w:introducedBy w:proposal_c012 ; w:status "CANON" .
+w:concept_command_pair w:hasPart w:role_arhistratig, w:role_navigator .
+
+# --- Коинаж: срыв-жертвоприношение (нехоровой перечерп летален) ---
+w:concept_sryv_zhertvoprinoshenie a w:Concept ; rdfs:label "Срыв-жертвоприношение (нехоровой перечерп)" ;
+    w:summary "Команда негибельного корабля, поющая сверх запаса без хора-носителя, творит не выверенное приношение, а отчаянный летальный срыв: фальшь и паника не несут, Долг рвётся, почти всегда гибнут/калечатся. Не «ещё один способ перечерпнуть», а гибельный предел. Оттого собор — место, где чудо тебя не убивает." ;
+    w:canonFile "canon/cultures/imperial-fleet.md" ; w:introducedBy w:proposal_c012 ; w:status "CANON" .
+
+# --- Именной корабль: «Пересвет» (киновия) [WORK: story-09 + story-10] ---
+w:work_polnym_golosom a w:Work ; rdfs:label "«Полным голосом» (story-09)" ;
+    w:summary "Голос «Будничный миф»: хоровая линия Империи изнутри (киновия «Пересвет»). Драматизирует c012, канон не вводит." .
+w:work_imenem_gosudarevym a w:Work ; rdfs:label "«Именем государевым» (story-10)" ;
+    w:summary "Pulp-боевик (мостик киновии «Пересвет»): командная пара архистратиг↔навигатор, трещина «второй перечерп». Драматизирует c012, канон не вводит." .
+w:work_polnym_golosom w:dramatizes w:class_kinoviya, w:concept_choral_perecherp, w:concept_command_pair .
+w:work_imenem_gosudarevym w:dramatizes w:concept_command_pair, w:concept_choral_perecherp, w:class_kinoviya .
+
+w:ship_peresvet a w:Artifact ; rdfs:label "Киновия «Пересвет»" ;
+    w:appearsIn w:work_polnym_golosom, w:work_imenem_gosudarevym ; w:status "WORK" ;
+    w:summary "Именной тяжёлый храм-крейсер (киновия) хоровой линии Империи; хор в сотни, «мы не собор». Сцена story-09 (изнутри хора) и story-10 (мостик/командная пара)." .
+w:class_kinoviya w:exemplifiedBy w:ship_peresvet .
+# «Нерушимый» (story-07) — пример СОБОРА (уже есть w:ship_nerushimy); не дублируем, связь дана в c011.
+
+# ============================================================
 # c013 — Пороги тела и врачевание Империи (запрет «холодной снасти»)
 # ============================================================
 w:proposal_c013 a w:Proposal ; rdfs:label "c013 — Пороги тела и имперское врачевание (запрет холодной снасти)" ; w:hasVerdict w:CANON ; w:updated "2026-06-05"^^xsd:date .
