@@ -2,7 +2,7 @@
 id: story-11
 title: Обиход
 type: story
-status: DRAFT
+status: SHIPPED (смержён в main; стоит на c013 CANON)
 base: budnichny-mif (сознательно уведена к Водолазкину — будничная святость, дедпан, нежность без сантимента)
 overlay: liturgicheskiy-khor (на обряд обмывания)
 updated: 2026-06-05
