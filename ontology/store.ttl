@@ -115,6 +115,30 @@ w:concept_false_saint_doctrine a w:Concept ; rdfs:label "Догмат о свя�
 w:org_inquisition w:holdsDoctrine w:concept_false_saint_doctrine .
 
 # ============================================================
+# c010 — Техногенный пол держав; c011 — корабль-собор как эфир-машина (имперское приношение)
+# ============================================================
+w:proposal_c010 a w:Proposal ; rdfs:label "c010 — Техногенный пол держав" ; w:hasVerdict w:CANON ; w:updated "2026-06-04"^^xsd:date .
+w:proposal_c011 a w:Proposal ; rdfs:label "c011 — Корабль-собор как эфир-машина (имперское приношение)" ; w:hasVerdict w:CANON ; w:updated "2026-06-04"^^xsd:date .
+
+w:concept_technogenny_pol a w:Concept ; rdfs:label "Техногенный пол" ;
+    w:summary "Каждая держава — высокотехнологичная цивилизация (освещение, автоматизация, электрификация на эфире); эстетические регистры — обёртка поверх хайтека, не уровень технологий. Пара равного веса: лубочная обёртка + хайтечный пол; обрядовый живой огонь допустим как ритуал поверх." ;
+    w:canonFile "canon/canon-rules.md" ; w:introducedBy w:proposal_c010 ; w:status "CANON" .
+
+w:concept_ether_warship a w:Concept ; rdfs:label "Корабль-собор как боевая эфир-машина" ;
+    w:summary "Боевой корабль-собор Империи: штатно питается накопителями-«световыми ризницами» (потребление, нового Долга не родит); в редком экстриме — живой хор-перечерп (выработка). Класс кораблей/орудие/доктрина — отдельные кандидаты, НЕ ратифицированы." ;
+    w:canonFile "canon/systems/ether-methods.md" ; w:introducedBy w:proposal_c011 ; w:status "CANON" .
+# Свод с work-инстансом story-01 (не раздваивать): «Нерушимый» — пример корабля-собора.
+w:concept_ether_warship w:exemplifiedBy w:ship_nerushimy, w:location_korabl_sobor_kanonizatsiya .
+
+w:concept_choral_perecherp a w:Concept ; rdfs:label "Корабельный перечерп (хоровое приношение)" ;
+    w:summary "Редкое живое черпание боевого корабля-собора сверх запаса через хор тысяч (выработка/экстрим). Имперское ПРИНОШЕНИЕ: каждый отдаёт долю себя вертикально, в святость, не возвращается — НЕ республиканское размыкание (горизонтальная круговая порука). Запевала-иеромонах несёт наравне. Подлинность целого несёт сорвавшиеся голоса; надлом = несхождение/глухая нота (не прорыв-раскол); чудо не приказуемо — вымаливается." ;
+    w:canonFile "canon/systems/ether-methods.md" ; w:introducedBy w:proposal_c011 ; w:status "CANON" .
+
+w:concept_svetovye_riznitsy a w:Concept ; rdfs:label "Световые ризницы" ;
+    w:summary "Имперский облик корабельного эфир-накопителя («сияние, спящее в сводах»); механика = ячейки/батареи ([[ether-chaos]]), регистр сакральный (слово «батарея» — конфедеративное)." ;
+    w:canonFile "canon/systems/ether-methods.md" ; w:introducedBy w:proposal_c011 ; w:status "CANON" .
+
+# ============================================================
 # c004 — экономика эфира (выработка/потребление); c005 — Конфедерация 451°F
 # ============================================================
 w:proposal_c004 a w:Proposal ; rdfs:label "c004 — Экономика эфира" ; w:hasVerdict w:CANON ; w:updated "2026-06-04"^^xsd:date .
