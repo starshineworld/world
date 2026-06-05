@@ -139,6 +139,29 @@ w:concept_svetovye_riznitsy a w:Concept ; rdfs:label "Световые ризн�
     w:canonFile "canon/systems/ether-methods.md" ; w:introducedBy w:proposal_c011 ; w:status "CANON" .
 
 # ============================================================
+# c013 — Пороги тела и врачевание Империи (запрет «холодной снасти»)
+# ============================================================
+w:proposal_c013 a w:Proposal ; rdfs:label "c013 — Пороги тела и имперское врачевание (запрет холодной снасти)" ; w:hasVerdict w:CANON ; w:updated "2026-06-05"^^xsd:date .
+
+w:concept_porogi_tela a w:Concept ; rdfs:label "Пороги тела" ;
+    w:summary "Рождение / смерть / смертная хворь — места крупного приношения мирянина (всем существом обращён к вере). Церковь их БЛЮДЁТ (чтобы проходились подлинно, освящёнными руками и истинным приношением), НЕ изымает «долю света» — не рэкет, не новая физика. Совокупная подлинность бесчисленных порогов — часть медленного рассеивания хаоса, которым держава стоит (оборона)." ;
+    w:canonFile "canon/cultures/imperial-medicine.md" ; w:introducedBy w:proposal_c013 ; w:status "CANON" .
+w:concept_porogi_tela w:governedBy w:system_filter_faith .
+w:faction_church w:safeguards w:concept_porogi_tela .
+
+w:concept_vrachevanie_prinosheniem a w:Concept ; rdfs:label "Врачевание-приношение" ;
+    w:summary "Тяжёлое имперское исцеление через вымаливание/выработку: целитель (в обители — малый хор) черпает живьём сверх запаса, как корабельный перечерп (c011) — отдаёт долю себя, свет идёт вверх и не возвращается. Стоит Долга и НЕ гарантировано («чудо не приказуемо»); при надломе не сходит (несхождение, глухая нота), больной гибнет. Будничное врачевание (потребление намоленного запаса) нового Долга не родит. Доступ к чуду — не Регистр и не кошель, а игумен/жребий/подлинность нужды («порог двух вертикалей»)." ;
+    w:canonFile "canon/cultures/imperial-medicine.md" ; w:introducedBy w:proposal_c013 ; w:status "CANON" .
+w:concept_vrachevanie_prinosheniem w:governedBy w:system_filter_faith .
+
+w:concept_holodnaya_snast a w:Concept ; rdfs:label "Холодная снасть" ;
+    w:summary "Имперское слово для машинной медицины Конфедерации (импланты, аугментация, ген-правка). По имперскому ДОГМАТУ — ересь: Конфедерация выносит Долг техникой, переправленное холодной снастью тело становится тихим носителем экспортированного Долга, трещиной, куда тянется хаос (как ложный носитель «притягивает», c009). Зеркало симметрично (обе державы грязны по-своему, инв.4/7): для Конфедерации Империя — изувер, что даёт людям дохнуть за суеверие. Контрабанду выкорчёвывает Инквизиция." ;
+    w:canonFile "canon/cultures/imperial-medicine.md" ; w:introducedBy w:proposal_c013 ; w:status "CANON" .
+w:concept_holodnaya_snast w:practisedBy w:faction_confederation .
+w:concept_holodnaya_snast w:opposedTo w:concept_vrachevanie_prinosheniem .
+w:org_inquisition w:opposedTo w:concept_holodnaya_snast .
+
+# ============================================================
 # c004 — экономика эфира (выработка/потребление); c005 — Конфедерация 451°F
 # ============================================================
 w:proposal_c004 a w:Proposal ; rdfs:label "c004 — Экономика эфира" ; w:hasVerdict w:CANON ; w:updated "2026-06-04"^^xsd:date .
