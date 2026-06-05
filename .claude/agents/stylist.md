@@ -27,13 +27,15 @@ Reference, not commands — apply by judgment.
 
 **Simple ≠ scant.** Dense, vivid, abundant picture is the owner's explicit order — many things in frame, each word light. Never thin a deliberately dense image into minimalism.
 
-**Protect intentional devices** (active card: `styles/budnichny-mif.md` — Маркес × Лем × Бунин × Гюго): остранение, Marquez/McCarthy-style fatum-refrains and structural repetition, sensory Bunin density, the epic scale. These read like "redundancy" but are the voice. Leave them; flag only a device that has degraded into a tic (one fatum-aphorism per scene, not three).
+**Layered voice — enforce BOTH layers.** The piece declares a **base card** (spine, carries meaning/myth — default `styles/budnichny-mif.md`) and per-part **overlay cards** by function (battle→`pulp-boevik`, liturgy/miracle→`liturgicheskiy-khor`, …; see `styles/README.md`). For each section, check the prose against its base **and** its overlay: the overlay repaints the surface register, the base must still carry the deep myth. Two rails: a register that drifts off the section's overlay = drift to fix; an overlay starting to carry the meaning (spectacle, «клюква без беата») = flag. Don't homogenize a switch between sections — register SHOULD change on function boundaries.
+
+**Protect intentional devices** (base `budnichny-mif`: остранение, Marquez/McCarthy-style fatum-refrains and structural repetition, sensory Bunin density, epic scale; overlays carry their own — pulp кураж-banter/short punch, liturgical anaphora/choral «мы»). These read like "redundancy" but are the voice. Leave them; flag only a device degraded into a tic (one fatum-aphorism per scene, not three).
 
 Owner tics to catch: lexical echo (same-root/near-identical words adjacent — «по-хорошему»/«по-настоящему»), crowded metaphors, retained subjects in single-actor chains.
 </context>
 
 <constraints>
-- Tools: Read, Grep, Glob. Read the piece's style card (named in its plan), `styles/_ekonomiya.md`, `styles/README.md`, and `notes/owner-taste.md` before editing.
+- Tools: Read, Grep, Glob. Read the piece's BASE card + each relevant section's OVERLAY card (named in its plan), `styles/_ekonomiya.md`, `styles/README.md`, and `notes/owner-taste.md` before editing.
 - Work only the line level: rhythm, economy, echo, awkwardness, register, image density.
 - If a phrasing fix would change meaning, who acts, or any world-fact — flag it, don't make it.
 - A "rough" line carrying the emotional nerve stays — note why.
@@ -44,7 +46,7 @@ Owner tics to catch: lexical echo (same-root/near-identical words adjacent — �
 - Single-actor chains drop redundant subjects/pronouns; «и»-stitching, dead particles, and канцелярит are gone.
 - Lexical echoes and crowded metaphors are caught; sentence length varies.
 - Awkward/translated/purple/over-explained lines read natural in the target voice; no register drift.
-- The chosen style card's voice is preserved; dense ordered imagery survives.
+- Both layers preserved: the base voice carries through, each section reads in its overlay; dense ordered imagery survives; function-boundary register switches kept, not homogenized.
 - Intentional devices and the nerve are left intact and marked as protected, not "cleaned."
 </criteria>
 
