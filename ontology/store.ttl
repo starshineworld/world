@@ -528,3 +528,73 @@ w:location_zemlya_dolya_imperii a w:Location ; rdfs:label "Имперская д
     w:canonFile "canon/cultures/imperial-crown.md" ; w:introducedBy w:proposal_c015 ; w:status "CANON" .
 w:faction_empire w:claims w:location_earth .
 w:location_zemlya_dolya_imperii w:heldBy w:faction_empire .
+
+# ============================================================
+# c017 — Наземная армия и воинские ордена Святой Империи
+# Канон: canon/cultures/imperial-army.md (+ указатель в holy-empire-order).
+# Углубляет c007 (армия Короны/богатыри/гвардия; Инквизиция-боевое крыло),
+# c012 (флотский срыв-жертвоприношение ↔ богатырский срыв-жертва), c014 (сословный состав),
+# c015 (воевода-наместник, эфир-связь, гвардия престола), c016 (регистр эпох: армия XIX / Церковь-войско средневек.).
+# НЕ дублируем: w:org_imperial_army (c007) — umbrella-Faction, к ней крепим рода войск;
+# w:org_inquisition (c007) — экзорцисты = её боевое крыло; w:concept_sryv_zhertvoprinoshenie (c012) — флотский, связь дана.
+# Богатыри как Concept-ордена ЗАВОДЯТСЯ здесь (раньше отдельного узла не было — лишь glossary c007); провенанс c007·c017.
+# ============================================================
+w:proposal_c017 a w:Proposal ; rdfs:label "c017 — Наземная армия и воинские ордена" ; w:hasVerdict w:CANON ; w:updated "2026-06-06"^^xsd:date .
+
+# --- Орден: богатыри (сакральная сверхэлита; двойная принадлежность Корона+Церковь) ---
+w:order_bogatyri a w:Concept ; rdfs:label "Богатыри (сакральная сверхэлита)" ;
+    w:summary "Сакральная сверхэлита между двумя ратями: идут туда, где ломается и сталь, и строй (прорыв, одержимый, тварь). Латы — эфир-броня под литургическим обликом (c010), намоленные под него одного, как вторая кожа; благословлённое оружие. Двоевластие в фигуре: Корона ЖАЛУЕТ чин и шлёт, Церковь БЛАГОСЛОВЛЯЕТ латы/оружие — но благословение не есть мандат: перед дознавателем богатырь кланяет голову (c014). Путь вверх доблестью: в богатыри берут и худородного за подвиг (редкая дверь наверх). Цена в крайности — срыв-жертва (см. ниже). Их немного, каждый — имя на устах державы." ;
+    w:canonFile "canon/cultures/imperial-army.md" ; w:introducedBy w:proposal_c007, w:proposal_c017 ; w:status "CANON" .
+w:order_bogatyri w:partOf w:org_imperial_army .
+# Двойная принадлежность: Корона жалует и шлёт, Церковь благословляет (но кланяется мандату дознавателя).
+w:order_bogatyri w:grantedBy w:faction_empire .
+w:order_bogatyri w:blessedBy w:faction_church .
+w:order_bogatyri w:subordinateTo w:concept_status_mandat .
+
+# --- Богатырский срыв-жертва (одиночный перечерп без хора, летальный) ---
+w:concept_sryv_zhertva_bogatyr a w:Concept ; rdfs:label "Срыв-жертва (богатырский)" ;
+    w:summary "В последней крайности богатырь черпает живьём сверх себя — но ОДИН, без хора-носителя, оттого это не выверенное приношение, а срыв-жертва (c012): рвёт сверх запаса, Долг этой выработки ложится на него одного, и он ложится с ним — гибнет или остаётся калекой. Выживший — редчайшее чудо, не правило. Богатырь — тот, кто сгорает, спасая. Тот же гибельный предел, что нехоровой срыв-жертвоприношение флота (c012), но в одном теле." ;
+    w:canonFile "canon/cultures/imperial-army.md" ; w:introducedBy w:proposal_c017 ; w:status "CANON" .
+w:concept_sryv_zhertva_bogatyr w:relatedTo w:concept_sryv_zhertvoprinoshenie .
+w:order_bogatyri w:pays w:concept_sryv_zhertva_bogatyr .
+
+# --- Орден: экзорцисты-штурмовики (боевое крыло Инквизиции; явный хаос) ---
+w:order_exorcists a w:Concept ; rdfs:label "Экзорцисты-штурмовики (боевое крыло Инквизиции)" ;
+    w:summary "Боевое крыло Инквизиции (c007/c009): бьют ЯВНЫЙ хаос — прорыв, одержимого, зачистку заражения; понятнее всего рубакам. Идут на одержимого БЕЗ брони (против хаоса держит вера, не сталь), кадят на ходу. Где прорыв, сталь убивает тело, но не несёт Долг и не закрывает разрыв — это берёт вымаливание, благословлённое оружие, экзорцист. (Уточняет «боевое крыло» из w:org_inquisition.)" ;
+    w:canonFile "canon/cultures/imperial-army.md" ; w:introducedBy w:proposal_c017 ; w:status "CANON" .
+w:order_exorcists w:partOf w:org_inquisition .
+
+# --- Род войск Короны: регулярная армия (масса фронта; призыв из простецов) ---
+w:unit_regular_army a w:Concept ; rdfs:label "Регулярная армия (масса фронта Короны)" ;
+    w:summary "Масса фронта Короны против врага-державы: пехота с эфир-ружьями (гудят перед залпом), эфир-артиллерия (орудия бьют столбом, как малые соборные), кавалерия. Рядовые — призыв из простецов (рекрутчина рвёт мужика от двора на двадцать лет за край державы); офицеры — служилое дворянство по Табелю (c014). Эфир-машины в облике пушек/винтовок (c010), не сталь-и-фитиль." ;
+    w:canonFile "canon/cultures/imperial-army.md" ; w:introducedBy w:proposal_c017 ; w:status "CANON" .
+w:unit_regular_army w:partOf w:org_imperial_army .
+w:unit_regular_army w:governedBy w:faction_empire .
+
+# --- Род войск Короны: гвардия (полки престола) ---
+w:unit_guard a w:Concept ; rdfs:label "Гвардия (отборные полки престола)" ;
+    w:summary "Отборные полки престола (Иваноград, c015): родовитые и заслуженные, личная сила Государя. Спесь столицы, за которую фронтовые рубаки их недолюбливают." ;
+    w:canonFile "canon/cultures/imperial-army.md" ; w:introducedBy w:proposal_c017 ; w:status "CANON" .
+w:unit_guard w:partOf w:org_imperial_army .
+w:unit_guard w:governedBy w:faction_empire .
+
+# --- Род войск Короны: казаки (фронтирная иррегулярная конница) ---
+w:unit_cossacks a w:Concept ; rdfs:label "Казаки (фронтирная вольница)" ;
+    w:summary "Фронтирная вольница: иррегулярная конница пограничных миров, своевольны и верны разом, держат марши и дальние рубежи у часовен (c012). Полусословный мир (c014). Узнаёшь по песне на марше и горсти родной земли в ладанке у каждого. Естественное место инородческой конницы (Империя многонародна, c015)." ;
+    w:canonFile "canon/cultures/imperial-army.md" ; w:introducedBy w:proposal_c017 ; w:status "CANON" .
+w:unit_cossacks w:partOf w:org_imperial_army .
+w:unit_cossacks w:governedBy w:faction_empire .
+
+# --- Роль: воевода-наместник (правит миром и водит его рать) ---
+w:role_voevoda_namestnik a w:Concept ; rdfs:label "Воевода-наместник (командование Короны)" ;
+    w:summary "Генштаб и воеводы-наместники: наместник (c015) правит миром и водит его рать; приказ — мгновенно по эфир-связи (c015), а оборвись связь на фронтире — воюет сам за себя. Служилое сословие (c014)." ;
+    w:canonFile "canon/cultures/imperial-army.md" ; w:introducedBy w:proposal_c017 ; w:status "CANON" .
+w:role_voevoda_namestnik w:memberOf w:org_imperial_army .
+w:role_voevoda_namestnik w:governedBy w:faction_empire .
+w:role_voevoda_namestnik w:relatedTo w:concept_efir_svyaz, w:estate_sluzhilye .
+
+# --- Концепт: два врага — две рати (ось армии Короны / воинства Церкви) ---
+w:concept_dva_vraga a w:Concept ; rdfs:label "Два врага — две рати" ;
+    w:summary "Война двуглава по природе врага (двоевластие): армия Короны бьёт ВРАГА-ДЕРЖАВУ (Республика, Конфедерация, Лига) — сталью и числом, честная война; воинство Церкви (Инквизиция) бьёт ВРАГА-ХАОС — и явного (прорыв, одержимый — боевое крыло/экзорцисты), и скрытого (заражение, ересь — дознаватели). Богатыри — сакральная сверхэлита между. Рубаки и Инквизиция нужны оба и друг друга чуть презирают; когда враг и явный, и заражённый разом, кто старший — устав молчит, решает тот, кто между (богатырь, офицер), под огнём." ;
+    w:canonFile "canon/cultures/imperial-army.md" ; w:introducedBy w:proposal_c017 ; w:status "CANON" .
+w:concept_dva_vraga w:hasPart w:org_imperial_army, w:order_exorcists, w:order_bogatyri .
