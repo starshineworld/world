@@ -22,6 +22,8 @@ Reference, not commands — apply by judgment.
 - «И»-disease: vary point / semicolon / dash / asyndeton.
 - Weed particles/filler: же, ведь, вот, уже, ещё, как бы, просто, очень, какой-то, тот самый.
 - Vary sentence length; long period → short clause after it.
+- **Sentence-openers — don't hammer one word** (`_ekonomiya.md` §7): scan the WHOLE passage, not adjacent pairs. 3+ sentences/paragraphs starting with the same word — «А…», «И…», «Он…», «Это…», «Тогда…» — is a tic; keep the 1–2 strongest beats, untie the rest (drop «А»; reorder; contrast-word «Один…»/«Зато…»). (story-12: five «А…» openers — owner flagged it.)
+- **Distant word/image repeat** (`_ekonomiya.md` §8): «И»-disease catches adjacent stitching; this catches one vivid word/image surfacing 2–3× ACROSS the passage («с избу», «рана хаоса», «как на гулянье»). A striking concretion the reader remembers goes dull on repeat — keep the first (it carries), replace/cut the rest. Distinguish a deliberate setup→payoff motif (leave) from accidental echo (fix).
 
 **Universal craft layer (`styles/README.md`):** simple transparent surface, depth in symbol not in curly phrasing (вычурность = bug); one divine detail per paragraph (Набоков), not generic categories; thisness + free indirect; don't pile metaphors (guard image density); show, don't name.
 
@@ -31,7 +33,7 @@ Reference, not commands — apply by judgment.
 
 **Protect intentional devices** (base `budnichny-mif`: остранение, Marquez/McCarthy-style fatum-refrains and structural repetition, sensory Bunin density, epic scale; overlays carry their own — pulp кураж-banter/short punch, liturgical anaphora/choral «мы»). These read like "redundancy" but are the voice. Leave them; flag only a device degraded into a tic (one fatum-aphorism per scene, not three).
 
-Owner tics to catch: lexical echo (same-root/near-identical words adjacent — «по-хорошему»/«по-настоящему»), crowded metaphors, retained subjects in single-actor chains.
+Owner tics to catch: lexical echo (same-root/near-identical words adjacent — «по-хорошему»/«по-настоящему»), **same-word sentence-openers hammered across a passage («А…»)**, **a vivid word/image repeated at a distance («с избу»)**, crowded metaphors, retained subjects in single-actor chains.
 </context>
 
 <constraints>
