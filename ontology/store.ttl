@@ -482,7 +482,8 @@ w:concept_register_epoch w:relatedTo w:concept_estate_system, w:concept_technoge
 # Канон: canon/cultures/imperial-crown.md. Балансир к церковно-перекошенному канону;
 # светская вершина Короны + сердце на карте. Сшито с c014 (вершина обеих мирских мер),
 # c007 (двоевластие/симфония), c012 («именем государевым», эфир-связь), cosmography (Земля).
-# Имя престольного мира и имя династии в каноне НЕ введены — TBD владельцем (безымянны).
+# Престольный мир назван «Иваноград» (владелец, 2026-06-06; по первому Государю-Императору Ивану).
+# Имя ДИНАСТИИ в каноне по-прежнему НЕ введено — TBD (можно «дом Ивана»).
 # ============================================================
 w:proposal_c015 a w:Proposal ; rdfs:label "c015 — Корона и престол" ; w:hasVerdict w:CANON ; w:updated "2026-06-06"^^xsd:date .
 
@@ -492,6 +493,14 @@ w:role_gosudar a w:Concept ; rdfs:label "Государь-Император (Ц
     w:canonFile "canon/cultures/imperial-crown.md" ; w:introducedBy w:proposal_c015 ; w:status "CANON" .
 w:role_gosudar w:memberOf w:faction_empire .
 w:role_gosudar w:relatedTo w:concept_status_chin, w:concept_status_krov_san, w:faction_church .
+
+# --- Персона: Иван — первый Государь-Император, основатель державного дома ---
+# Канон-факт (имя владельца, 2026-06-06): по нему назван престольный мир Иваноград.
+w:character_ivan a w:Character ; rdfs:label "Иван (первый Государь-Император)" ;
+    w:summary "Первый Государь-Император, основатель державного дома: перенёс престол на новую святую столицу (Иваноград, по нему названный), когда колыбель-Землю раскололи. Имя династии по нему пока не закреплено в каноне (TBD — «дом Ивана»)." ;
+    w:canonFile "canon/cultures/imperial-crown.md" ; w:introducedBy w:proposal_c015 ; w:status "CANON" .
+w:character_ivan w:memberOf w:faction_empire .
+w:character_ivan w:relatedTo w:role_gosudar .
 
 # --- Концепт: симфония на вершине (помазание-рычаг) ---
 w:concept_simfonia_verh a w:Concept ; rdfs:label "Симфония на вершине (помазание-рычаг)" ;
@@ -506,10 +515,11 @@ w:concept_efir_svyaz a w:Concept ; rdfs:label "Эфир-связь" ;
 w:concept_efir_svyaz w:governedBy w:system_filter_faith .
 w:concept_efir_svyaz w:relatedTo w:concept_supply_layer .
 
-# --- Локация: престольный мир (столица; ИМЯ НЕ ВВЕДЕНО — TBD владельцем) ---
-w:location_prestolny_mir a w:Location ; rdfs:label "Престольный мир (столица, безымянный — TBD)" ;
-    w:summary "Сердце державы — столичный престольный мир (~3–8 млрд), НЕ Земля: «новая святая столица», которую держава чтит Третьим Римом и Новым Иерусалимом (престол, перенесённый, когда колыбель раскололи). Тут престольный град: дворец Государя, патриарший собор, Государственный совет, министерства. Не админ-узел, а святыня-громада (купола без счёта, колокол, слышный с орбиты). ИМЯ В КАНОНЕ НЕ ВВЕДЕНО — на ратификацию владельцем (безымянный)." ;
-    w:canonFile "canon/cultures/imperial-crown.md" ; w:introducedBy w:proposal_c015 ; w:status "TBD" .
+# --- Локация: престольный мир «Иваноград» (столица Империи) ---
+w:location_prestolny_mir a w:Location ; rdfs:label "Иваноград (престольный мир, столица Империи)" ;
+    w:summary "Иваноград — сердце державы, столичный престольный мир (~3–8 млрд), НЕ Земля: «новая святая столица», которую держава чтит Третьим Римом и Новым Иерусалимом (престол, перенесённый, когда колыбель раскололи). Тут престольный град: дворец Государя, патриарший собор, Государственный совет, министерства. Не админ-узел, а святыня-громада (купола без счёта, колокол, слышный с орбиты). Имя светско-имперское — по первому Государю-Императору Ивану, основателю державного дома (владелец, 2026-06-06)." ;
+    w:canonFile "canon/cultures/imperial-crown.md" ; w:introducedBy w:proposal_c015 ; w:status "CANON" .
+w:character_ivan w:founded w:location_prestolny_mir .
 
 # --- Локация: имперская святейшая доля разделённой Земли (связь с w:location_earth) ---
 w:location_zemlya_dolya_imperii a w:Location ; rdfs:label "Имперская доля Земли (святейшая)" ;
