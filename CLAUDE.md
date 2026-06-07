@@ -143,7 +143,8 @@ When a striking image needs an odd number, justify it in-world rather than dropp
 
 Keeper model (from Starshine) + delegate-everything (from the research lab):
 
-- **Keeper (main agent) = orchestrator.** Enforces the pipeline, checks consistency, assigns verdicts, runs close-the-loop. It **delegates all substantive work** (drafting prose/canon, adversarial review, consistency sweeps, ontology sync) to subagents. It does **not** write canon prose itself.
+- **ШАГ 0 — план-под-задачу (RULE, и для keeper'а, и для КАЖДОГО субагента).** Получив нетривиальную задачу, прежде чем работать: составить **детальный план работ + чек-лист именно под этот материал** (что сделать, что проверить — конкретные пункты под данный текст/задачу, не общий шаблон), и дальше работать строго по нему, в конце отметив проход по пунктам. У keeper'а это план оркестрации (какие стадии пайплайна, какие линзы ROAST, какие гейты — под эту вещь); у каждого спец-агента это вшито как `<plan_first>` (его первый шаг). Универсальные принципы агента — *чем* он руководствуется; план — *как* применяет их здесь.
+- **Keeper (main agent) = orchestrator.** Enforces the pipeline, checks consistency, assigns verdicts, runs close-the-loop. It **delegates all substantive work** (drafting prose/canon, adversarial review, consistency sweeps, ontology sync) to subagents. It does **not** write prose itself — **all художественная проза идёт через `prozaik`** (см. память/owner-taste; правило «keeper не пишет прозу сам»).
 - **Director** — plans a non-trivial proposal into concrete drafting/review steps, then stops.
 - **Specialists (defined in `.claude/agents/`):**
   - **`prose-drafter`** — writes prose/canon drafts in the owner's target style.
