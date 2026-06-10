@@ -1034,3 +1034,98 @@ w:concept_mogilnik_sovmeschenie a w:Concept ; rdfs:label "Могильник (с
     w:summary "На старом могильнике сходятся в одной точке (c024, стыковка c020 §D + ether-methods): СТОК-ДОЛГ (Долг несёт само место, c002) И КАТОРГА-СЦЕЖИВАНИЕ (над тем же местом сцеживают приговорённых, c020) — два института на одной земле, не два мира. А ДРЕВНЕЙШАЯ такая свалка долгой катастрофой обращается в СТАРУЮ РАНУ МИРА — зарубцевавшийся шрам, который держат не богатырём и не большим обрядом, а БУДНИЧНОЙ ТРЕБОЙ по чину (причт ходит к рубцу, как к колодцу, подновляет шов). Сток + сцеживание + старый рубец могут сойтись в одной локации." ;
     w:canonFile "canon/cultures/imperial-law.md" ; w:canonFileAlt "canon/systems/ether-methods.md" ; w:introducedBy w:proposal_c024 ; w:status "CANON" .
 w:concept_mogilnik_sovmeschenie w:relatedTo w:concept_debt, w:concept_katorga_zhertvoprinoshenie .
+
+# ============================================================
+# c026 — Малые рабочие борта фронтира (CANON; продолжение imperial-fleet §C)
+# 0 новой физики: низ накопительной линии (c012) — перечерп = смерть команды, держат железом/кровью.
+# Канон: canon/cultures/imperial-fleet.md §C («Малый рабочий ярус фронтира» + строка Коинажи).
+# Впервые появились в прозе story-15 (work-appearance) И ратифицированы c026 — узлы несут оба провенанса:
+#   w:introducedBy w:proposal_c026 (ратификация) + w:appearsIn w:work_story15 (появление в произведении).
+# ============================================================
+w:proposal_c026 a w:Proposal ; rdfs:label "c026 — Малые рабочие борта фронтира (канонерка · посыльный борт · реквизиция под наряд)" ; w:hasVerdict w:CANON ; w:updated "2026-06-10"^^xsd:date .
+
+# --- Класс: канонерка (самый мелкий боевой борт; гарнизонный, расходный) ---
+w:class_kanonerka a w:Concept ; rdfs:label "Канонерка (самый мелкий боевой борт фронтира)" ;
+    w:summary "САМЫЙ МЕЛКИЙ боевой борт накопительной линии (c012; не поёт, перечерп = смерть команды): приземистый тупоносый корпус на пилонах, малый эфир-накопитель, один-два ДАЛЬНОБОЯ бьют столбом стылого света (огня нет, c010). Рабочая лошадь фронтира — эскорт, патруль, точечная огневая поддержка десанта. ГАРНИЗОННЫЙ борт ОТДЕЛЬНОГО МИРА под воеводой (c017/c023), со строем не ходит, стоит при своём гарнизоне. РАСХОДНЫЙ (где собор — национальное достояние): горсть на гарнизон мира, тысячи по обжитому космосу, и их не жаль; ими гарнизон затыкает локальную дыру, пока линейный флот державы далеко («два корыта да охранный полк» при сильной державе). НЕ ПУТАТЬ с лёгким эсминцем: эсминец — кадровый борт линейного флота державы (идёт в строю с крейсерами «именем государевым»); канонерка — гарнизонный борт мира под воеводой (разная функция, разная цепь). Впервые в story-15." ;
+    w:canonFile "canon/cultures/imperial-fleet.md" ; w:introducedBy w:proposal_c026 ; w:status "CANON" ;
+    w:appearsIn w:work_story15 .
+w:class_kanonerka w:variantOf w:class_linear_fleet ; w:relatedTo w:role_voevoda, w:concept_dalniy_boy .
+
+# --- Коинаж: дальнобой (орудие столба стылого света накопительных бортов) ---
+w:concept_dalniy_boy a w:Concept ; rdfs:label "Дальнобой (орудие столба стылого света)" ;
+    w:summary "Орудие СТОЛБА СТЫЛОГО СВЕТА на накопительных бортах (канонерка/эсминец, линейная линия c012): бьёт ЭФИРОМ, не пламенем (огня нет, c010). Честное накопленное железо-орудие — НЕ хоровой/намоленный свет (его поют, c011), а разряд накопленного эфира. Коинаж c026 (внесён в blast-radius на ROAST)." ;
+    w:canonFile "canon/cultures/imperial-fleet.md" ; w:introducedBy w:proposal_c026 ; w:status "CANON" ;
+    w:appearsIn w:work_story15 .
+w:concept_dalniy_boy w:relatedTo w:concept_technogenny_pol, w:class_linear_fleet .
+
+# --- Класс: посыльный борт (лёгкий курьер за обрывом эфир-связи) ---
+w:class_posylny_bort a w:Concept ; rdfs:label "Посыльный борт (посыльная канонерка) — курьер фронтира" ;
+    w:summary "Лёгкий слабовооружённый КУРЬЕР: почта, приказ, мелкий груз через пустые перегоны ЗА ОБРЫВОМ ЭФИР-СВЯЗИ, где она не достаёт до края обжитого (эфир-связь канонна, c015/c023). Один борт сквозь глухой Поток — нерв фронтира в час, когда «помощь идёт, да не поспеет». Поправлено на ROAST: «между эфир-маяками» (нератифицированный кандидат c025) → «за обрывом эфир-связи» — c026 не зависит от c025." ;
+    w:canonFile "canon/cultures/imperial-fleet.md" ; w:introducedBy w:proposal_c026 ; w:status "CANON" ;
+    w:appearsIn w:work_story15 .
+w:class_posylny_bort w:variantOf w:class_kanonerka ; w:relatedTo w:concept_efir_svyaz .
+
+# --- Концепт: реквизиция гражданских бортов под наряд (рудовоз/баржа за фрахт) ---
+w:concept_rekvizitsiya_pod_naryad a w:Concept ; rdfs:label "Реквизиция гражданских бортов под наряд (рудовоз под наряд)" ;
+    w:summary "У казны своих бортов в обрез — под операцию воевода/губернатор (c017/c023) НАНИМАЮТ купеческие за ФРАХТ (плата мирская: святое не покупают — дорогу под святое нанимают, c021): РУДОВОЗ под десант или хор (нутро ободрано под высадку), баржа под припас. Это НЕ КЛАСС ФЛОТА, а гражданский борт (купеческий, c014) под ВРЕМЕННЫМ ФЛАГОМ наряда. Впервые в story-15." ;
+    w:canonFile "canon/cultures/imperial-fleet.md" ; w:introducedBy w:proposal_c026 ; w:status "CANON" ;
+    w:appearsIn w:work_story15 .
+w:concept_rekvizitsiya_pod_naryad w:relatedTo w:concept_mirskoy_svet, w:estate_kuptsy, w:role_voevoda, w:role_gubernator .
+
+# ============================================================
+# story-15 «По наряду» — work-appearances [WORK]
+# Secular political-procedural (будничный миф): фронтирный мир Светополь; губернатор Острогуб своими
+# силами усмиряет вскрывающийся плывущий рубец (гарнизонные канонерки + гвардейская рота + приданный
+# богатырь + монастырский хор обители Парфения), цена заплачена. Драматизирует c023/c022/c021/c017
+# /c026, канон НЕ вводит (мир-факты story-15 уже забрал c024; малые борта — c026).
+# Имена/роли — из stories/characters/po-naryadu/_names.md. Провенанс героев = appearsIn (НЕ introducedBy).
+# Узел работы w:work_story15 заведён c024; здесь — уточнение типа + 8 героев + событие.
+# ============================================================
+w:work_story15 rdfs:label "«По наряду» (story-15)" ;
+    w:summary "Secular political-procedural (будничный миф): фронтирный имперский мир Светополь (c024 D). Губернатор Гавриил Острогуб СВОИМИ СИЛАМИ усмиряет вскрывающийся плывущий рубец — гарнизонные канонерки (c026) под воеводой Зыковым + гвардейская рота барона Венецкого + приданный богатырь Гудим + монастырский хор обители игумена Парфения; чиновник особых поручений Кудин, купец-гость Лошак под фрахт (c021), дознаватель Инквизиции отец Гедеон. Цена заплачена (потери). Драматизирует светскую вертикаль (c023), двоевластие (c022), фрахт-наряд (c021), гарнизон/богатыря (c017/c018), малые борта (c026). Мир-факты уже ратифицированы c024." .
+
+w:character_ostrogub a w:Character ; rdfs:label "Гавриил Петрович Острогуб (губернатор Светополя)" ;
+    w:appearsIn w:work_story15 ; w:status "WORK" ; w:locatedIn w:location_svetopol ;
+    w:summary "ГУБЕРНАТОР Светополя — гражданский правитель мира (c023). Своими силами усмиряет плывущий рубец; в час Раны идёт к игумену за намоленным светом (двоевластие c022). «Ваше превосходительство»; Кудину наедине — «Гавриил Петрович»." .
+w:character_ostrogub w:holdsRole w:role_gubernator .
+
+w:character_kudin a w:Character ; rdfs:label "Сергей Ильич Кудин (чиновник особых поручений)" ;
+    w:appearsIn w:work_story15 ; w:status "WORK" ; w:locatedIn w:location_svetopol ;
+    w:summary "Чиновник особых поручений при губернаторе (аппарат мира, c023); правая рука Острогуба 12 лет. «Сергей Ильич»; Острогуб в тёплый момент — «Сергей»." .
+w:character_kudin w:memberOf w:faction_empire ; w:relatedTo w:character_ostrogub .
+
+w:character_zykov a w:Character ; rdfs:label "Тарас Фомич Зыков (воевода-комендант гарнизона)" ;
+    w:appearsIn w:work_story15 ; w:status "WORK" ; w:locatedIn w:location_svetopol ;
+    w:summary "ВОЕВОДА-комендант гарнизона Светополя (военная вертикаль мира, отдельна от губернатора, c017/c023); водит гарнизонные канонерки (c026). Острогуб — «Тарас Фомич»/«воевода»; Кудину — «голубь»." .
+w:character_zykov w:holdsRole w:role_voevoda ; w:memberOf w:org_imperial_army .
+
+w:character_venetsky a w:Character ; rdfs:label "барон Аристид Платонович Венецкий (командир гвардейской роты)" ;
+    w:appearsIn w:work_story15 ; w:status "WORK" ; w:locatedIn w:location_svetopol ;
+    w:summary "Поручик, командир ГВАРДЕЙСКОЙ роты (полки престола, c017); БАРОН — младший титулованный (лестница титулов по космографии крови, c024 C). «Барон»/«барон Венецкий»; официально «Аристид Платонович»." .
+w:character_venetsky w:memberOf w:unit_guard ; w:relatedTo w:estate_dvoryanstvo, w:concept_lestnitsa_titulov .
+
+w:character_loshak a w:Character ; rdfs:label "Касьян Лукич Лошак (купец-гость)" ;
+    w:appearsIn w:work_story15 ; w:status "WORK" ; w:locatedIn w:location_svetopol ;
+    w:summary "Купец-ГОСТЬ (крупный, караваны меж мирами, c014); его рудовоз реквизируют под наряд за фрахт (плата мирская, c021/c026). «Касьян Лукич»." .
+w:character_loshak w:memberOf w:estate_kuptsy ; w:relatedTo w:concept_rekvizitsiya_pod_naryad .
+
+w:character_parfeny a w:Character ; rdfs:label "игумен Парфений (настоятель обители на Светополе)" ;
+    w:appearsIn w:work_story15 ; w:status "WORK" ; w:locatedIn w:location_svetopol ;
+    w:summary "ИГУМЕН — настоятель обители на Светополе (чёрное духовенство, c022); распоряжается намоленным светом, держащим хаос (нерв двоевластия, c022/c023: губернатор идёт к нему на поклон в час Раны). Монастырский хор обители — на усмирение рубца. «Отче»/«отец Парфений» (без отчества — постриг); сам Острогубу — «отче губернатор»." .
+w:character_parfeny w:memberOf w:faction_church ; w:relatedTo w:concept_namolenny_zapas, w:role_gubernator .
+
+w:character_gedeon a w:Character ; rdfs:label "отец Гедеон (дознаватель Инквизиции)" ;
+    w:appearsIn w:work_story15 ; w:status "WORK" ; w:locatedIn w:location_svetopol ;
+    w:summary "Дознаватель ИНКВИЗИЦИИ (ось-надзор вне губернаторской цепи, c009/c020/c023); холоден. «Отец Гедеон»/по сану «дознаватель» (без отчества — постриг)." .
+w:character_gedeon w:memberOf w:org_inquisition .
+
+w:character_gudim a w:Character ; rdfs:label "Гудим (богатырь, придан к параду)" ;
+    w:appearsIn w:work_story15 ; w:status "WORK" ; w:locatedIn w:location_svetopol ;
+    w:summary "БОГАТЫРЬ (орден сверхвоинов-монахов, c017/c018), придан к параду/обороне; крупная тварь идёт на него как на маяк подлинности (c024 G), кладёт её только святая сталь. В быту большой добрый человек, в службе себе не принадлежит (c024 A); командуют свои, мирской воевода лишь просит. «Гудим» (орденское имя, без отчества); к старшим/духовным — «отче»." .
+w:character_gudim w:memberOf w:order_bogatyri .
+
+# --- Событие: усмирение плывущего рубца на Светополе ---
+w:event_usmirenie_svetopol a w:Event ; rdfs:label "Усмирение плывущего рубца на Светополе" ;
+    w:appearsIn w:work_story15 ; w:status "WORK" ; w:locatedIn w:location_svetopol ; w:occursIn w:era_2 ;
+    w:summary "Поздняя Эпоха II (≈3090, фронтир Империи): на Светополе вскрывается плывущий рубец (старая Рана мира, c024 G). Губернатор Острогуб СВОИМИ СИЛАМИ усмиряет его — гарнизонные канонерки (c026) под воеводой Зыковым, гвардейская рота барона Венецкого, приданный богатырь Гудим, монастырский хор обители игумена Парфения; чиновник особых поручений Кудин; купец Лошак под фрахт (c021); дознаватель Гедеон. Цена заплачена (потери). Иллюстрирует двоевластие на мире (c022) и светскую вертикаль (c023)." .
+w:event_usmirenie_svetopol w:participatesIn w:character_ostrogub, w:character_kudin, w:character_zykov, w:character_venetsky, w:character_loshak, w:character_parfeny, w:character_gedeon, w:character_gudim .
