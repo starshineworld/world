@@ -220,6 +220,18 @@ While the corpus is small, `wiki/index.md` and `ontology/store.ttl` are the entr
 
 **Self-check before ending the turn:** Did anything get ratified, rejected, or parked? Did a new entity/relationship appear? Did a lesson emerge? Is the ontology consistent with the prose? If yes to any — run the librarian. A closure that omits its required updates is a **failed** close-the-loop, not a finished task.
 
+## Artifact maintenance: living body + capture log (RULE)
+
+Every **descriptive / knowledge artifact** — `canon/` files, agent instructions in `.claude/agents/`, `notes/owner-taste.md`, `notes/lessons.md`, `styles/` cards, `_method.md`, the image palette, etc. — is kept as a **coherent harmonious body** (its truth, written in the artifact's proper register; for `canon/` that register is the **«голос Свода»**, `styles/_svod.md` — a **layered** voice: a Свод base + a **domain overlay** (державный / инженерный / военный / конфедератский / …), **declared explicitly** in each doc's frontmatter `voice:` and refined per-section so it is never lost and always reproducible) — **not** as an ever-growing graveyard of dated bullets.
+
+Maintenance has two speeds:
+- **Fast path (capture).** A new finding, correction, or update is recorded **immediately** — appended as a dated line to a short **«Лог»/changelog buffer** at the artifact's end (frictionless, doesn't disrupt the body mid-flow), or applied as a direct edit if trivial. Speed of capture must never be the bottleneck.
+- **Slow path (consolidate), periodically.** Rework the log entries **into the body** harmoniously, then **delete them from the log**. The body stays coherent and current; the log stays short. Trigger: when the log grows past a handful, at session close-the-loop / reflection, or before the artifact is leaned on heavily.
+
+**Exception — true ledgers stay chronological.** `notes/decisions.md` and `wiki/topics/chronicle.md` are by-design append-only records (the decision ledger / the timeline) — they remain logs, never consolidated into prose. (Tail conflicts in any log/ledger still resolve by **union**, per *Git rules*.)
+
+Goal: artifacts read as coherent knowledge a co-author can absorb without breaking voice/role, while capture stays cheap.
+
 ## Reflection discipline
 
 After any substantive session, write `notes/reflections/YYYY-MM-DD_<slug>.md` (template in `templates/`). A reflection **synthesizes** — it is not a place to invent new always-on rules. State up front a **delta declaration**: how many NET-NEW lessons this session produced (often zero — they should already be in `notes/lessons.md`). Capture: what was decided, what was hard, what surprised you, what to do differently, and any new open questions. Reflections are narrative memory; durable rules live in `lessons.md` and `canon-rules.md`.
