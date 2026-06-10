@@ -1,0 +1,10 @@
+# Append-only knowledge files: resolve merge conflicts by UNION, never ours/theirs.
+# A tail conflict here means both branches appended entries — keep both (see CLAUDE.md §Git rules).
+notes/lessons.md       merge=union
+notes/decisions.md     merge=union
+notes/owner-taste.md   merge=union
+wiki/topics/chronicle.md   merge=union
+wiki/topics/canon-status.md merge=union
+wiki/topics/glossary.md    merge=union
+wiki/topics/dead-ends.md   merge=union
+wiki/topics/open-questions.md merge=union
