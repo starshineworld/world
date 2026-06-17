@@ -1537,3 +1537,51 @@ w:concept_genom_raskol_imperia a w:Concept ; rdfs:label "Геном-раскол
     w:canonFile "canon/systems/technology-baseline.md" ; w:introducedBy w:proposal_c033 ; w:status "CANON" .
 w:concept_genom_raskol_imperia w:relatedTo w:concept_technology_baseline, w:concept_collective_genome, w:concept_porogi_tela, w:concept_holodnaya_snast, w:order_bogatyri, w:concept_blood_line_register .
 w:faction_empire w:holdsDoctrine w:concept_genom_raskol_imperia .
+
+# ============================================================
+# c036 — КХАРГИ И ШИКЛЫ: первая нечеловеческая раса (скелет ксеносов)
+# Овеществляет канонную тень ксеносов из cultures/minor-powers.md.
+# Происхождение / физиология горения / навигация / ономастика — PARK.
+# ============================================================
+w:proposal_c036 a w:Proposal ; rdfs:label "c036 — Кхарги и шиклы: первая нечеловеческая раса (овеществление ксеносов)" ;
+    w:hasVerdict w:CANON ; w:updated "2026-06-17"^^xsd:date ;
+    w:summary "Ратифицирован СКЕЛЕТ первой нечеловеческой расы — кхарги (воины-дикари со звездолётами, родоплеменные орды) + приданный мелкий народ шиклы. Овеществляет тень ксеносов minor-powers.md. Кхар/ярь = эфир (inv 1); горение = извлечение, копит Долг (inv 2); переклад на носителя, смерть разряжает разом (inv 3); 4-й способ жить с Долгом (inv 4); НЕ хаос-враг, а сосед-соперник → конфликт ТЛЕЮЩИЙ (inv 5); двусторонняя мотивация, любим их тоже (inv 7). Глубинные вопросы (происхождение, физиология дара, навигация, ономастика, происхождение шиклов) — PARK." .
+
+# --- Кхарги (Faction) ---
+w:faction_khargi a w:Faction ; rdfs:label "Кхарги" ;
+    w:summary "Первая разумная нечеловеческая раса: рослые громкие воины-дикари, что строят звездолёты и живут родоплеменными ордами (родоплеменная обёртка поверх эфирного хайтека, c010). Боец — живой источник эфира: ражем выжигает эфир из себя в накопители (раж = расход, не подъём), извлечение копит Долг (inv 2) на горящем. Кхар/ярь — два регистра одного эфира (inv 1). Зеркало имперскому богатырю (человек-сосуд). НЕ хаос (inv 5), а сосед-соперник: горение возмущает Поток, людские датчики читают как порчу — «путают с хаосом». 4-й, нечеловеческий способ жить с Долгом (inv 4). Ареал — область фронтира, смежная с обжитым человеком краем (границы на картах нет, ползёт). Происхождение/физиология/навигация — PARK." ;
+    w:canonFile "canon/cultures/khargi.md" ; w:introducedBy w:proposal_c036 ; w:status "CANON" .
+w:faction_khargi w:locatedIn w:location_khargi_frontier .
+
+# --- Шиклы (Faction) — приданный мелкий народ ---
+w:faction_shikly a w:Faction ; rdfs:label "Шиклы" ;
+    w:summary "Приданный кхаргам отдельный мелкий народ: щуплые, юркие, языкатые, по пояс рослому кхаргу; гореть не умеют вовсе (в орде «никто»). Выжили незаменимостью: считают добычу, чинят, сбывают, держат кхаргский конец канала торга с людьми (партнёр Вольной лиги/факторов со стороны орды, не замена). Рычаг: перекрой канал — орда без чужого металла/хлеба. «Где шаман держит небо, шикл держит цену.» Происхождение / как прибились к кхаргам — PARK." ;
+    w:canonFile "canon/cultures/khargi.md" ; w:introducedBy w:proposal_c036 ; w:status "CANON" .
+w:faction_shikly w:locatedIn w:location_khargi_frontier .
+w:faction_shikly w:relatedTo w:faction_khargi .   # шиклы прибились к кхаргам; держат их конец торга
+w:faction_shikly w:relatedTo w:faction_traders .   # партнёр Вольной лиги со стороны орды (канал торга)
+
+# --- Кхар / Ярь (Concept) — термины эфира кхаргов ---
+w:concept_khar a w:Concept ; rdfs:label "Кхар (высокий/жреческий термин эфира кхаргов)" ;
+    w:summary "Высокий жреческий термин эфира у кхаргов: то, чем гордятся, чем меряют воина, чем платят шаману (регистр власти). По существу — обычный эфир, Поток (inv 1); раса зовёт его двояко. Разрыв кхар/ярь = классовая трещина, вшитая в язык (шаман говорит «кхар», смертник чувствует «ярь»)." ;
+    w:canonFile "canon/cultures/khargi.md" ; w:introducedBy w:proposal_c036 ; w:status "CANON" .
+w:concept_khar w:relatedTo w:concept_ether, w:concept_yar .
+
+w:concept_yar a w:Concept ; rdfs:label "Ярь (простонародный термин эфира кхаргов)" ;
+    w:summary "То же слово на языке костра и драки (регистр народа): живой жар, что в бойце то полон, то догорает («ярь поднялась», «ярь вышла»). Кхар/ярь = один эфир (inv 1), два регистра. «Сточная ярь» — бесполезно гудящий в разряженном накопителе остаток, которым кхарги жгут костры." ;
+    w:canonFile "canon/cultures/khargi.md" ; w:introducedBy w:proposal_c036 ; w:status "CANON" .
+w:concept_yar w:relatedTo w:concept_ether, w:concept_khar .
+
+# --- Ареал: кхаргский фронтир (Location) ---
+w:location_khargi_frontier a w:Location ; rdfs:label "Кхаргский фронтир" ;
+    w:summary "Область фронтира, смежная с обжитым человеком краем, в которую человечество уперлось при освоении. Граница МЕДЛЕННО ползёт (орды теснят и теснимы). Точных карт нет: орды кочуют, стойбища переносят, людские лоции знают лишь приграничную кромку. Глубина пространства, число орд и миров — PARK." ;
+    w:canonFile "canon/cultures/khargi.md" ; w:introducedBy w:proposal_c036 ; w:status "CANON" .
+
+# --- Разумные отношения с людьми: ТЛЕЮЩИЙ конфликт (соперник, НЕ хаос-враг) + торг ---
+# inv 5: единственный смертельный враг — хаос; кхарги людям соперник, с которым можно и драться, и торговать.
+w:faction_khargi w:opposedTo w:faction_empire .        # тлеющий конфликт: набеги ↔ военные операции (соперник, не истребление)
+w:faction_khargi w:opposedTo w:faction_confederation . # человеческие державы вообще — соперник на границе
+w:faction_khargi w:opposedTo w:faction_republic .
+w:faction_khargi w:relatedTo w:faction_traders .       # торгуют через шиклов / Вольную лигу (контрабанда в обе стороны)
+w:faction_khargi w:relatedTo w:system_filter_faith, w:system_filter_masses, w:system_filter_tech . # 4-й, нечеловеческий способ жить с Долгом (inv 4)
+w:faction_khargi w:relatedTo w:concept_debt, w:concept_khar, w:concept_yar .
