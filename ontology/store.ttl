@@ -1537,3 +1537,18 @@ w:concept_genom_raskol_imperia a w:Concept ; rdfs:label "Геном-раскол
     w:canonFile "canon/systems/technology-baseline.md" ; w:introducedBy w:proposal_c033 ; w:status "CANON" .
 w:concept_genom_raskol_imperia w:relatedTo w:concept_technology_baseline, w:concept_collective_genome, w:concept_porogi_tela, w:concept_holodnaya_snast, w:order_bogatyri, w:concept_blood_line_register .
 w:faction_empire w:holdsDoctrine w:concept_genom_raskol_imperia .
+
+# --- c037: Бытовая искра — всенародное малое черпание, пассивный сток в молёное поле ---
+w:concept_iskra-dar a w:Concept ; rdfs:label "Искра (дар)" ;
+    w:summary "Личная способность имперца самому шевельнуть малый эфир (разбудить лампу касанием, придержать, согреть, унять зверя); навык-данность, задаток ВРОЖДЁН и наследуется по крови (тот же спектр, по которому отбирают детей в богатыри, c033), Церковь его лишь раскрывает — не чудо и не приобретённая магия; спектр от едва-тлеет до крупного дара. Искра = выработка → родит КРОШКУ Долга, что не виснет на человеке, а ПАССИВНО СТЕКАЕТ в молёное поле (как ток в землю); оттого простец цены не чует. Со-имённа искре-мере денег (c024) по корню (душа — проводник эфира), различается контекстом; НЕ намоленный свет-благодать (c032). Черпание мимо поля/обряда (жадное, в обход Церкви) — Долг не стекает, копится грязным, к порче (Инквизиция, c009)." ;
+    w:canonFile "canon/cultures/imperial-economy.md" ; w:introducedBy w:proposal_c037 ; w:status "CANON" .
+w:concept_iskra-dar w:relatedTo w:concept_debt, w:concept_molyonoe-pole, w:concept_namolenny_zapas, w:concept_iskra, w:order_bogatyri .
+w:faction_empire w:relatedTo w:concept_iskra-dar .
+
+w:concept_molyonoe-pole a w:Concept ; rdfs:label "Молёное поле" ;
+    w:summary "Насыщенный, заземлённый к Церкви слой над имперскими мирами, что века обрядов/обителей/треб держат; бытовой Долг искры стекает в него пассивно, как ток в землю, а поле сведено к державному приношению, что несёт совокупный Долг вверх. Истончается без обряда (перестань мир молиться — искра начнёт жечь самого человека); отлучение = отрезание крошки-Долга от стока (копоть, к порче); фронтир = тонкое поле (искрить тяжелее, Долг сходит худо). Дальняя обитель/часовня — ретранслятор стока, подтягивает местную проводимость поля. Снасть Церкви: и милость (цену несёт за простеца даром), и поводок (телесная привязка к державе, инв.7)." ;
+    w:canonFile "canon/cultures/imperial-economy.md" ; w:introducedBy w:proposal_c037 ; w:status "CANON" .
+w:concept_molyonoe-pole w:governedBy w:faction_church .
+w:concept_molyonoe-pole w:relatedTo w:concept_debt, w:concept_iskra-dar, w:concept_namolenny_zapas .
+
+w:proposal_c037 a w:Proposal ; rdfs:label "c037 — Бытовая искра: всенародное малое личное черпание · крошка Долга → пассивный сток в молёное поле · искра-дар≠чудо · три возделанных метода не три природы (инв.4)" ; w:hasVerdict w:CANON ; w:updated "2026-06-18"^^xsd:date .
