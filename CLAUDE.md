@@ -255,6 +255,13 @@ Distilled craft/worldbuilding insights in `notes/lessons.md`. Each lesson has an
 
 A lesson is not promoted to a binding rule unilaterally inside the work that proposed it — **route promotion through a dedicated proposal/review**, the way the research lab routes lesson ratification rather than self-applying it. Lessons can be **RETRACTED** by later evidence.
 
+## Tooling hygiene — НЕ подставляться под классификатор (RULE)
+
+**Никогда не сбрасывать в вывод «бинарно выглядящий» мусор — это может ложно сработать на Usage-Policy классификатор и ЗАБЛОКИРОВАТЬ сессию.** Однажды `cat -A` по кириллице выдал гигантскую стену байт-эскейпов (`M-PM-^B…`), и этот мохибейк-вал словил ложную блокировку («violates Usage Policy»). Правила:
+- **Кириллицу/UTF-8 инспектировать только Read-инструментом или обычным `grep -n`** (без `-A`/`-v`/показа управляющих символов). НЕ гонять по тексту `cat -A`, `od`, `hexdump`, `xxd`, `sed -n l`, `grep --color=always | cat -v` и прочее, что печатает байты/эскейпы.
+- Не пейстить в вывод длинные base64/hex-дампы, бинарь, минифицированные блобы. Если нужно проверить невидимые символы (таб/CR) — Read-инструмент показывает строку как есть; точечно и коротко.
+- Если блок всё же случился — причина почти всегда в таком дампе; убрать команду, перейти на Read/чистый grep, продолжить.
+
 ## Conventions
 
 - **Proposal IDs:** `cNNN` (canon decision), zero-padded, monotonic. Folder: `proposals/YYYYMMDD_cNNN_<slug>/`.
