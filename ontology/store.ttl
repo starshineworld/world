@@ -1585,3 +1585,136 @@ w:faction_khargi w:opposedTo w:faction_republic .
 w:faction_khargi w:relatedTo w:faction_traders .       # торгуют через тшаков / Вольную лигу (контрабанда в обе стороны)
 w:faction_khargi w:relatedTo w:system_filter_faith, w:system_filter_masses, w:system_filter_tech . # 4-й, нечеловеческий способ жить с Долгом (inv 4)
 w:faction_khargi w:relatedTo w:concept_debt, w:concept_khar, w:concept_yar .
+
+# ============================================================
+# c037 — КХАРГИ: ТЕХНИКА / ОРУЖИЕ / ЭЛИТА / ОБЛИК (докрутка c036)
+# Добавляет выращенный эфир-биотех, ярь-метание, разнотипную элиту,
+# облик уголь/жар/гребень (без рогов), анти-рой. Провенанс w:introducedBy w:proposal_c037.
+# ============================================================
+w:proposal_c037 a w:Proposal ; rdfs:label "c037 — Кхарги: техника / оружие / элита / облик (докрутка c036)" ;
+    w:hasVerdict w:CANON ; w:updated "2026-06-19"^^xsd:date ;
+    w:summary "Докрутка c036: ВЫРАЩЕННЫЙ ЭФИР-БИОТЕХ (кхарги растят технику, не строят — культиваторы эфира; туша = та же инженерно подлинная эфир-машина, c010, не рой; рост = потребление запасённой яри, inv 2 чист; мастер задаёт форму = узкое горло; ярь-смола в две стадии → костяно-стеклистая матрица гребня; затравка — живое ядро/святыня; починка по живому краю; точное вырастить нельзя → не-эфирный пласт + торг с людьми по физике; анти-рой — туша именная). ОРУЖИЕ: натиск/холодняк лицо; метание яри — КПД квадратично падает с дистанцией, метатель редок/выгорает/Долг втрое; стяги — кхаргские корабельные эфир-орудия (своё имя). ЭЛИТА: вольница разнотипных мастеров (таран/метатель/якорь-щит; шаман-воин — PARK). ОБЛИК: угольно-базальтовая шкура, синий жар по трещинам = ярь (inv 1), костяной гребень ВМЕСТО рогов (рогов нет), свечение = демаскировка. ROAST 1 цикл, 3 линзы + инженер-гик мандатно (тех-вещь): canon-checker CONSISTENT 0-blk; engineer-geek 5 blocking сцепляющихся → закрыты в ревизии v2 (ярлыки → процедуры); mirror REVISE→CANON (рой-флаг закрыт анти-рой нотой, тон выправлен). Опора пилоту (черпает ~треть пакета)." .
+
+# --- Выращенный эфир-биотех / культивация (Concept) ---
+w:concept_vyrashchennyy_biotech a w:Concept ; rdfs:label "Выращенный эфир-биотех (культивация кхаргов)" ;
+    w:summary "Кхарги не строят технику, а РАСТЯТ её из живого эфир-вещества (корабль-кочевье Драх — туша, не корпус; накопитель, орудие, снаряга): не инженеры, а КУЛЬТИВАТОРЫ ЭФИРА. Туша — та же инженерно подлинная эфирная машина, что державная (лубок поверх машины, c010), на тех же законах Потока — суверенная инженерия на ином принципе, НЕ рой-термитник. Рост = ПОТРЕБЛЕНИЕ запасённой яри, не извлечение (inv 2 чист: Долг уплачен теми, кто набивал; рост не вечный Долг-генератор). Мастер-культиватор задаёт ФОРМУ (как горшечник), не льёт массу → мастеров мало/дороги (узкое горло; большой Драх = труд поколений). Растят у звезды, сезон-другой, на стоянке, не в бою. Точное вырастить нельзя (рост груб/стохастичен) → не-эфирный пласт (кость, доменённый у людей металл, точная механика): люди точат, тшак ставит, кхарг растит вокруг → торг неизбежен по физике (c036). АНТИ-РОЙ: туша — штучное именное рукоделие, гибель = потеря лица, не убыль биомассы." ;
+    w:canonFile "canon/cultures/khargi.md" ; w:introducedBy w:proposal_c037 ; w:status "CANON" .
+w:concept_vyrashchennyy_biotech w:relatedTo w:concept_yar, w:concept_yar_smola, w:concept_zatravka, w:concept_debt .
+
+# --- Ярь-смола (Concept) ---
+w:concept_yar_smola a w:Concept ; rdfs:label "Ярь-смола (живая эфир-смола культивации)" ;
+    w:summary "Едкая живая эфир-смола, рабочее тело культивации, в ДВЕ СТАДИИ: свежая БУДИТ мёртвое эфир-вещество в рост (мастер «травит» затравку, из неё прёт нарост); отгорев, ЗАСТЫВАЕТ в костяно-стеклистую матрицу — то же вещество, что в гребне кхарга (облик и техника одной породы). Цикл: затравка → травление → формовка ярью → отжиг. Починка — по ЖИВОМУ краю (на мёртвом холодном не возьмётся; Драх рубцуется, болеет, голодает — туша живая)." ;
+    w:canonFile "canon/cultures/khargi.md" ; w:introducedBy w:proposal_c037 ; w:status "CANON" .
+w:concept_yar_smola w:relatedTo w:concept_yar, w:concept_vyrashchennyy_biotech, w:concept_zatravka .
+
+# --- Затравка (Concept) — живое ядро роста, святыня орды ---
+w:concept_zatravka a w:Concept ; rdfs:label "Затравка (живое ядро роста, святыня орды кхаргов)" ;
+    w:summary "Живое ядро роста, СВЯТЫНЯ орды: то, от чего мастер ведёт нарост. С нуля не вырастишь — только ОТДЕЛИШЬ от живой туши, оттого затравок наперечёт: второе узкое горло культивации (после редких мастеров) и заветная мишень." ;
+    w:canonFile "canon/cultures/khargi.md" ; w:introducedBy w:proposal_c037 ; w:status "CANON" .
+w:concept_zatravka w:relatedTo w:concept_vyrashchennyy_biotech, w:concept_yar_smola .
+
+# --- Метание яри (Concept) — кхаргский дальнобой ---
+w:concept_metanie_yari a w:Concept ; rdfs:label "Метание яри (кхаргский эфир-дальнобой)" ;
+    w:summary "Боец-метатель выбрасывает направленный ЭФИР-РАЗРЯД (сгусток яри) на расстояние. Разряд, покинув тело, РАССЕИВАЕТСЯ в Потоке (заряд без проводника): КПД падает КВАДРАТИЧНО с дистанцией, точность плывёт. Долетевший удар стоит метателю в разы больше яри, чем тот же урон в упор → хорош по большой цели (борт), плох по бегущему бойцу; холодняк/натиск энергетически выгоднее и остаются лицом расы. Метатель редок, выгорает, копит Долг втрое (inv 2); перед броском «разгорается» → демаскирован." ;
+    w:canonFile "canon/cultures/khargi.md" ; w:introducedBy w:proposal_c037 ; w:status "CANON" .
+w:concept_metanie_yari w:relatedTo w:concept_yar, w:concept_debt .
+
+# --- Типы элиты: вольница разнотипных мастеров горения (Concept) ---
+w:concept_voin_taran a w:Concept ; rdfs:label "Таран-богатырь (тип кхаргской элиты)" ;
+    w:summary "Лицо натиска: прёт в рост, горит во всю мощь, ломит строй в упор. Удар из тела бьёт прямо, без потерь — дёшев и страшен. Вольница прославленных одиночек (не орден, не каста-арбитры)." ;
+    w:canonFile "canon/cultures/khargi.md" ; w:introducedBy w:proposal_c037 ; w:status "CANON" .
+w:concept_voin_taran w:relatedTo w:faction_khargi, w:concept_yar .
+
+w:concept_voin_metatel a w:Concept ; rdfs:label "Метатель (тип кхаргской элиты — дальнобой ярью)" ;
+    w:summary "Тип элиты: дальнобой ярью (см. concept_metanie_yari). Редок, ценен, выгорает быстро — «ходячий накопитель», Долг втрое." ;
+    w:canonFile "canon/cultures/khargi.md" ; w:introducedBy w:proposal_c037 ; w:status "CANON" .
+w:concept_voin_metatel w:relatedTo w:faction_khargi, w:concept_metanie_yari .
+
+w:concept_voin_yakor a w:Concept ; rdfs:label "Якорь / щит (тип кхаргской элиты — гасит/выпивает чужой разряд)" ;
+    w:summary "Зеркало метателю: встречным горением РАССЕИВАЕТ летящий чужой сгусток (тот и так распадается — якорь подгоняет распад) ЛИБО ВЫПИВАЕТ чужой разряд в свой накопитель — трофеит вражью ярь. Тратит СВОЮ ярь, чтоб гасить чужую: не «стена из ничего», а встречное горение." ;
+    w:canonFile "canon/cultures/khargi.md" ; w:introducedBy w:proposal_c037 ; w:status "CANON" .
+w:concept_voin_yakor w:relatedTo w:faction_khargi, w:concept_metanie_yari, w:concept_yar .
+
+w:concept_voin_shaman a w:Concept ; rdfs:label "Шаман-воин (тип кхаргской элиты — PARK, на вырост)" ;
+    w:summary "На вырост боевой тип элиты: бьёт не файрболом, а ОБРУШИВАЕТ чужой отложенный Долг разом (inv 3: подвиг = долг разом — срыв, жертва, расплата) — страшен, дорог, редок. Механика и место в орде — PARK (грань inv 3, страшный одиночка-легенда; не в пилот)." ;
+    w:canonFile "canon/cultures/khargi.md" ; w:introducedBy w:proposal_c037 ; w:status "PARK" .
+w:concept_voin_shaman w:relatedTo w:faction_khargi, w:concept_debt .
+
+# --- Стяг — кхаргское корабельное эфир-орудие (Concept) ---
+w:concept_styag a w:Concept ; rdfs:label "Стяг (кхаргское корабельное эфир-орудие)" ;
+    w:summary "Выращенное орудие Драха и боевых туш, мечет сгусток яри по большим бортам (космос-война, где цель велика, а распад на счёт борта мал). Зовут СТЯГАМИ — своё имя, не людское «эфир-орудие» (то занято державами, c012/c026)." ;
+    w:canonFile "canon/cultures/khargi.md" ; w:introducedBy w:proposal_c037 ; w:status "CANON" .
+w:concept_styag w:relatedTo w:concept_metanie_yari, w:concept_vyrashchennyy_biotech, w:faction_khargi .
+
+# --- Костяной гребень — облик (Concept) ---
+w:concept_kostyanoy_greben a w:Concept ; rdfs:label "Костяной гребень (облик кхарга — ВМЕСТО рогов)" ;
+    w:summary "Гряда наростов вдоль черепа и хребта кхарга — ВМЕСТО рогов; то же костяно-смоляное вещество, что в выращенной туше (кхарг и сам наполовину «выращен»). По гребню идут синие трещины горящей яри (inv 1); силуэт и хват-место разом («за гребень»). РОГОВ у кхаргов НЕТ — рог чужой штамп, снят (originality, L35/L38). Облик в целом: угольно-базальтовая шкура, синий жар по трещинам = ярь (тон удаль/гордость, не мерзость); свечение = демаскировка горящего." ;
+    w:canonFile "canon/cultures/khargi.md" ; w:introducedBy w:proposal_c037 ; w:status "CANON" .
+w:concept_kostyanoy_greben w:relatedTo w:concept_yar, w:concept_yar_smola, w:faction_khargi .
+
+# --- Связи c037-сущностей с расой ---
+w:faction_khargi w:relatedTo w:concept_vyrashchennyy_biotech, w:concept_yar_smola, w:concept_zatravka,
+    w:concept_metanie_yari, w:concept_styag, w:concept_kostyanoy_greben,
+    w:concept_voin_taran, w:concept_voin_metatel, w:concept_voin_yakor, w:concept_voin_shaman .
+
+# ============================================================
+# WORK: пилот «Первый набег» (кхарги, stories/tarh) — НАРРАТИВ
+# Провенанс w:appearsIn → произведение (НЕ канон: канон расы — c036).
+# Названные в прозе места/событие/персонажи. Имён больше прозы — НЕ выдумано.
+# ============================================================
+
+w:work_pervyy_nabeg a w:Work ; rdfs:label "«Первый набег» (пилот, кхарги, stories/tarh)" ;
+    w:summary "Пилот глазами новичка-кхарга Тарха: тусклый горящий идёт во второй линии (волок) на первый большой набег орды; невольно валит крупного чужого и выдирает соперника Грыма, обрастает фальшивой славой. 4 части, ~11.4k слов; голос bujnaya-udal." .
+
+# --- Драх — стан-корабль орды (Location) ---
+w:location_drah a w:Location ; rdfs:label "Драх (стан-корабль кхаргской орды)" ;
+    w:appearsIn w:work_pervyy_nabeg ; w:status "WORK" ;
+    w:summary "Кочевье кхаргской орды нырком в пустоте: тёплое гудящее нутро-брюхо без видимого края, ярусы/закутки/костяные мостки над пропастью, костры на сточной яри, стан кишит (бойцы, самки, мелкота, тшаки). Подаётся как живой зверь (стены тёплые, чуть ходят, «дышит»); в финале раскрывается как корабль — створ-шов в носу открывается в пустоту (чернота без дна, синие точки-звёзды), орда идёт нырком на цель." .
+w:location_drah w:locatedIn w:location_khargi_frontier .
+
+# --- Людской фактор-борт — цель набега (Location) ---
+w:location_factor_bort_nabeg a w:Location ; rdfs:label "Людской пограничный фактор-борт (цель «Первого набега», безымянный)" ;
+    w:appearsIn w:work_pervyy_nabeg ; w:status "WORK" ;
+    w:summary "Чужой корабль в пустоте — цель набега орды: громадина с Драх размером, борт выгнут дугой, жёлтые ровные огни (не синяя кхаргская ярь); тесное бледное нутро с узкими ходами, мёртвый кислый холод. Назван в задаче как людской пограничный фактор-борт; имя в прозе не дано. Внутри — светлокожие безрогие люди (один named-less чужак с круглыми белыми глазами, кривой железкой — «живой, дышит»)." .
+w:location_factor_bort_nabeg w:locatedIn w:location_khargi_frontier .
+
+# --- Событие: Первый набег Тарха (Event) — дата внутримировая не закреплена ---
+w:event_pervyy_nabeg a w:Event ; rdfs:label "Первый набег Тарха" ;
+    w:appearsIn w:work_pervyy_nabeg ; w:status "WORK" ;
+    w:summary "Налёт кхаргской орды (стан-корабль Драх) на людской пограничный фактор-борт в пустоте: горящие ломают борт, волок тащит добычу, орда уходит с трофеями. Новичок Тарх во второй линии невольно валит крупного чужого и выдирает Грыма из-под смерти (со страху, зажмурясь) — обрастает фальшивой славой («Тарх-Зажмурься»). Дата внутримировая НЕ закреплена (нарративное событие пилота, эпоха не указана)." .
+w:event_pervyy_nabeg w:participatesIn w:character_tarh, w:character_garl, w:character_cvikk, w:character_grym, w:character_groh, w:character_veksha .
+
+# --- Персонажи пилота (Character) ---
+w:character_tarh a w:Character ; rdfs:label "Тарх (он же «Тарх-Зажмурься»)" ;
+    w:appearsIn w:work_pervyy_nabeg ; w:status "WORK" ; w:memberOf w:faction_khargi ; w:locatedIn w:location_drah ;
+    w:participatesIn w:event_pervyy_nabeg ;
+    w:summary "POV-герой пилота: молодой рослый кхарг-новичок, ТУСКЛЫЙ горящий (яри мало — «язычок с палец»). Берут на волок (вторую линию) по слову Гарла и крутёжке Цвикка. Невольно валит крупного чужого и выдирает Грыма зажмурясь, со страху — обрастает фальшивой славой. К финалу учится «гореть вполнакала» (придержал ярь, не выпалил на публику). Кличка-легенда — «Тарх-Зажмурься» (пустил Цвикк)." .
+w:character_tarh w:relatedTo w:character_garl, w:character_cvikk, w:character_grym .
+
+w:character_garl a w:Character ; rdfs:label "Гарл" ;
+    w:appearsIn w:work_pervyy_nabeg ; w:status "WORK" ; w:memberOf w:faction_khargi ; w:locatedIn w:location_drah ;
+    w:participatesIn w:event_pervyy_nabeg ;
+    w:summary "Старый седой горящий, тусклый-тлеющий — наставник Тарха («я тебя собой брал, не ярью»). Ручается за него перед Грохом, ставит на волок, на деле прикрывает спиной и осаживает от геройства («гори вполнакала»). По молодости «пересидел» близко к обрядовому костру Векши (перегрелся), оттого нынче тлеет — несёт цену чужой/своей славы; видит Тарха насквозь и не выдаёт. В финале подмигивает." .
+w:character_garl w:relatedTo w:character_tarh, w:character_veksha .
+
+w:character_cvikk a w:Character ; rdfs:label "Цвикк" ;
+    w:appearsIn w:work_pervyy_nabeg ; w:status "WORK" ; w:memberOf w:faction_tshaki ; w:locatedIn w:location_drah ;
+    w:participatesIn w:event_pervyy_nabeg ;
+    w:summary "Тшак, кореш Тарха: счетовод-барыга при шнуре с костяшками, держит торг/добычу (крепкое↔серое, «канал»). Раздувает славу Тарха ради собственной выгоды («подорожал ты на целый стан»), пускает кличку «Тарх-Зажмурься». Своя правда: горящий взял — а тшак из взятого цену сделал; «голова на волоке без надобности»." .
+w:character_cvikk w:relatedTo w:character_tarh .
+
+w:character_grym a w:Character ; rdfs:label "Грым" ;
+    w:appearsIn w:work_pervyy_nabeg ; w:status "WORK" ; w:memberOf w:faction_khargi ; w:locatedIn w:location_drah ;
+    w:participatesIn w:event_pervyy_nabeg ;
+    w:summary "Яркий горящий («лысый»), которого Тарх невольно опозорил у костра (Грым «сам упал»). Затаил; в набеге его прижимает крупный чужой — Тарх зажмурясь выдирает его из-под смерти. Принять славу спасителя не может, уходит молча: «Сам бы вылез», «Ещё поглядим, чей костёр» — посаженный антагонист-узел на будущее." .
+w:character_grym w:relatedTo w:character_tarh .
+
+w:character_groh a w:Character ; rdfs:label "Грох" ;
+    w:appearsIn w:work_pervyy_nabeg ; w:status "WORK" ; w:memberOf w:faction_khargi ; w:locatedIn w:location_drah ;
+    w:participatesIn w:event_pervyy_nabeg ;
+    w:summary "Матёрый воин-вождь набора: кличет в дело, держит жар за плечами без вспышки, строит линии (горящие вперёд, волок за ними). Сперва гонит Тарха («слаб, тлеешь — не горишь»), берёт по поруке Гарла и доводу Цвикка про волок. После набега громко канонизирует славу новичка («большого свалил, нашего выдрал — удалой да скромный»)." .
+
+w:character_veksha a w:Character ; rdfs:label "Векша" ;
+    w:appearsIn w:work_pervyy_nabeg ; w:status "WORK" ; w:memberOf w:faction_khargi ; w:locatedIn w:location_drah ;
+    w:participatesIn w:event_pervyy_nabeg ;
+    w:summary "Старший над огнём — ШАМАН орды (счёт Долгу, большой обряд на дорогу): сидит над светлыми нитями-зёрнами (свой счёт, не цокающие костяшки тшака), вяжет орде дорогу/нырок, кличет молодых погуще — те горят на обряд, иные гаснут (зерно сползает и тухнет). Измученная выгоревшая каста (c036): «кто горит — тот и платит, не сразу только», «долг его выпил». Зовёт Тархово тепло высоким словом «кхар» (не костровым «ярь»). Знает про Гарла — тот к этому костру «близко сидел»." .
