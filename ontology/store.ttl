@@ -1552,3 +1552,68 @@ w:concept_molyonoe-pole w:governedBy w:faction_church .
 w:concept_molyonoe-pole w:relatedTo w:concept_debt, w:concept_iskra-dar, w:concept_namolenny_zapas .
 
 w:proposal_c037 a w:Proposal ; rdfs:label "c037 — Бытовая искра: всенародное малое личное черпание · крошка Долга → пассивный сток в молёное поле · искра-дар≠чудо · три возделанных метода не три природы (инв.4)" ; w:hasVerdict w:CANON ; w:updated "2026-06-18"^^xsd:date .
+
+# ============================================================
+# Книга «Смотритель» (#86) — ч.1-7 [WORK]
+# Драматизирует навигацию-раздвоение (c032), смотрителя (c025/c032), половодье (c027),
+# невидный долг (c031), технологический ярус (c033). Канон НЕ вводит — w:appearsIn.
+# Имена/места, которых НЕТ в прозе, НЕ выдуманы: сама маяк-станция и её сектор/порог
+# безымянны (зовётся «порог Заряни» по миру, что эвакуируют); у Радимира нет отчества;
+# у Вари (невеста) НЕТ фамилии в прозе — «Звонецкая» из брифа НЕ внесена.
+# ============================================================
+w:work_smotritel a w:Work ; rdfs:label "книга «Смотритель» (#86)" ;
+    w:dramatizes w:concept_smotritel, w:concept_razdvoenie_navigatsii, w:concept_monah_navigator, w:concept_navigatsiya_potokom, w:concept_polovode_temp, w:concept_eskalatsiya_sveta, w:concept_nevidny_dolg, w:concept_mayak_stantsiya .
+
+# --- Места ---
+w:location_porog_zaryani a w:Location ; rdfs:label "Порог Заряни (гиблый порог у маяк-станции)" ;
+    w:appearsIn w:work_smotritel ; w:status "WORK" ;
+    w:summary "Гиблый порог на фронтире, который читает маяк-станция Радимира: сектор у края обжитого (снаружи пустота без звёзд), за ним глухой Поток. Половодье плывущего рубца у Заряни → эвакуация (ч.2). Сама станция/сектор в прозе БЕЗЫМЯННЫ — «порог» зовётся по миру Зарянь, что эвакуируют. Тип — гиблый порог + маяк-станция (c025/c032)." .
+w:location_obitel_treh_svechey a w:Location ; rdfs:label "Обитель Трёх Свечей" ;
+    w:appearsIn w:work_smotritel ; w:status "WORK" ;
+    w:summary "Обитель монахов-навигаторов (ч.6); из неё послушник-навигатор брат Елисей на борту «Голубица». Институт ордена — w:order_navigatory (c032, полный устав в очереди)." .
+w:location_udel_zarechnyh a w:Location ; rdfs:label "Удел Заречных (родовое гнездо)" ;
+    w:appearsIn w:work_smotritel ; w:status "WORK" ;
+    w:summary "Фронтирный имперский эфир-мир/удел — родовое дворянское гнездо рода Заречных (ч.4, память Радимира): дом с укладом, галерея предков на столетия, родовой помянник (Регистр рода c003/c031), домовая часовня-намоленность, дворня; эфир-свет/изотоп-грев/домовой приёмник/дроны-обходчики рядом с фронтирной простотой. Конюшня, поля, причал-под-борт. Система/мир по имени в прозе не названы." .
+
+# --- Борта (Artifact — узлы переклички; имена из прозы) ---
+w:ship_svirelka a w:Artifact ; rdfs:label "Борт «Свирелка» (грузовой)" ;
+    w:appearsIn w:work_smotritel ; w:status "WORK" ;
+    w:summary "Малый грузовой борт, идёт на Острожье (ч.1): первая проводка Радимира под — немой нырок по пеленгу, монах ведёт верой, вышел чисто у Острожья." .
+w:ship_zvonnitsa a w:Artifact ; rdfs:label "Борт «Звонница»" ;
+    w:appearsIn w:work_smotritel ; w:status "WORK" ;
+    w:summary "Борт в половодье (ч.2): молодой монах-навигатор ослеп (Рана слепит подлинность c027), нащупал казённый пеленг Радимира и держался за него — Радимир провёл его голосом, успел за уступ до провала. Цена-с-лицом каплей." .
+w:ship_golubitsa a w:Artifact ; rdfs:label "Борт «Голубица» (малый)" ;
+    w:appearsIn w:work_smotritel ; w:status "WORK" ;
+    w:summary "Малый борт с поклажей и душами с подвижки (ч.6); навигатор — послушник брат Елисей (обитель Трёх Свечей), на борту капитан и эвакуируемые, среди них мальчик Сёмка. Радимир обкатывает зелёного навигатора на пеленге перед немым нырком." .
+w:ship_karavay a w:Artifact ; rdfs:label "Борт «Каравай» (грузовик-окислитель)" ;
+    w:appearsIn w:work_smotritel ; w:status "WORK" ;
+    w:summary "Тяжёлый грузовик с промышленным окислителем под пломбой (ч.7), капитан Тимоша, машинист Гринька. В триаже Радимир ПРИДЕРЖИВАЕТ его у порога на химтяге (запаса бака на тяжёлый — впритык, резерв-пол свят) — груз застрянет (сцепка ч.9: окислитель → кустарный движок c032 §3)." .
+
+# --- Люди (Character, w:appearsIn) ---
+w:character_radimir_zarechny a w:Character ; rdfs:label "Радимир Заречный (смотритель)" ;
+    w:appearsIn w:work_smotritel ; w:status "WORK" ; w:memberOf w:faction_empire ; w:locatedIn w:location_porog_zaryani ;
+    w:summary "POV-протагонист книги: молодой дворянин рода Заречных, мирской смотритель на одиноком маяке у гиблого порога (c025/c032 — невидный долг выше славы, c031). Держит станцию/приборы/пеленг живыми; ведёт нырки бортов вдвоём с монахами-навигаторами (раздвоение, c032). Отчества в прозе нет." .
+w:character_radimir_zarechny w:relatedTo w:concept_smotritel, w:concept_nevidny_dolg .
+w:character_baken a w:Character ; rdfs:label "Бакен (дежурный дальнего узла, наставник)" ;
+    w:appearsIn w:work_smotritel ; w:status "WORK" ; w:memberOf w:faction_empire ;
+    w:summary "Сиплый голос за тридевять нырков — дежурный смотритель/диспетчер дальнего узла связи, наставническая фигура Радимиру (зовёт «барчук»). Только по эфир-связи (ч.1-5); зеркало к зелёному Елисею (ч.6)." .
+w:character_varya a w:Character ; rdfs:label "Варя (невеста Радимира)" ;
+    w:appearsIn w:work_smotritel ; w:status "WORK" ;
+    w:summary "Невеста Радимира; присутствует письмом (ч.4) — нежность под подколкой, «коротко, длинных не дочитываю», реплика-якорь «огонь не урони и сам не погасни; назад мне нужен целый, а не герой». Держит удел Заречных, любит криво ходящего старого дрона. ФАМИЛИИ в прозе НЕТ (не выдумана)." .
+w:character_elisey a w:Character ; rdfs:label "Брат Елисей (послушник-навигатор)" ;
+    w:appearsIn w:work_smotritel ; w:status "WORK" ; w:memberOf w:faction_church ; w:locatedIn w:location_obitel_treh_svechey ;
+    w:summary "Молодой послушник-навигатор обители Трёх Свечей (до пострига, ещё не инок), навигатор борта «Голубица» (ч.6); первый раз на этой тропе, зелёный, страх через действие. Радимир — наставнический хребет; провёл его немым нырком за порог. Доопределяет отложенный устав ордена (c032)." .
+w:character_syomka a w:Character ; rdfs:label "Сёмка (Семён, мальчик-эвакуируемый)" ;
+    w:appearsIn w:work_smotritel ; w:status "WORK" ;
+    w:summary "Семилетний мальчик на борту «Голубица» (ч.6), эвакуируют к тётке («наш город повело»). Звонкий, «несёт пост» на связи, просит фокус, удивляется, что маяк один. Цена-с-лицом; «ещё свидимся» — посев ч.11/14." .
+w:character_timosha a w:Character ; rdfs:label "Капитан Тимоша (Тимофей, борт «Каравай»)" ;
+    w:appearsIn w:work_smotritel ; w:status "WORK" ; w:locatedIn w:location_porog_zaryani ;
+    w:summary "Немолодой капитан грузовика «Каравай» (ч.7): «Тимофей по святцам, да отвык». Усталая основательность человека, что всю жизнь возит чужое и привык ждать; считает не хуже Радимира, принял триаж без обиды. Остаётся придержанным у порога." .
+w:character_grinka a w:Character ; rdfs:label "Машинист Гринька (Гордей, борт «Каравай»)" ;
+    w:appearsIn w:work_smotritel ; w:status "WORK" ; w:locatedIn w:location_porog_zaryani ;
+    w:summary "Молодой машинист грузовика «Каравай» (ч.7): «Гринькой звать, Гордеем по бумаге». Обрадовался, что маяк живой, светит; всему рад по молодости. Спит/не спит в заднем отсеке, пока Радимир держит грузовик у кромки." .
+
+# --- Связи бортов с навигаторами/людьми ---
+w:ship_golubitsa w:locatedIn w:location_porog_zaryani .
+w:ship_karavay w:locatedIn w:location_porog_zaryani .
+w:character_elisey w:relatedTo w:concept_monah_navigator, w:order_navigatory .
