@@ -1552,3 +1552,50 @@ w:concept_molyonoe-pole w:governedBy w:faction_church .
 w:concept_molyonoe-pole w:relatedTo w:concept_debt, w:concept_iskra-dar, w:concept_namolenny_zapas .
 
 w:proposal_c037 a w:Proposal ; rdfs:label "c037 — Бытовая искра: всенародное малое личное черпание · крошка Долга → пассивный сток в молёное поле · искра-дар≠чудо · три возделанных метода не три природы (инв.4)" ; w:hasVerdict w:CANON ; w:updated "2026-06-18"^^xsd:date .
+
+# ============================================================
+# Книга «Смотритель» (#86) — НАРРАТИВ (DRAFT), драматизирует навигацию Потоком (c025→c032)
+# и смотрителя (w:concept_smotritel). НЕ вводит канон. Провенанс именных бортов/лиц — w:appearsIn (НЕ introducedBy).
+# ============================================================
+w:work_smotritel a w:Work ; rdfs:label "Книга «Смотритель» (#86)" ;
+    w:summary "Книга про мирского смотрителя Радимира на одиноком маяк-станции у гиблого порога на имперском фронтире (навигация Потоком c032; смотритель w:concept_smotritel). Драматизирует навигацию/половодье/раздвоение монах↔мирской, канон не вводит. Держава: Святая Империя Земли." .
+w:work_smotritel w:dramatizes w:concept_smotritel, w:concept_mayak_stantsiya, w:concept_peleng, w:concept_polovode, w:concept_navigatsiya_potokom, w:concept_nevidny_dolg .
+
+# --- Именные борта книги «Смотритель» (ч.7 «Одно ушко» + ретроспективно ч.1/2/6) ---
+w:ship_zoryanka a w:Artifact ; rdfs:label "Борт «Зорянка»" ;
+    w:appearsIn w:work_smotritel ; w:status "WORK" ;
+    w:summary "Лёгкий борт, эвакуация: две души и тюк, шёл наружу к державе. Ч.7: встал первым в очередь у порога, проведён парой (по основному шву). Прошёл." .
+w:ship_pichuga a w:Artifact ; rdfs:label "Борт «Пичуга»" ;
+    w:appearsIn w:work_smotritel ; w:status "WORK" ;
+    w:summary "Лёгкий борт, мать с восемью детьми из проседающего сектора. Ч.7: проведён парой по запасному шву; смотритель додержал нить руками по сужающемуся целому краю, пока прореха грызла шов. Прошёл." .
+w:ship_veretentse a w:Artifact ; rdfs:label "Борт «Веретёнце»" ;
+    w:appearsIn w:work_smotritel ; w:status "WORK" ;
+    w:summary "Лёгкий борт, старик-навигатор на борту, шёл наружу с поклажей. Ч.7: сорвался в глухомань на окончательно лопнувшем запасном шве — смотритель вытащил метку на руках назад к кромке, вернул в очередь; затем проведён по одному тракту. Спасён, прошёл." .
+w:ship_lasonka a w:Artifact ; rdfs:label "Борт «Ласонька»" ;
+    w:appearsIn w:work_smotritel ; w:status "WORK" ;
+    w:summary "Лёгкий борт, пустой, шёл внутрь к сектору на подмогу — взять оттуда людей. Ч.7: проведён по одному тракту. Прошёл." .
+w:ship_strizhok a w:Artifact ; rdfs:label "Борт «Стрижок»" ;
+    w:appearsIn w:work_smotritel ; w:status "WORK" ;
+    w:summary "Лёгкий борт, навигатор — зелёный послушник до пострига. Ч.7: проведён последним, впритык, за пять минут до вала половодья. Прошёл." .
+w:ship_karavay a w:Artifact ; rdfs:label "Борт «Каравай»" ;
+    w:appearsIn w:work_smotritel ; w:status "WORK" ;
+    w:summary "Грузовик, в трюме промышленный окислитель под пломбой, шёл на верфи внутрь. Ч.7: широкий след = двойная сшивка = ~40 мин (= два лёгких); ПРИДЕРЖАН у порога на химтяге ради двоих лёгких с людьми, остался ждать (сцепка вперёд — ч.9, окислитель). Капитан Тимоша, машинист Гринька." .
+w:ship_svirelka a w:Artifact ; rdfs:label "Борт «Свирелка»" ;
+    w:appearsIn w:work_smotritel ; w:status "WORK" ;
+    w:summary "Именной борт, появляется в книге «Смотритель» (ч.1). Деталь по прозе ч.1." .
+w:ship_zvonnitsa a w:Artifact ; rdfs:label "Борт «Звонница»" ;
+    w:appearsIn w:work_smotritel ; w:status "WORK" ;
+    w:summary "Именной борт, появляется в книге «Смотритель» (ч.2). Деталь по прозе ч.2." .
+w:ship_golubitsa a w:Artifact ; rdfs:label "Борт «Голубица»" ;
+    w:appearsIn w:work_smotritel ; w:status "WORK" ;
+    w:summary "Именной борт, появляется в книге «Смотритель» (ч.6). Деталь по прозе ч.6." .
+
+# --- Персонажи книги «Смотритель» (ч.7) ---
+w:character_timosha a w:Character ; rdfs:label "Тимоша (Тимофей)" ;
+    w:appearsIn w:work_smotritel ; w:status "WORK" ;
+    w:summary "Капитан грузовика «Каравай»; немолодой, всю жизнь возит чужое, усталая основательность возчика. Ч.7: без обиды принимает придержание ради лёгких с людьми («железо постоит»), по-хозяйски велит смотрителю поесть и приглядывает. Цена-с-лицом." .
+w:character_grinka a w:Character ; rdfs:label "Гринька (Гордей)" ;
+    w:appearsIn w:work_smotritel ; w:status "WORK" ;
+    w:summary "Машинист грузовика «Каравай», первый рейс, молодой; обрадовался живому маяку («гляди, дядь Тимоша, маяк живой, светит»). На придержанном «Каравае». Цена-с-лицом (живой голос ДО)." .
+w:character_timosha w:locatedIn w:ship_karavay .
+w:character_grinka w:locatedIn w:ship_karavay .
