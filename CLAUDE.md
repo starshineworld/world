@@ -152,7 +152,7 @@ Keeper model (from Starshine) + delegate-everything (from the research lab):
 - **Specialists (defined in `.claude/agents/`):**
   - **`prose-drafter`** — writes prose/canon drafts in the owner's target style.
   - **ROAST panel** — run as the adversarial review (complementary lenses, each owns a different failure mode):
-    - **`mirror-editor`** — the *owner's mirror*: a professional editor + discerning reader that judges craft, tone, and meaning the way the owner would. It calibrates against `notes/owner-taste.md`.
+    - **`mirror-editor`** — the *owner's mirror*: a professional editor + discerning reader that judges craft, tone, and meaning the way the owner would. It calibrates against **both** owner-taste layers — base `notes/owner-taste.md` + the reviewed work's per-work `<work>/owner-taste.md` (see *The mirror's learning loop*).
     - **`canon-checker`** — the pedantic *canon/consistency* enforcer ("канондрочер"): verifies every world-claim against `canon/`, the ontology, glossary, timeline, and numbers (the WORLD's truth).
     - **`continuity-checker`** — the *script-supervisor*: verifies the text against ITSELF — props, blocking (who-sits-where), elapsed-time/timing, who-knows-what-when, set-up↔pay-off. Ignores the world bible; asks only "does this scene contradict itself?" Mandatory on any prose longer than a vignette. (Distinct from `canon-checker`: world-truth vs in-story logic.)
     - **`engineer-geek`** (инженер-гик) — the *hard-engineering* lens: takes the world's physics as given and audits the engineering ON TOP of it — is a device/procedure/fix/number mechanically plausible, free of handwaving/deus-ex, self-consistent, numerically sane — AND **technically interesting** (concrete procedure, cost, risk, clever-but-grounded kludge, Weir/«Марсианин» texture). Distinct from `canon-checker` (world facts) and `continuity-checker` (in-scene logic). **Mandatory for tech-heavy work** (e.g. «Смотритель»: station/instruments/dive/jury-rig/перечёрп); run in the ROAST panel alongside the others.
@@ -225,7 +225,7 @@ While the corpus is small, `wiki/index.md` and `ontology/store.ttl` are the entr
 
 ## Artifact maintenance: living body + capture log (RULE)
 
-Every **descriptive / knowledge artifact** — `canon/` files, agent instructions in `.claude/agents/`, `notes/owner-taste.md`, `notes/lessons.md`, `styles/` cards, `_method.md`, the image palette, etc. — is kept as a **coherent harmonious body** (its truth, written in the artifact's proper register; for `canon/` that register is the **«голос Свода»**, `styles/_svod.md` — a **layered** voice: a Свод base + a **domain overlay** (державный / инженерный / военный / конфедератский / …), **declared explicitly** in each doc's frontmatter `voice:` and refined per-section so it is never lost and always reproducible) — **not** as an ever-growing graveyard of dated bullets.
+Every **descriptive / knowledge artifact** — `canon/` files, agent instructions in `.claude/agents/`, `notes/owner-taste.md` (+ per-work `<work>/owner-taste.md`), `notes/lessons.md`, `styles/` cards, `_method.md`, the image palette, etc. — is kept as a **coherent harmonious body** (its truth, written in the artifact's proper register; for `canon/` that register is the **«голос Свода»**, `styles/_svod.md` — a **layered** voice: a Свод base + a **domain overlay** (державный / инженерный / военный / конфедератский / …), **declared explicitly** in each doc's frontmatter `voice:` and refined per-section so it is never lost and always reproducible) — **not** as an ever-growing graveyard of dated bullets.
 
 Maintenance has two speeds:
 - **Fast path (capture).** A new finding, correction, or update is recorded **immediately** — appended as a dated line to a short **«Лог»/changelog buffer** at the artifact's end (frictionless, doesn't disrupt the body mid-flow), or applied as a direct edit if trivial. Speed of capture must never be the bottleneck.
@@ -248,6 +248,13 @@ Distilled craft/worldbuilding insights in `notes/lessons.md`. Each lesson has an
 - **CONFIRMED** — load-bearing, stable.
 
 A lesson is not promoted to a binding rule unilaterally inside the work that proposed it — **route promotion through a dedicated proposal/review**, the way the research lab routes lesson ratification rather than self-applying it. Lessons can be **RETRACTED** by later evidence.
+
+## Tooling hygiene — НЕ подставляться под классификатор (RULE)
+
+**Никогда не сбрасывать в вывод «бинарно выглядящий» мусор — это может ложно сработать на Usage-Policy классификатор и ЗАБЛОКИРОВАТЬ сессию.** Однажды `cat -A` по кириллице выдал гигантскую стену байт-эскейпов (`M-PM-^B…`), и этот мохибейк-вал словил ложную блокировку («violates Usage Policy»). Правила:
+- **Кириллицу/UTF-8 инспектировать только Read-инструментом или обычным `grep -n`** (без `-A`/`-v`/показа управляющих символов). НЕ гонять по тексту `cat -A`, `od`, `hexdump`, `xxd`, `sed -n l`, `grep --color=always | cat -v` и прочее, что печатает байты/эскейпы.
+- Не пейстить в вывод длинные base64/hex-дампы, бинарь, минифицированные блобы. Если нужно проверить невидимые символы (таб/CR) — Read-инструмент показывает строку как есть; точечно и коротко.
+- Если блок всё же случился — причина почти всегда в таком дампе; убрать команду, перейти на Read/чистый grep, продолжить.
 
 ## Conventions
 
