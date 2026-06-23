@@ -1,12 +1,12 @@
 ---
-id: c041
+id: c042
 title: Арсенал орды — холодняк, закидалы, клич «ГОРИ!»
 type: culture
 status: CANON
 updated: 2026-06-22
 ---
 
-# Вердикт c041 — CANON
+# Вердикт c042 — CANON
 
 Правка владельца по пилоту (две реплики): (1) клич «ГОРИ!» как замена вахаскому кличу — пусть **работает**, не пустой крик; (2) орде нужно оружие — **холодняк** + **~30% дальнобоя**. Ратифицировано после ROAST-панели (инженер-гик / canon+оригинальность / mirror), один цикл, сошлось.
 
@@ -24,9 +24,9 @@ updated: 2026-06-22
 - Minor (инженер/канон): горшок — дешёвый расходник (не узкое горло); кромка рвёт; холодняк растит подмастерье; проза-якорь горения на клич — все учтены в каноне/заметках драфтеру.
 
 ## Close-the-loop
-- `canon/cultures/khargi.md` — раздел «Оружие» расширен + Лог c041 + updated 2026-06-22. ✅
+- `canon/cultures/khargi.md` — раздел «Оружие» расширен + Лог c042 + updated 2026-06-22. ✅
 - `wiki/topics/glossary.md` — холодняк (выращенный), закидала, ярь-горшок, клич «ГОРИ!». (librarian)
-- `ontology/store.ttl` — w:concept_kholodnyak / _zakidala / _yar-gorshok / _klich-gori, introducedBy c041. (librarian)
-- `notes/decisions.md` — строка c041 CANON. (librarian)
+- `ontology/store.ttl` — w:concept_kholodnyak / _zakidala / _yar-gorshok / _klich-gori, introducedBy c042. (librarian)
+- `notes/decisions.md` — строка c042 CANON. (librarian)
 - `notes/owner-taste.md` — две реакции владельца (деталь/клич должны работать механически + неразжёванно; аудит военной правдоподобности фракции). (librarian)
 - Проза: ретрофит Ч.3 бит1 (холодняк в массировании; «ГОРИ!» качает) + Ч.4 (бой) — на сюжетной ветке.

@@ -1,12 +1,12 @@
 ---
-id: c039
+id: c040
 title: Вердикт — Кхарги и шиклы
 type: verdict
 status: CANON
 updated: 2026-06-17
 ---
 
-# c039 — Вердикт: **CANON** (скелет расы)
+# c040 — Вердикт: **CANON** (скелет расы)
 
 Ратифицирован **скелет** первой нечеловеческой расы — **кхарги** и приданный мелкий народ
 **шиклы**. Овеществляет канонную тень ксеносов из `cultures/minor-powers.md`. Глубинные вопросы
@@ -53,9 +53,9 @@ updated: 2026-06-17
 - [ ] `canon/cultures/minor-powers.md` — секция «Ксеносы» → сводка + drill-in `[[khargi]]`
 - [ ] `wiki/topics/glossary.md` — кхарги, шиклы, кхар, ярь
 - [ ] `ontology/store.ttl` — w:faction_khargi, w:faction_shikly, w:concept_khar, w:concept_yar,
-      ареал-Location; relations + `introducedBy` c039; w:proposal_c039 hasVerdict CANON
-- [ ] `wiki/topics/canon-status.md` — c039 CANON
+      ареал-Location; relations + `introducedBy` c040; w:proposal_c040 hasVerdict CANON
+- [ ] `wiki/topics/canon-status.md` — c040 CANON
 - [ ] `wiki/topics/atlas.md` — кхаргский фронтир
-- [ ] `notes/decisions.md` — строка c039
+- [ ] `notes/decisions.md` — строка c040
 - [ ] `notes/owner-taste.md` — творческие решения владельца сессии
 - [ ] `notes/lessons.md` — кандидат-урок (ксенос из НАШИХ инвариантов, не из чужого IP)

@@ -1,12 +1,12 @@
 ---
-id: c039
+id: c040
 title: ROAST — Кхарги и шиклы
 type: roast
 status: CLOSED
 updated: 2026-06-17
 ---
 
-# c039 — ROAST (жарка скелета)
+# c040 — ROAST (жарка скелета)
 
 Панель из трёх линз, параллельно, function-framed. Цикл правок: **1** (конвергенция).
 
