@@ -39,3 +39,6 @@ __pycache__/
 .DS_Store
 debug/
 .claude/worktrees/
+settings.json
+.last-update-result.json
+.last-cleanup
