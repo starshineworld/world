@@ -38,3 +38,4 @@ __pycache__/
 .rag/
 .DS_Store
 debug/
+.claude/worktrees/
