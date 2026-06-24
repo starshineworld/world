@@ -21,7 +21,7 @@ updated: 2026-06-24
 
 ## Шаблон кадра
 
-> **Задача** (1 строка) · **Камера/ракурс** · **Свет** · **Композиция/кадр** · **Субъект(ы)** (буллеты конкретики) · **Фон** · **Палитра** · **Надписи** · готовый **PROMPT (EN)** в код-блоке · **Negative**.
+> **Задача** (1 строка) · **Референсы** (1–3 якоря с ролями, блок `REFS`) · **Камера/ракурс** · **Свет** · **Композиция/кадр** · **Субъект(ы)** (буллеты конкретики) · **Фон** · **Палитра** · **Надписи** · готовый **PROMPT (EN)** в код-блоке (со строкой `REFERENCES:`) · **Negative**.
 
 ---
 
@@ -51,6 +51,15 @@ updated: 2026-06-24
 ### `STYLE` — стиль (общий)
 `heroic graphic-novel ink-and-color, bold confident inked outlines, cel-shaded volumes, LIMITED palette, strong cinematic rim-light, clean uncluttered composition with one clear focal point, bright bold heroic mood, NOT grimdark, NOT muddy`
 
+### `REFS` — референс-якоря (ПРАКТИКА; комбинировать по ролям)
+> Называем реальных художников/работы и **размечаем роль** каждого (композиция / линия-техника / цвет-свет / существо-настроение). Генераторы понимают «in the style of …»; имена-якоря держат манеру воспроизводимой (как карточки стиля прозы). Дефолт-стек визряда (стиль A) — менять по кадру:
+> - **COMPOSITION + heroic form:** Frank Frazetta (pulp heroic dynamism, powerful anatomy, dramatic low hero angle)
+> - **LINE + graphic blacks + limited palette:** Mike Mignola / Hellboy (bold inked shapes, heavy black masses, spot glow, economy — kills clutter)
+> - **CREATURE menace, appealing not gross:** Brom (heroic dark-fantasy creatures with charisma)
+> - *(опц. эпик-кадры Драха/орбиты)* kaiju movie key art (Godzilla) для каменного титана; John Harris для sci-fi-масштаба
+>
+> Строка в промт: `REFERENCES: in the style of Frank Frazetta (heroic pulp composition and anatomy) and Mike Mignola / Hellboy (bold inked shapes, heavy blacks, limited palette, strong silhouette), creature menace in the spirit of Brom —`
+
 ### `NEG` — негатив (общий)
 `--no skulls, skull motifs, skull faces on pods/ships, skeleton trophies, warhammer khorne edginess, no clutter, no busy detail spam, no extra banners, no english text, no latin letters, no garbled text, no fur, hair, wool, scales, feathers, horns, antlers, human hands, human fingers/palms, green orc skin, riveted metal hull/spaceship, grimdark gloom, slime, photorealism`
 
@@ -71,6 +80,7 @@ updated: 2026-06-24
 ```text
 Comic-book pulp cover illustration, vertical 2:3 book cover.
 TASK: a bold, cocky, charismatic heroic character cover — cool and swaggering, bright and heroic, not grim.
+REFERENCES: clean bold comic ink-and-color look — Frank Frazetta for heroic pulp composition and anatomy, Mike Mignola / Hellboy for bold inked shapes, heavy blacks and limited palette, modern Godzilla / kaiju key-art for the cracked-stone titan head, creature menace in the spirit of Brom; keep it crisp cel-shaded comic, not painterly.
 CAMERA: slight low hero angle, three-quarter; the hero is LARGE and DOMINATES the frame (chest-up), clearly the focal point.
 LIGHT: the hero is clearly LIT and readable — warm ember under-glow on the face plus a blue rim-light; the background is an EVEN soft blue glow, not a busy crowd.
 COMPOSITION: chest-up portrait, head in the upper third, shoulders filling the lower frame, clear empty space at the very top for a title; single strong focal hero against a simple uniform background.
@@ -97,6 +107,7 @@ TEXT: Russian only — large title «ПЕРВЫЙ НАБЕГ» at top, small sub
 ```text
 Comic-book pulp illustration, horizontal 3:2, dramatic.
 TASK: claustrophobic awe shot — a packed troop pod, a face squashed flat to a tiny window, a vast battle seen outside; scale, vertigo, dread-and-awe.
+REFERENCES: inked graphic-novel look of Mike Mignola / Hellboy (heavy blacks, bold shapes, spot glow) for the dark cramped interior; sci-fi scale and atmosphere of John Harris for the battle seen through the window.
 CAMERA: from inside the pod, just behind and beside the pressed face, looking past it toward a small bright porthole.
 LIGHT: most of the frame dark, warm ember highlights on cramped bodies; a hard cold blue-white light spills from the porthole, rim-lighting the snout and a dangling paw.
 COMPOSITION: dark cramped interior fills ~70% of the frame; the glowing porthole is a small bright disc (~25%) right-of-center; the squashed face in the near foreground at left; a dangling clawed paw entering from top.
