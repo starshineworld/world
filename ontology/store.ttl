@@ -1556,7 +1556,7 @@ w:faction_khargi w:locatedIn w:location_khargi_frontier .
 # --- Тшаки (Faction) — приданный мелкий народ (ед. тшак) ---
 w:faction_tshaki a w:Faction ; rdfs:label "Тшаки" ;
     w:summary "Приданный кхаргам отдельный мелкий народ (ед. тшак): щуплые, юркие, языкатые, по пояс рослому кхаргу; гореть не умеют вовсе (в орде «никто»). Выжили незаменимостью: считают добычу, чинят, сбывают, держат кхаргский конец канала торга с людьми (партнёр Вольной лиги/факторов со стороны орды, не замена). Рычаг: перекрой канал — орда без чужого металла/хлеба. «Где шаман держит небо, тшак держит цену.» Происхождение / как прибились к кхаргам — PARK." ;
-    w:canonFile "canon/cultures/khargi.md" ; w:introducedBy w:proposal_c040 ; w:status "CANON" .
+    w:canonFile "canon/cultures/khargi-obshchestvo.md" ; w:introducedBy w:proposal_c040 ; w:status "CANON" .
 w:faction_tshaki w:locatedIn w:location_khargi_frontier .
 w:faction_tshaki w:relatedTo w:faction_khargi .   # тшаки прибились к кхаргам; держат их конец торга
 w:faction_tshaki w:relatedTo w:faction_traders .   # партнёр Вольной лиги со стороны орды (канал торга)
@@ -1564,12 +1564,12 @@ w:faction_tshaki w:relatedTo w:faction_traders .   # партнёр Вольно
 # --- Кхар / Ярь (Concept) — термины эфира кхаргов ---
 w:concept_khar a w:Concept ; rdfs:label "Кхар (высокий/жреческий термин эфира кхаргов)" ;
     w:summary "Высокий жреческий термин эфира у кхаргов: то, чем гордятся, чем меряют воина, чем платят шаману (регистр власти). По существу — обычный эфир, Поток (inv 1); раса зовёт его двояко. Разрыв кхар/ярь = классовая трещина, вшитая в язык (шаман говорит «кхар», смертник чувствует «ярь»)." ;
-    w:canonFile "canon/cultures/khargi.md" ; w:introducedBy w:proposal_c040 ; w:status "CANON" .
+    w:canonFile "canon/cultures/khargi-oblik-i-gorenie.md" ; w:introducedBy w:proposal_c040 ; w:status "CANON" .
 w:concept_khar w:relatedTo w:concept_ether, w:concept_yar .
 
 w:concept_yar a w:Concept ; rdfs:label "Ярь (простонародный термин эфира кхаргов)" ;
     w:summary "То же слово на языке костра и драки (регистр народа): живой жар, что в бойце то полон, то догорает («ярь поднялась», «ярь вышла»). Кхар/ярь = один эфир (inv 1), два регистра. «Сточная ярь» — бесполезно гудящий в разряженном накопителе остаток, которым кхарги жгут костры." ;
-    w:canonFile "canon/cultures/khargi.md" ; w:introducedBy w:proposal_c040 ; w:status "CANON" .
+    w:canonFile "canon/cultures/khargi-oblik-i-gorenie.md" ; w:introducedBy w:proposal_c040 ; w:status "CANON" .
 w:concept_yar w:relatedTo w:concept_ether, w:concept_khar .
 
 # --- Ареал: кхаргский фронтир (Location) ---
@@ -1598,58 +1598,58 @@ w:proposal_c041 a w:Proposal ; rdfs:label "c041 — Кхарги: техника
 # --- Выращенный эфир-биотех / культивация (Concept) ---
 w:concept_vyrashchennyy_biotech a w:Concept ; rdfs:label "Выращенный эфир-биотех (культивация кхаргов)" ;
     w:summary "Кхарги не строят технику, а РАСТЯТ её из живого эфир-вещества (корабль-кочевье Драх — туша, не корпус; накопитель, орудие, снаряга): не инженеры, а КУЛЬТИВАТОРЫ ЭФИРА. Туша — та же инженерно подлинная эфирная машина, что державная (лубок поверх машины, c010), на тех же законах Потока — суверенная инженерия на ином принципе, НЕ рой-термитник. Рост = ПОТРЕБЛЕНИЕ запасённой яри, не извлечение (inv 2 чист: Долг уплачен теми, кто набивал; рост не вечный Долг-генератор). Мастер-культиватор задаёт ФОРМУ (как горшечник), не льёт массу → мастеров мало/дороги (узкое горло; большой Драх = труд поколений). Растят у звезды, сезон-другой, на стоянке, не в бою. Точное вырастить нельзя (рост груб/стохастичен) → не-эфирный пласт (кость, доменённый у людей металл, точная механика): люди точат, тшак ставит, кхарг растит вокруг → торг неизбежен по физике (c040). АНТИ-РОЙ: туша — штучное именное рукоделие, гибель = потеря лица, не убыль биомассы." ;
-    w:canonFile "canon/cultures/khargi.md" ; w:introducedBy w:proposal_c041 ; w:status "CANON" .
+    w:canonFile "canon/cultures/khargi-voyna-i-tehnika.md" ; w:introducedBy w:proposal_c041 ; w:status "CANON" .
 w:concept_vyrashchennyy_biotech w:relatedTo w:concept_yar, w:concept_yar_smola, w:concept_zatravka, w:concept_debt .
 
 # --- Ярь-смола (Concept) ---
 w:concept_yar_smola a w:Concept ; rdfs:label "Ярь-смола (живая эфир-смола культивации)" ;
     w:summary "Едкая живая эфир-смола, рабочее тело культивации, в ДВЕ СТАДИИ: свежая БУДИТ мёртвое эфир-вещество в рост (мастер «травит» затравку, из неё прёт нарост); отгорев, ЗАСТЫВАЕТ в костяно-стеклистую матрицу — то же вещество, что в гребне кхарга (облик и техника одной породы). Цикл: затравка → травление → формовка ярью → отжиг. Починка — по ЖИВОМУ краю (на мёртвом холодном не возьмётся; Драх рубцуется, болеет, голодает — туша живая)." ;
-    w:canonFile "canon/cultures/khargi.md" ; w:introducedBy w:proposal_c041 ; w:status "CANON" .
+    w:canonFile "canon/cultures/khargi-voyna-i-tehnika.md" ; w:introducedBy w:proposal_c041 ; w:status "CANON" .
 w:concept_yar_smola w:relatedTo w:concept_yar, w:concept_vyrashchennyy_biotech, w:concept_zatravka .
 
 # --- Затравка (Concept) — живое ядро роста, святыня орды ---
 w:concept_zatravka a w:Concept ; rdfs:label "Затравка (живое ядро роста, святыня орды кхаргов)" ;
     w:summary "Живое ядро роста, СВЯТЫНЯ орды: то, от чего мастер ведёт нарост. С нуля не вырастишь — только ОТДЕЛИШЬ от живой туши, оттого затравок наперечёт: второе узкое горло культивации (после редких мастеров) и заветная мишень." ;
-    w:canonFile "canon/cultures/khargi.md" ; w:introducedBy w:proposal_c041 ; w:status "CANON" .
+    w:canonFile "canon/cultures/khargi-voyna-i-tehnika.md" ; w:introducedBy w:proposal_c041 ; w:status "CANON" .
 w:concept_zatravka w:relatedTo w:concept_vyrashchennyy_biotech, w:concept_yar_smola .
 
 # --- Метание яри (Concept) — кхаргский дальнобой ---
 w:concept_metanie_yari a w:Concept ; rdfs:label "Метание яри (кхаргский эфир-дальнобой)" ;
     w:summary "Боец-метатель выбрасывает направленный ЭФИР-РАЗРЯД (сгусток яри) на расстояние. Разряд, покинув тело, РАССЕИВАЕТСЯ в Потоке (заряд без проводника): КПД падает КВАДРАТИЧНО с дистанцией, точность плывёт. Долетевший удар стоит метателю в разы больше яри, чем тот же урон в упор → хорош по большой цели (борт), плох по бегущему бойцу; холодняк/натиск энергетически выгоднее и остаются лицом расы. Метатель редок, выгорает, копит Долг втрое (inv 2); перед броском «разгорается» → демаскирован." ;
-    w:canonFile "canon/cultures/khargi.md" ; w:introducedBy w:proposal_c041 ; w:status "CANON" .
+    w:canonFile "canon/cultures/khargi-voyna-i-tehnika.md" ; w:introducedBy w:proposal_c041 ; w:status "CANON" .
 w:concept_metanie_yari w:relatedTo w:concept_yar, w:concept_debt .
 
 # --- Типы элиты: вольница разнотипных мастеров горения (Concept) ---
 w:concept_voin_taran a w:Concept ; rdfs:label "Таран-богатырь (тип кхаргской элиты)" ;
     w:summary "Лицо натиска: прёт в рост, горит во всю мощь, ломит строй в упор. Удар из тела бьёт прямо, без потерь — дёшев и страшен. Вольница прославленных одиночек (не орден, не каста-арбитры)." ;
-    w:canonFile "canon/cultures/khargi.md" ; w:introducedBy w:proposal_c041 ; w:status "CANON" .
+    w:canonFile "canon/cultures/khargi-voyna-i-tehnika.md" ; w:introducedBy w:proposal_c041 ; w:status "CANON" .
 w:concept_voin_taran w:relatedTo w:faction_khargi, w:concept_yar .
 
 w:concept_voin_metatel a w:Concept ; rdfs:label "Метатель (тип кхаргской элиты — дальнобой ярью)" ;
     w:summary "Тип элиты: дальнобой ярью (см. concept_metanie_yari). Редок, ценен, выгорает быстро — «ходячий накопитель», Долг втрое." ;
-    w:canonFile "canon/cultures/khargi.md" ; w:introducedBy w:proposal_c041 ; w:status "CANON" .
+    w:canonFile "canon/cultures/khargi-voyna-i-tehnika.md" ; w:introducedBy w:proposal_c041 ; w:status "CANON" .
 w:concept_voin_metatel w:relatedTo w:faction_khargi, w:concept_metanie_yari .
 
 w:concept_voin_yakor a w:Concept ; rdfs:label "Якорь / щит (тип кхаргской элиты — гасит/выпивает чужой разряд)" ;
     w:summary "Зеркало метателю: встречным горением РАССЕИВАЕТ летящий чужой сгусток (тот и так распадается — якорь подгоняет распад) ЛИБО ВЫПИВАЕТ чужой разряд в свой накопитель — трофеит вражью ярь. Тратит СВОЮ ярь, чтоб гасить чужую: не «стена из ничего», а встречное горение." ;
-    w:canonFile "canon/cultures/khargi.md" ; w:introducedBy w:proposal_c041 ; w:status "CANON" .
+    w:canonFile "canon/cultures/khargi-voyna-i-tehnika.md" ; w:introducedBy w:proposal_c041 ; w:status "CANON" .
 w:concept_voin_yakor w:relatedTo w:faction_khargi, w:concept_metanie_yari, w:concept_yar .
 
-w:concept_voin_shaman a w:Concept ; rdfs:label "Шаман-воин (тип кхаргской элиты — PARK, на вырост)" ;
-    w:summary "На вырост боевой тип элиты: бьёт не файрболом, а ОБРУШИВАЕТ чужой отложенный Долг разом (inv 3: подвиг = долг разом — срыв, жертва, расплата) — страшен, дорог, редок. Механика и место в орде — PARK (грань inv 3, страшный одиночка-легенда; не в пилот)." ;
-    w:canonFile "canon/cultures/khargi.md" ; w:introducedBy w:proposal_c041 ; w:status "PARK" .
+w:concept_voin_shaman a w:Concept ; rdfs:label "Шаман-воин (тип кхаргской элиты — перекидка Долга на поле)" ;
+    w:summary "Боевой тип элиты, АКТИВИРОВАН c043 (выведен из PARK правкой владельца 2026-06-24). Перекидка Долга на поле: ФИЗИЧЕСКИ перетягивает жар-и-Долг с выгорающего чемпиона на НОСИТЕЛЯ (inv 2/3, открытое почётное служение — как и весь кхаргский переклад Долга) — чемпион горит дольше, потому что Долг уехал на того, кто умрёт вместо него (носитель зримо тяжелеет, гаснет, выгорает; грязь и цена на лице, НЕ учётная абстракция). Обрушить чужой отложенный Долг разом (inv 3) — то же ремесло обратной стороной. Самый страшный и самый дорогой саппорт." ;
+    w:canonFile "canon/cultures/khargi-voyna-i-tehnika.md" ; w:introducedBy w:proposal_c041 ; w:revisedBy w:proposal_c043 ; w:status "CANON" .
 w:concept_voin_shaman w:relatedTo w:faction_khargi, w:concept_debt .
 
 # --- Стяг — кхаргское корабельное эфир-орудие (Concept) ---
 w:concept_styag a w:Concept ; rdfs:label "Стяг (кхаргское корабельное эфир-орудие)" ;
     w:summary "Выращенное орудие Драха и боевых туш, мечет сгусток яри по большим бортам (космос-война, где цель велика, а распад на счёт борта мал). Зовут СТЯГАМИ — своё имя, не людское «эфир-орудие» (то занято державами, c012/c026)." ;
-    w:canonFile "canon/cultures/khargi.md" ; w:introducedBy w:proposal_c041 ; w:status "CANON" .
+    w:canonFile "canon/cultures/khargi-voyna-i-tehnika.md" ; w:introducedBy w:proposal_c041 ; w:status "CANON" .
 w:concept_styag w:relatedTo w:concept_metanie_yari, w:concept_vyrashchennyy_biotech, w:faction_khargi .
 
 # --- Костяной гребень — облик (Concept) ---
 w:concept_kostyanoy_greben a w:Concept ; rdfs:label "Костяной гребень (облик кхарга — ВМЕСТО рогов)" ;
     w:summary "Гряда наростов вдоль черепа и хребта кхарга — ВМЕСТО рогов; то же костяно-смоляное вещество, что в выращенной туше (кхарг и сам наполовину «выращен»). По гребню идут синие трещины горящей яри (inv 1); силуэт и хват-место разом («за гребень»). РОГОВ у кхаргов НЕТ — рог чужой штамп, снят (originality, L35/L38). Облик в целом: угольно-базальтовая шкура, синий жар по трещинам = ярь (тон удаль/гордость, не мерзость); свечение = демаскировка горящего." ;
-    w:canonFile "canon/cultures/khargi.md" ; w:introducedBy w:proposal_c041 ; w:status "CANON" .
+    w:canonFile "canon/cultures/khargi-oblik-i-gorenie.md" ; w:introducedBy w:proposal_c041 ; w:status "CANON" .
 w:concept_kostyanoy_greben w:relatedTo w:concept_yar, w:concept_yar_smola, w:faction_khargi .
 
 # --- Связи c041-сущностей с расой ---
@@ -1670,29 +1670,95 @@ w:proposal_c042 a w:Proposal ; rdfs:label "c042 — Кхарги: арсенал
 # --- Холодняк выращенный (Concept) — ближнее оружие кхарга ---
 w:concept_kholodnyak a w:Concept ; rdfs:label "Холодняк выращенный (ближнее оружие кхарга)" ;
     w:summary "Ближнее оружие кхарга: РАСТЯТ как латы (ярь-смола будит рост → костяно-стеклистая матрица, c041), валово, тшаком, НЕ куют. Кромка рвущая-зазубренная — не режет, а РВЁТ И КРУШИТ. Два рода: ПРИРАЩЁННЫЙ (сросся с бойцом/латами, в поле не сменить) / ХВАТОВОЙ (на рукояти, сменный, трофейный). Серому негорящему тшаку — грубый резак. Энергетически выгоднее метания (удар из руки бьёт прямо, без распада, c041) — оттого холодняк/натиск лицо расы." ;
-    w:canonFile "canon/cultures/khargi.md" ; w:introducedBy w:proposal_c042 ; w:status "CANON" .
+    w:canonFile "canon/cultures/khargi-voyna-i-tehnika.md" ; w:introducedBy w:proposal_c042 ; w:status "CANON" .
 w:concept_kholodnyak w:relatedTo w:concept_vyrashchennyy_biotech, w:concept_yar_smola, w:concept_voin_taran, w:faction_khargi .
 
 # --- Закидала (Concept) — боец ручного дальнобоя ---
 w:concept_zakidala a w:Concept ; rdfs:label "Закидала (боец кхаргского ручного дальнобоя)" ;
     w:summary "Боец ручного дальнобоя: мечет ЯРЬ-ГОРШОК на сближении (гогочущая орава перед натиском). Низ ЛЕСТНИЦЫ ДАЛЬНОБОЯ (закидала → метатель → стяг): массовый дешёвый дальний удар вблизи, тогда как метатель редок/дорог (c041), а стяг — корабельный (c041)." ;
-    w:canonFile "canon/cultures/khargi.md" ; w:introducedBy w:proposal_c042 ; w:status "CANON" .
+    w:canonFile "canon/cultures/khargi-voyna-i-tehnika.md" ; w:introducedBy w:proposal_c042 ; w:status "CANON" .
 w:concept_zakidala w:relatedTo w:concept_yar_gorshok, w:concept_voin_metatel, w:concept_styag, w:faction_khargi .
 
 # --- Ярь-горшок (Concept) — снаряд закидалы ---
 w:concept_yar_gorshok a w:Concept ; rdfs:label "Ярь-горшок (снаряд закидалы — сосуд с запертой ярью)" ;
     w:summary "Дешёвый одноразовый сосуд-скорлупа с ЗАПЕРТОЙ ярью (выращенный, валовый): сосуд ДЕРЖИТ заряд целым в полёте (обходит квадратичный распад голого разряда, c041) — закидала добивает дальше голой руки. Но сосуд сам ТАЙМЕР (запертая ярь грызёт стенки) → бьёт КОРОТКО, машиной вдаль не послать; рвёт на ударе оземь. ЯКОРЬ его не выпьет (заряд заперт в скорлупе, не голый разряд, c041)." ;
-    w:canonFile "canon/cultures/khargi.md" ; w:introducedBy w:proposal_c042 ; w:status "CANON" .
+    w:canonFile "canon/cultures/khargi-voyna-i-tehnika.md" ; w:introducedBy w:proposal_c042 ; w:status "CANON" .
 w:concept_yar_gorshok w:relatedTo w:concept_yar, w:concept_vyrashchennyy_biotech, w:concept_zakidala, w:concept_metanie_yari, w:concept_debt .
 
 # --- Клич «ГОРИ!» (Concept) — боевой клич орды ---
 w:concept_klich_gori a w:Concept ; rdfs:label "Клич «ГОРИ!» (боевой клич кхаргской орды)" ;
     w:summary "Боевой клич орды: качает ГОРЕНИЕ (бойцы вспыхивают в лад, ярче) — но НЕ родит ярь, лишь гонит жечь свою РЕЗЧЕ. Цена (inv 2): клин выгорает быстрее, Долг гуще, ДЕМАСКИРОВКА (вспышка в лад видна). Механизм неразжёван — кураж или резонанс, кхарги сами не знают. ОТМЕЖЁВАН от вахаского «Waaagh!» (originality, L35/L38): резонанс СВОЕГО телесного горения, не пси-вера; не гнёт мир; имеет цену; вырос из inv 1. Ярлык «вааг»/«ваагх» в мир/канон/глоссарий НЕ заводить." ;
-    w:canonFile "canon/cultures/khargi.md" ; w:introducedBy w:proposal_c042 ; w:status "CANON" .
+    w:canonFile "canon/cultures/khargi-voyna-i-tehnika.md" ; w:introducedBy w:proposal_c042 ; w:status "CANON" .
 w:concept_klich_gori w:relatedTo w:concept_yar, w:concept_debt, w:faction_khargi .
 
 # --- Связи c042-сущностей с расой ---
 w:faction_khargi w:relatedTo w:concept_kholodnyak, w:concept_zakidala, w:concept_yar_gorshok, w:concept_klich_gori .
+
+# ============================================================
+# c043 — КХАРГИ: ГОРЕНИЕ КАК БОЕВОЙ НАКАЛ (реостат) + САППОРТЫ ПОЛЯ
+# Вписано в canon/cultures/khargi-oblik-i-gorenie.md (накал) и
+# canon/cultures/khargi-voyna-i-tehnika.md (саппорты, элита). Шаман-воин выведен из PARK.
+# Провенанс w:introducedBy w:proposal_c043.
+# ============================================================
+
+w:proposal_c043 a w:Proposal ; rdfs:label "c043 — Горение как боевой накал (реостат) + саппорты поля" ;
+    w:hasVerdict w:CANON ; w:updated "2026-06-24"^^xsd:date ;
+    w:summary "Горение кхарга-бойца дано как РЕОСТАТ: регулируемый накал обналичивает запас в сиюминутную мощь (раж = расход, не подъём, inv 2 цел; купленная сила, не берсерк). Боец описан ДВУМЯ величинами: ЁМКОСТЬ (запас яри) и ПРОТОК (мощность в единицу времени, ширина русла) → типаж марафонец (узкие трещины) / спринтер (широкие). ЛЕСТНИЦА НАКАЛА: тлеть/вполнакала (тускл, мизерный расход, выживание) → в жар (ЯРЬ-ДОСПЕХ = реактивная-броня-на-расходе, динамический жар, продавливается с всплеском расхода — НЕ выращенная лата c041; + сила/скорость; + ЭФИРНЫЙ УДАР в упор, дист~0, распада нет c042) → ЧЕРЕЗ КРАЙ (на разрыв: доставал в упор пол-шага–шаг, НЕ метание; цена — режим выпуска: рвёт свой контур, доспех гаснет, миг гол, часть заряда несвязанной в Поток → бьёт Долгом как метателя c042). ЦЕНА НАКАЛА: расход→дно (отруб), Долг гуще (inv 2/3), демаскировка (c042 — разворот Ч.6: их же сила светит метку, без анти-яри), ВЫГОРАНИЕ = НЕОБРАТИМАЯ ПРОСАДКА ЁМКОСТИ (севшая батарея — буквально, не мораль; молодые пыхают и выгорают, старые тлеют и живут). САППОРТЫ ПОЛЯ (4, все через вещество, платные, грязные — не белая магия): ЯКОРЬ-слив (c041 расширен: трофеит и СЛИВАЕТ ярь своим, буфер), КОРМЩИК/подавала (внешний долив, НЕ быстрее протока приёмника, жирная метка, тащит не бьёт), ВЫХАЖИВАЛЬЩИК/костоправ (ярь-смолой будит горелый край/стягивает рану по живому c041, медленно/дорого, в основном после боя), ШАМАН-ПЕРЕКИДКА (физически тянет Долг на носителя — чемпион горит дольше, носитель гаснет вместо него; шаман-воин из PARK). АНТИ-ЯРЬ НЕ вводится. Проза-барьер: накал/ёмкость/проток — счётная сетка Свода для автора, кхарг механику не проговаривает. ROAST — вердикт CANON. Канон: khargi-oblik-i-gorenie.md (накал) + khargi-voyna-i-tehnika.md (саппорты/элита). РЕСТРУКТУРИЗАЦИЯ: монолитный khargi.md разнесён на обзор + 3 детали (oblik-i-gorenie / voyna-i-tehnika / obshchestvo)." .
+
+# --- Боевой накал (реостат) ---
+w:concept_boevoy_nakal a w:Concept ; rdfs:label "Боевой накал (горение кхарга как реостат)" ;
+    w:summary "Горение бойца в бою — РЕОСТАТ: регулируемый накал от тлеющего до полного. Накал не делает сильнее даром — ОБНАЛИЧИВАЕТ запас в сиюминутную мощь (раж = расход, не подъём, inv 2 цел; купленная сила, не берсерк-ярость). Чем выше накал — тем больше мощи и тем дороже плата (расход/Долг/выгорание/метка)." ;
+    w:canonFile "canon/cultures/khargi-oblik-i-gorenie.md" ; w:introducedBy w:proposal_c043 ; w:status "CANON" .
+w:concept_boevoy_nakal w:relatedTo w:concept_yar, w:concept_debt, w:concept_yomkost, w:concept_protok, w:faction_khargi .
+
+# --- Ёмкость (запас яри бойца) ---
+w:concept_yomkost a w:Concept ; rdfs:label "Ёмкость (запас яри кхаргского бойца)" ;
+    w:summary "Свод-счёт горения (не слово орка): сколько яри всего в запасе у бойца — личный накопитель тела + что подперто извне (кормщик). Большая ёмкость = выносливый. ВЫГОРАНИЕ = необратимая просадка ёмкости (севшая батарея)." ;
+    w:canonFile "canon/cultures/khargi-oblik-i-gorenie.md" ; w:introducedBy w:proposal_c043 ; w:status "CANON" .
+w:concept_yomkost w:relatedTo w:concept_boevoy_nakal, w:concept_yar .
+
+# --- Проток (мощность в единицу времени) ---
+w:concept_protok a w:Concept ; rdfs:label "Проток (мощность горения кхарга в единицу времени)" ;
+    w:summary "Свод-счёт горения: сколько яри боец гонит по трещинам в единицу времени (ширина русла), потолок мгновенной мощности. Узкие трещины = марафонец (ровно весь бой, не сгорает), широкие = спринтер (страшный рывок, быстро к дну). Внешний долив кормщика не быстрее протока приёмника." ;
+    w:canonFile "canon/cultures/khargi-oblik-i-gorenie.md" ; w:introducedBy w:proposal_c043 ; w:status "CANON" .
+w:concept_protok w:relatedTo w:concept_boevoy_nakal, w:concept_yar .
+
+# --- Ярь-доспех (реактивная броня на расходе) ---
+w:concept_yar_dospeh a w:Concept ; rdfs:label "Ярь-доспех (горящий слой яри по шкуре — реактивная броня на расходе)" ;
+    w:summary "Динамический горящий слой яри по шкуре на полном накале (НЕ выращенная костяно-смоляная лата c041 — та статична, растится на стоянке; этот жар держится пока горишь, гаснет с накалом). Держит кинетику; сильный удар ПРОДАВЛИВАЕТ слой — в точку удара плещет ярью (всплеск расхода, синь вспыхивает где лупанули). РЕАКТИВНАЯ БРОНЯ НА РАСХОДЕ: держать жжёт запас постоянно, чем гуще лупят — тем быстрее к дну; отсидеться нельзя." ;
+    w:canonFile "canon/cultures/khargi-oblik-i-gorenie.md" ; w:introducedBy w:proposal_c043 ; w:status "CANON" .
+w:concept_yar_dospeh w:relatedTo w:concept_boevoy_nakal, w:concept_yar, w:faction_khargi .
+
+# --- Эфирный удар (ярь в касании, в упор) ---
+w:concept_efirnyy_udar a w:Concept ; rdfs:label "Эфирный удар (удар, несущий ярь, в упор)" ;
+    w:summary "На высоком накале удар несёт ярь: в касании выплёскивает заряд (жжёт/прошивает сверх кинетики — кулак не ломает, прошивает). Дистанция ~0 → распада в Потоке нет (c042) → дёшев и страшен. Пик — «ЧЕРЕЗ КРАЙ» (на разрыв): ярь выхлёстывает за кожу коротким доставалом на пол-шага–шаг (в УПОР, смыкает разрыв строя; НЕ метание — ярь не покидает тела сгустком). Цена не дистанция, а РЕЖИМ ВЫПУСКА: ярь идёт мимо трещин-проводника, боец рвёт свой контур, ярь-доспех гаснет, полшага гол; часть заряда несвязанной в Поток → бьёт Долгом, как метателя за голый разряд (c042)." ;
+    w:canonFile "canon/cultures/khargi-oblik-i-gorenie.md" ; w:introducedBy w:proposal_c043 ; w:status "CANON" .
+w:concept_efirnyy_udar w:relatedTo w:concept_boevoy_nakal, w:concept_yar, w:concept_metanie_yari, w:concept_debt, w:faction_khargi .
+
+# --- Выгорание (необратимая просадка ёмкости) ---
+w:concept_vygoranie a w:Concept ; rdfs:label "Выгорание (необратимая просадка ёмкости бойца)" ;
+    w:summary "Привычно жёг в глубокий ноль — дно НЕОБРАТИМО село, как убитый аккумулятор: личный потолок ёмкости ушёл. Выгоревший больше не нальётся как молодой — оттого тлеет (не из мудрости только, а потому что НЕ МОЖЕТ). Судьба ярких: пыхали мощью молодыми → выгорели рано. Механикой, не моралью." ;
+    w:canonFile "canon/cultures/khargi-oblik-i-gorenie.md" ; w:introducedBy w:proposal_c043 ; w:status "CANON" .
+w:concept_vygoranie w:relatedTo w:concept_boevoy_nakal, w:concept_yomkost, w:concept_debt, w:faction_khargi .
+
+# --- Саппорт-роли поля (Concept) ---
+w:concept_kormshchik a w:Concept ; rdfs:label "Кормщик / подавала (ярь-кормилец поля)" ;
+    w:summary "Саппорт поля: таскает запасные накопители (и гонит кабанов-к-яри), ПОДЛИВАЕТ бойцам в бою — отодвигает дно тарана, держит высокий накал дольше. НЕ «боец сам налился» (боец не регенерит) — внешний долив, и не быстрее ПРОТОКА приёмника (узкие трещины — таран захлёбывается, сколько ни лей). Цена: запас конечен, кормщик — жирная метка, тащит, не бьёт." ;
+    w:canonFile "canon/cultures/khargi-voyna-i-tehnika.md" ; w:introducedBy w:proposal_c043 ; w:status "CANON" .
+w:concept_kormshchik w:relatedTo w:concept_boevoy_nakal, w:concept_protok, w:concept_voin_taran, w:faction_khargi .
+
+w:concept_vyhazhivalshchik a w:Concept ; rdfs:label "Выхаживальщик / костоправ (полевое лечение кхаргов)" ;
+    w:summary "Саппорт поля: полевое «лечение» в рамках inv 1 (ярь = вещество тела) — ярь-смолой + ярью БУДИТ горелый край, стягивает рану (как чинят тушу/снарягу по живому, c041 — шов слабее цельного, рубец; мертвеца не оживить). НЕ спам: медленно, дорого (ярь из запаса/Долгом), в основном ВЫХАЖИВАНИЕ ПОСЛЕ боя; редкий полевой «оттащить от дна». Грязная тяжёлая работа." ;
+    w:canonFile "canon/cultures/khargi-voyna-i-tehnika.md" ; w:introducedBy w:proposal_c043 ; w:status "CANON" .
+w:concept_vyhazhivalshchik w:relatedTo w:concept_yar_smola, w:concept_yar, w:concept_debt, w:faction_khargi .
+
+# --- Якорь-слив (расширение c041-якоря под c043) ---
+# w:concept_voin_yakor (c041) расширен: трофеит И СЛИВАЕТ ярь своим (буфер, кормит чемпионов чужим огнём).
+w:concept_voin_yakor w:relatedTo w:concept_boevoy_nakal .   # c043: якорь сливает трофейную ярь своим — буфер поля
+
+# --- Связи c043-сущностей с расой ---
+w:faction_khargi w:relatedTo w:concept_boevoy_nakal, w:concept_yomkost, w:concept_protok, w:concept_yar_dospeh,
+    w:concept_efirnyy_udar, w:concept_vygoranie, w:concept_kormshchik, w:concept_vyhazhivalshchik .
 
 # ============================================================
 # WORK: пилот «Первый набег» (кхарги, stories/tarh) — НАРРАТИВ
