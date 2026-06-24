@@ -10,45 +10,49 @@ updated: 2026-06-24
 # Промты визряда «Первый набег»
 
 > Стиль — **A (heroic graphic-novel / пульп-обложка)**, подтверждён владельцем. Инструмент — **(а): промты выдаю я, генерит владелец во внешнем туле**, присылает на сверку облика.
-> Облик железно — `_oblik-ref.md` §0. Каждый промт = СТИЛЬ-ПРЕАМБУЛА + сцена + НЕГАТИВ. Даю EN (портабельно под MJ/DALL·E/SD) и RU-глосс (под Кандинский/ChatGPT-ru).
+>
+> **ПРАВИЛА (директивы владельца 2026-06-24):**
+> 1. **Промты — ТОЛЬКО на английском.** По-русски — ТОЛЬКО сами надписи на картинке (lettering), если они есть. Глоссы/переводы промта не давать.
+> 2. **Надписи на обложке/кадрах — ТОЛЬКО по-русски**, и в промте ЯВНО перечислять, какие строки должны быть, а каких быть НЕ должно (нет английского/латиницы/кривых букв/лишних знамён/цифр выпуска/цен). NB: генераторы кириллицу часто корёжят → по возможности генерить БЕЗ текста, титул накладывать в пост.
+> 3. **НЕ «пестровато»:** чистая незахламлённая композиция, ограниченная палитра, один ясный фокус — без барахла/висюлек/спама деталей.
+> 4. **НЕ гримдарк, НЕ черепа-спам (вахо-кхорн):** кхарги «не противные». Боевой декор — намалёванные МОРДЫ и раскраска, НИКАКИХ человечьих черепов.
+>
+> Облик железно — `_oblik-ref.md` §0.
 
 ---
 
-## STYLE PREAMBLE (вставлять в начало каждого промта)
+## STYLE PREAMBLE (в начало каждого промта)
 
-**EN:** `Heroic graphic-novel illustration, bold inked outlines, saturated punchy comic-book color, dynamic dramatic composition, cinematic blue rim-light from inner fire, energetic pulp sci-fi cover art, coherent worldbuilding, bright bold not grim, no kitsch melodrama —`
+`Heroic graphic-novel cover illustration, bold inked outlines, saturated but LIMITED palette (coal-black + electric blue + ember-orange + bone-white), clean uncluttered composition, strong figure-ground, single clear focal point, cinematic blue rim-light from inner ether-fire, energetic pulp sci-fi art, bright bold heroic NOT grimdark, coherent worldbuilding —`
 
-**RU:** `Героическая графnovel-иллюстрация, плотный контур, сочный насыщенный комиксовый цвет, динамичная драматичная композиция, кинематографичный синий римлайт от внутреннего огня, энергичная пульп-sci-fi обложка, бодро и ярко, не мрачно, без пафоса —`
+## NEGATIVE (в негатив / в конец)
 
-## NEGATIVE (вставлять в негатив/в конце)
+`--no skulls, skull motifs, skeleton trophies, warhammer khorne edginess, no clutter, no busy detail spam, no extra banners, no english text, no latin letters, no garbled text, no fur, hair, wool, scales, feathers, horns, antlers, human hands, human fingers/palms, green orc skin, riveted metal hull/spaceship, grimdark gloom, slime, photorealism`
 
-**EN:** `--no fur, hair, wool, scales, feathers, horns, antlers, human hands, human fingers/palms, green skin, orc tusks, riveted metal hull/spaceship, grimdark gloom, slime, photorealism`
-
-**RU (если тул без негатива — добавить в текст «БЕЗ…»):** `БЕЗ меха/шерсти/чешуи/перьев, БЕЗ рогов, БЕЗ человеческих кистей/ладоней/пальцев, БЕЗ зелёной кожи и кабаньих клыков-орка, БЕЗ клёпаного металлического корпуса/звездолёта, БЕЗ гримдарка и слизи, не фотореализм`
-
-**Памятка облика для ЛЮБОГО кхарга в кадре:** угольно-базальтовая КАМЕННАЯ шкура в трещинах; по трещинам/жилам изнутри светится СИНИЙ жар (яркость = сила; тусклый — еле); костяной ГРЕБЕНЬ грядой по черепу и хребту ВМЕСТО рогов; клыки; глаза — рыжий тлеющий уголёк; мощные ЛАПЫ с когтями (НЕ ладони).
+**Облик любого кхарга в кадре:** charcoal-basalt CRACKED STONE-SLAB hide with thin glowing blue fissures (not fur, not pebbled, not scaled); blue inner glow through the cracks (brightness = power; a weak one barely glows); a ridge of BONE CREST over skull and spine INSTEAD OF horns; tusks; glowing orange ember-eyes; powerful CLAWED PAWS (not human hands).
 
 ---
 
-## ПРОБА 1 — ОБЛОЖКА «Тарх»
+## ПРОБА 1 — ОБЛОЖКА «Тарх» (v2)
 
-**Функция:** продать тон — крутые удалые ксеносы, не противные. Герой крупно.
+**Функция:** продать тон — крутые удалые ксеносы, не противные. Герой крупно, чисто, без черепов.
 
-**EN:**
-`[STYLE PREAMBLE] Cover portrait, three-quarter heroic angle, a young hulking khARg warrior filling the frame: massive heavy build but youthful open face, charcoal-basalt CRACKED STONE hide (matte, like cooled lava), DIM faint BLUE inner glow seeping only thinly through the cracks (he is a WEAK ember, not blazing), a ridge of BONE CREST running over skull and spine instead of horns, tusks, glowing orange ember-eyes, powerful clawed paws; a worn harness-strap and a blunt stub of a bone blade across his back. Expression: cocky, warm, daring — bravado not malice. Background: blue ether bonfires in cavernous nested tiers, organic bone war-growths, the vast coal-black living hull of a beast-ship daubed with crude painted faces, silhouettes of a war-horde. Dominant palette coal-black + electric blue glow + orange ember eyes + bone. [NEGATIVE]`
+**Надписи (RU only):** заголовок `ПЕРВЫЙ НАБЕГ` (крупно, сверху) · слоган `Гори вполнакала` (мелко). Больше ничего.
+*(Рекомендация: лучше генерить БЕЗ текста — заменить хвост на `clean negative space top and bottom for later title overlay` + добавить в негатив `no text, no lettering, no letters, no words, no logos`; титул наложу в пост — буквы будут идеальные.)*
 
-**RU-глосс:** Обложка, геройский ракурс в три четверти. Молодой громадный кхарг-богатырь во весь кадр: массивный, но молодое открытое лицо; угольно-базальтовая ТРЕСКАЮЩАЯСЯ каменная шкура (матовая, как остывшая лава); по трещинам — ТУСКЛЫЙ слабый синий жар изнутри (он слабак-уголёк, НЕ полыхает); костяной ГРЕБЕНЬ по черепу и хребту ВМЕСТО рогов; клыки; глаза-угли рыжие; мощные лапы с когтями; за спиной потёртая сбруя-волок и тупой обломок костяного клинка. Лицо — дерзко-обаятельное, удаль, не злоба. Фон: синие эфирные костры в пещерных ярусах, органические костяные боевые наросты, громадная угольно-чёрная живая туша-корабль с грубо намалёванными мордами, силуэты орды. Палитра: уголь + электрик-синий + рыжие угли + кость.
+**PROMPT (EN):**
+`Heroic graphic-novel cover illustration, bold inked outlines, saturated but LIMITED palette (coal-black + electric blue + ember-orange + bone-white), clean uncluttered composition, strong figure-ground, single clear focal hero, cinematic blue rim-light, bright bold heroic NOT grimdark — three-quarter heroic portrait of a young hulking khARg warrior filling the frame: massive heavy build but youthful open cocky-warm face (bravado, not malice), hide of cracked BASALT SLAB plates with thin glowing blue fissures (not pebbled, not scaled), faint dim blue inner glow seeping through the cracks (a weak ember, not blazing), a ridge of BONE CREST over skull and spine instead of horns, tusks, glowing orange ember-eyes, powerful clawed paws, a worn leather harness-strap and a short blunt bone stub-blade on his back. Background kept simple and uncrowded: a few tall blue ether bonfires, organic bone war-growths, one vast coal-black LIVING beast-ship daubed with a crude painted FACE, a few horde silhouettes with ember eyes. War-decor is crude painted faces and war-paint, no skulls. Russian lettering only: large title «ПЕРВЫЙ НАБЕГ» at top, small tagline «Гори вполнакала».`
+`--no skulls, skull motifs, skeleton trophies, warhammer khorne, no clutter, no busy detail spam, no extra banners, no english text, no latin letters, no garbled text, no fur, hair, wool, scales, feathers, horns, antlers, human hands/fingers/palms, green orc skin, riveted metal hull/spaceship, grimdark gloom, slime, photorealism`
 
 ---
 
-## ПРОБА 2 — Ч.3 «Выход» — ОРБИТА (awe-разворот; кандидат на обложку)
+## ПРОБА 2 — Ч.3 «Выход» — ОРБИТА из тесного стручка (v2)
 
-**Функция:** масштаб-awe, остранение (космос показан, НЕ называется). Проверяем живую тушу + синий/белый контраст + «нет свода».
+**Функция:** масштаб-awe + остранение (космос показан, НЕ называется) ЧЕРЕЗ ТЕСНОТУ. Правка владельца: v1 была «просторная витрина» = мимо. Надо — **сельди в бочке**: набитый стручок, **морда Тарха вплющена в окошко-мембрану**, сверху **свисает чужая лапа**, и **бой над планетой** виден сквозь окошко. Контраст «тёмное тёплое нутро ↔ яркий холодный бой снаружи». Без надписей.
 
-**EN:**
-`[STYLE PREAMBLE] Epic wide shot, sense of overwhelming scale and vertigo. Foreground: inside a cramped grown BONE POD (egg-shaped, bone in resin streaks) a young weak-glowing khARg warrior presses against a translucent cloudy MEMBRANE-WINDOW clearing to glassy bone. Through it: NO ceiling, an endless pale void above; far below a bottomless curved WORLD-BOWL hazed at the rim; tiny blue pinpoint sparks scattered in the dark distance. A colossal coal-black LIVING BEAST-SHIP (not a metal vessel) hangs above, its grown ridge-cannons hurling mountain-sized BLUE ether bolts down onto the enemy's bubble-DOME shield (a soapy translucent membrane domed over a settlement, flashing and cracking); thin cold WHITE fire-arrows rise up from below; more bone pods rain down like a swarm, one struck and tumbling. Cold sterile white enemy light vs living blue ether. Dwarfing, sublime, dread. [NEGATIVE]`
-
-**RU-глосс:** Эпичный широкий план, давящий масштаб и головокружение. Передний план: в тесной выращенной КОСТЯНОЙ КАПСУЛЕ (как яйцо, кость в потёках смолы) молодой слабо-светящийся кхарг прижался к мутной МЕМБРАНЕ-окну, что светлеет до стеклистой кости. Сквозь неё: НЕТ свода, бесконечная бледная пустота вверху; далеко внизу — бездонная выгнутая МИР-ЧАША в дымке по краю; в тёмной дали — синие точки-искры. Над всем висит громадная угольно-чёрная ЖИВАЯ ТУША-КОРАБЛЬ (НЕ металлический), её выращенные орудия-гряды мечут вниз СИНИЕ сгустки яри величиной с гору по куполу-ПУЗЫРЮ врага (мыльное марево горбом над поселением, вспыхивает-трещит); снизу встают тонкие холодные БЕЛЫЕ огненные стрелы; вниз сыплются костяные капсулы тучей, одну сбило, кувыркается. Холодный стерильный белый свет врага против живого синего. Подавляюще, возвышенно, тревожно.
+**PROMPT (EN):**
+`Heroic graphic-novel illustration, bold inked outlines, saturated but LIMITED palette (coal-black + electric blue + cold-white + bone), clean readable composition, bright bold heroic NOT grimdark — CLAUSTROPHOBIC interior of a cramped grown BONE drop-pod PACKED FULL of khARg warriors crammed shoulder to shoulder like sardines in a barrel, dark warm tight space, bodies and bone-crests jammed in, another warrior's clawed paw dangling from above into frame. Foreground: a young khARg presses his SNOUT and cheek FLAT against a small round cloudy MEMBRANE-PORTHOLE, face squished and distorted against the glassy bone, faint dim blue glow in his cracked basalt-slab hide, wide ember eye. Through the small porthole, bright and distant: a BATTLE OVER A PLANET — far below a curved WORLD-BOWL with a city under a soapy translucent bubble-DOME shield; a colossal coal-black LIVING beast-ship (not a metal vessel) hangs above hurling mountain-sized BLUE ether bolts down onto the dome (flashing, cracking); thin cold WHITE fire-arrows rise from below; more plain bone pods rain down like a swarm. Dark cramped warm interior vs bright cold battle outside. Scale, vertigo, dread and awe. Pods are plain bone in resin streaks.`
+`--no skulls, skull faces on pods, skull emblems, skeleton trophies, warhammer khorne, no text, no lettering, no latin letters, no english words, no garbled text, no clutter, no fur, hair, scales, feathers, horns, antlers, human hands/fingers/palms, green orc skin, riveted metal hull/spaceship, grimdark gloom, slime, photorealism`
 
 ---
 
@@ -56,4 +60,6 @@ updated: 2026-06-24
 (стан-кишит Ч.1 · обряд Векши Ч.2 · лицо Ч.4 · бивак-травёжка Ч.5 · Драх-вбирает Ч.6 · пир Ч.7 — каркасы в `_visryad-plan.md §3`)
 
 ## Лог
-- 2026-06-24 — стиль A + инструмент «а» утв. владельцем; написаны 2 пробных промта (обложка + орбита Ч.3) на сверку облика. [issue #109]
+- 2026-06-24 — стиль A + инструмент «а» утв.; написаны 2 пробных промта (обложка + орбита Ч.3).
+- 2026-06-24 — правки владельца по 1-й генерации обложки: **промты EN-only** (RU только надписи); **надписи RU, явно перечислять что есть/чего нет**; **не пестрить** (чисто, ограниченная палитра, один фокус); **долой черепа/гримдарк** (морды-раскраска, не черепа); шкура — базальтовые ПЛИТЫ, не галька; Тарху — обломок-резак, не дубина. Обложка → v2. [issue #109]
+- 2026-06-24 — правка владельца по 1-й генерации орбиты (v1 «мимо»): кадр перекадрован → **тесный набитый стручок («сельди в бочке»)**, **морда Тарха вплющена в окошко-мембрану**, **чужая лапа свисает сверху**, **бой над планетой** виден сквозь окошко (тёмная теснота ↔ яркий бой). Орбита → v2. Снова вылезли черепа+английский текст — усилен негатив (skull faces on pods/emblems, english words). [issue #109]
