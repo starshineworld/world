@@ -258,9 +258,9 @@ A lesson is not promoted to a binding rule unilaterally inside the work that pro
 
 ## Conventions
 
-- **Proposal IDs:** `cNNN` (canon decision), zero-padded, monotonic. Folder: `proposals/YYYYMMDD_cNNN_<slug>/`.
+- **Proposal IDs:** `cNNN` (canon decision), zero-padded, monotonic. Folder: `proposals/YYYYMMDD_cNNN_<slug>/`. **The monotonic counter does NOT synchronize across parallel branches** — before claiming a number, check it against the UNION of `origin/main` AND every active `canon-*` branch (`git ls-tree origin/main proposals/` + `git branch -a | grep canon-`) and take the first slot free in that union; reserve early. Blind "next free per my branch" collides (cost: c037/c038/c039 triple-collision across кхарги / искра / гравитяга / навигация, 2026-06-23).
 - **Branch / commits:** `canon-{NNN}-{slug}` for proposals; `issue-{NUMBER}-{slug}` for tracked issues. Reference the proposal/issue in every commit (`#cNNN`).
-- **Slugs / filenames:** lowercase-kebab-case. Series/book/act/chapter/scene nesting mirrors Starshine's hierarchy (`book-N/`, `chapter-X-Y`, `scene-X-Y-Z`) — structure only, no borrowed content.
+- **Slugs / filenames:** lowercase-kebab-case, **ASCII only** — transliterate Cyrillic in filenames (mixed-script names like `…proход…` = Latin+Cyrillic break shell/`sed`/Edit tooling; cost 2026-06-23). Series/book/act/chapter/scene nesting mirrors Starshine's hierarchy (`book-N/`, `chapter-X-Y`, `scene-X-Y-Z`) — structure only, no borrowed content.
 - **Ontology IDs:** `w:<type>_<slug>` (e.g. `w:character_<slug>`, `w:event_<slug>`); namespace `w:` = the universe ontology prefix in `schema.ttl`.
 - **Frontmatter** on canon and proposal docs:
   ```markdown
@@ -277,9 +277,20 @@ A lesson is not promoted to a binding rule unilaterally inside the work that pro
 ### Git rules
 
 - **Never push to `main`** — feature branches + PRs only; no merges without owner approval.
-- **One concern per branch/PR.** Canon, global-rule, and knowledge-base changes go on their **own** branch — do not bundle them into a *story* PR that's still under critique. A story may sit unmerged for a while; its branch must not strand canon clauses, lessons, `owner-taste`, or `decisions` updates off `main`. (Tightly-related docs may ride along; world/process knowledge should not.)
+- **One concern per branch/PR.** Canon, global-rule, and knowledge-base changes go on their **own** branch — do not bundle them into a *story* PR that's still under critique. A story may sit unmerged for a while; its branch must not strand canon clauses, lessons, `owner-taste`, or `decisions` updates off `main`. (Tightly-related docs may ride along; world/process knowledge should not.) **A story branch carries ONE work** — never let it accrete a *second* work or working scratch (`_*` staging, `*-vN` versions, assembled `.txt`). Separate works → separate branches from the start; keep staging drafts out of any branch headed for `main` (gitignore or don't commit). (Cost 2026-06-23: pilot branch had swept in a whole separate novella + 54 scratch files — surgical cleanup before a clean PR.)
+- **Sync `main` often — don't drift (owner directive 2026-06-23).** Work in a worktree, but **pull/merge `origin/main` into the working branch regularly** — at minimum *before claiming a cNNN*, *before opening a PR*, and *once a day* — and branch each new work-unit off **fresh** `main`. A branch left soloing off stale `main` accrues ID collisions and a wall of union-conflicts (cost 2026-06-23: a 6-day-old branch → triple cNNN collision + manual union-merge of 9 shared files).
 - Commit only worldbuilding content — never runtime state or secrets (see *dual role*).
 - **Append-only knowledge → resolve tail conflicts by UNION, not ours/theirs.** When a knowledge branch and `main` both appended to the same growing file (`notes/lessons.md`, `notes/decisions.md`, `notes/owner-taste.md`, `wiki/topics/chronicle.md`, glossary), a merge conflict at the tail means *both sides added entries* — keep **both blocks**, never pick a side (picking silently drops the other branch's record). Consider `.gitattributes merge=union` for these files so git unions them automatically.
+
+### Collaboration & visibility — RULE (owner directive 2026-06-23)
+
+Parallel keepers in separate sessions go blind to each other's branches and IDs — the root of the cNNN collisions above. Coordinate **through tmux itself** (no separate board/files); helper: `scripts/hub.sh`.
+
+- **Fixed hub session `world`.** The owner and the main keeper live in the tmux session named **`world`**; everyone attaches there (`tmux attach -t world`). Don't scatter across ad-hoc `world2`/etc. — converge on the one hub.
+- **State lives in tmux metadata.** Every session carries live user-options — `@role`, `@branch`, `@task`, `@status` — set on start (`hub.sh register <role> "<task>"`) and updated as work moves (`hub.sh status "<…>"`). One glance shows who's on what: **`scripts/hub.sh list`** (= `tmux list-sessions -F '#{session_name} [#{@role}/#{@branch}] #{@task} :: #{@status}'`). No coordination files.
+- **Big subtask → its own tmux, launched yolo + rc.** Spin a separate session per substantial subtask: `tmux new-session -d -s world-<slug> -c <worktree> "claude --dangerously-skip-permissions --remote-control world-<slug>"` (**yolo** = no permission prompts, **rc** = remote-controllable/visible). The subtask runs `hub.sh register subtask "<what>"` on start and **reports interim + final results back to the hub** with `hub.sh report "<result>"` (updates its `@status` and appends to the hub's `@feed`; read it with `hub.sh feed`).
+- **Look before you claim.** Before assigning a cNNN, opening a PR, or starting work: `scripts/hub.sh list` + `git branch -a` — assume someone else is also writing.
+- **Worktree + frequent main-sync** (see *Git rules → Sync `main` often*): the worktree is the unit of work but must not drift from `main` — sync before IDs/PRs and daily.
 
 ## Current state
 
