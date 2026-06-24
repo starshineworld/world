@@ -235,6 +235,10 @@ Maintenance has two speeds:
 
 **Exception — true ledgers stay chronological.** `notes/decisions.md` and `wiki/topics/chronicle.md` are by-design append-only records (the decision ledger / the timeline) — they remain logs, never consolidated into prose. (Tail conflicts in any log/ledger still resolve by **union**, per *Git rules*.)
 
+**Where canon DESCRIPTIONS live — and where they do NOT (RULE, owner directive 2026-06-24).** The truth of an element (a race, culture, faction, system) **lives in its `canon/<type>/<…>` files as a structured living body**, split into multiple files as it grows (an OVERVIEW + topic DETAIL files — e.g. `canon/cultures/khargi.md` обзор + `khargi-oblik-i-gorenie.md` / `khargi-voyna-i-tehnika.md` / `khargi-obshchestvo.md`). **`proposals/cNNN_*` is the PROCESS/provenance layer only** (question → ROAST → verdict): the description does **not** live there, and the global cNNN numbering is a shared *decision ledger across all books*, **not** the home of any race's canon. A reader/author who wants «the race» reads the `canon/cultures/<…>` body, never a pile of proposal folders.
+- **Each canon file's «Лог» MUST stay SHORT** — a thin changelog of one-line `cNNN — что изменилось` provenance pointers, **not** a chronological re-statement of the element. When a ratified proposal lands, write the substance into the **body** (overview/detail, голос Свода) and leave only a **one-line** Лог pointer. A canon file whose «Лог» has swollen into fat dated paragraphs (so the element reads as a stack of cNNN decisions) is a **process bug** — consolidate it into the body at the next close-the-loop. (NB: this «Лог» is the per-artifact capture buffer above — it is NOT one of the true-ledger exceptions; those are only `decisions.md` and `chronicle.md`.)
+- **Split before bloat.** When a topic inside a canon body grows past comfortable reading, split it into its own detail file and leave a one-line pointer in the overview's «Карта канона» — don't let one file swell.
+
 Goal: artifacts read as coherent knowledge a co-author can absorb without breaking voice/role, while capture stays cheap.
 
 ## Reflection discipline
