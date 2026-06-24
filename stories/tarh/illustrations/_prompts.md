@@ -65,10 +65,10 @@ updated: 2026-06-24
 
 ---
 
-## ОБЛОЖКА — УТВЕРЖДЕНА (v7, 2026-06-24)
-> Облик/композиция/тон владельцем приняты на v7 (кайдзю-стек якорей). **Финал:** прогнать тот же промт БЕЗ блока TEXT (+ негатив `no text, no lettering`) → чистую картинку, титул «ПЕРВЫЙ НАБЕГ / Гори вполнакала» наложить в пост (кириллица в генераторе плывёт: «ПЕРВЫЙ»→«ПЕРЫЙ»). Промт ниже = v7.
+## ОБЛОЖКА — УТВЕРЖДЕНА (v7, 2026-06-24) ✅ ФИНАЛ С ТЕКСТОМ
+> Облик/композиция/тон/НАДПИСИ владельцем приняты на v7 (кайдзю-стек якорей). Текст на картинке вышел чисто — оставляем как есть, наложение в пост НЕ нужно. Промт ниже = v7.
 
-## ПРОБА 1 — ОБЛОЖКА (v7)
+## ОБЛОЖКА (v7)
 
 - **Задача:** геройская обложка — крутой, дерзкий, обаятельный молодой воин; продать тон «удалые, не противные». Клыки видны, оскал нагловатый (НЕ «добрый»).
 - **Формат/кадр:** вертикаль 2:3 (книжная обложка). Поясной портрет; голова в верхней трети (под заголовком), грудь/плечи заполняют низ; **сверху воздух под титул**.
@@ -97,7 +97,7 @@ TEXT: Russian only — large title «ПЕРВЫЙ НАБЕГ» at top, small sub
 
 ---
 
-## ПРОБА 2 — Ч.3 ОРБИТА из тесного стручка (v2)
+## Ч.3 — ОРБИТА из тесного стручка
 
 - **Задача:** масштаб-awe + остранение (космос показан, НЕ называется) через ТЕСНОТУ — «сельди в бочке». Контраст «тёмное тёплое нутро ↔ яркий холодный бой снаружи».
 - **Формат/кадр:** горизонталь 3:2. Тёмное тесное нутро занимает ~70% кадра; **яркое окошко-мембрана — маленький светящийся диск** (~25%) справа/по центру.
@@ -124,8 +124,128 @@ STYLE: heroic graphic-novel ink-and-color, bold outlines, cel-shaded, dark cramp
 
 ---
 
-## Остальные 6 кадров — допишу после сверки пробы (тем же форматом)
-Стан-кишит Ч.1 · обряд Векши Ч.2 · лицо Ч.4 · бивак-травёжка Ч.5 · Драх-вбирает Ч.6 · пир Ч.7 (каркасы — `_visryad-plan.md §3`).
+## Ч.1 — СТАН КИШИТ (establishing, эталон густоты)
+
+- **Задача:** живой стан внутри туши-корабля — кишение жизни, синие костры, ярусы без дна; показать мир-вещество (тут густота — самоцель).
+- **Референсы:** teeming-life composition — Pieter Bruegel the Elder (множество мелких живых сценок в одном кадре); линия/чёрные массы — Mike Mignola; фигуры/тон — Frank Frazetta. Crisp comic, не painterly.
+- **Камера:** широкий establishing, взгляд через каверну многоярусного нутра вниз без дна.
+- **Свет:** десятки синих костров из костяных чаш — главный свет; тёплое свечение живых жилистых стен; вглубь — россыпь синих «углей».
+
+```text
+Comic-book pulp illustration, vertical, wide establishing shot, teeming with life.
+TASK: the bustling interior warren of a living beast-ship — show a whole world swarming with life, dense and vivid but coherent.
+REFERENCES: teeming many-vignette composition of Pieter Bruegel the Elder; bold inked shapes and blacks of Mike Mignola; heroic figures of Frank Frazetta. Crisp cel-shaded comic, not painterly.
+SCENE: the vast cavernous nested interior of a LIVING beast-ship — tiers, nooks and ledges plunging down into a bottomless chasm, swaying bone walkways over the drop, warm living veined walls; dozens of blue ETHER-FIRE bowls glowing everywhere down to the dark depths (distant sparks like embers far below); no smoke.
+SWARMING WITH LIFE (many small vignettes): heavy stone-hided brutes (cracked dark basalt-stone plates with glowing blue cracks, bony CREST not horns, tusks, ember eyes) lounging and brawling around fires; females; CHILDREN swarming and scrapping underfoot; throngs of small skinny servant-creatures (waist-high, NO crest, NO glow, strung with bone tally-beads) counting, hauling, scurrying; tusked BOARS (bristly hide, bony snout, NO crest/no glow) shoving and licking the blue fire at the bowls; a young brute bounding down the tiers.
+PALETTE: charcoal-black, electric-blue glowing fire, ember-orange eyes, warm bone tones.
+STYLE: heroic graphic-novel ink-and-color, bold outlines, cel-shaded, dense but readable, bright bold NOT grimdark.
+--no skulls, warhammer khorne, no english text, no latin letters, no fur, hair, wool, scales, feathers, horns, antlers, human hands/fingers/palms, green orc skin, riveted metal hull/spaceship, sailing ship masts sails, grimdark gloom, slime, photorealism
+```
+
+---
+
+## Ч.2 — ОБРЯД ВЕКШИ (тише, весомо)
+
+- **Задача:** ночной обряд — молодые тянут синюю нить света к старому выгоревшему шаману; счёт-зёрна Долга; тихо, весомо, лёгкий холодок (не зловеще — усталый старик).
+- **Референсы:** свет/интим одного источника — Georges de La Tour (свеча-чиароскуро, сакральная тишина); линия — Mike Mignola; фигуры — Frazetta.
+- **Камера:** средний, чуть сверху на круг сидящих молодых вокруг низкой синей чаши; нити света сходятся к согнутому старику.
+- **Свет:** один источник — низкий синий костерок + светящиеся нити/зёрна; всё прочее тонет в тёплой тьме.
+
+```text
+Comic-book pulp illustration, vertical, quiet and weighty, single-source glow.
+TASK: a hushed nighttime ritual — young warriors drawing threads of blue light to a spent old shaman; sacral, heavy, a faint chill (NOT sinister — a weary old man).
+REFERENCES: single-candle chiaroscuro intimacy of Georges de La Tour; bold inked blacks of Mike Mignola; figures of Frank Frazetta. Crisp cel comic, not painterly.
+SCENE: a low blue ETHER-FIRE bowl in a dark nook; a ring of YOUNG stone-hided brutes (cracked basalt plates with glowing blue cracks, bony CREST not horns, tusks, ember eyes) sit knee to knee, drawing thin glowing BLUE LIGHT-THREADS up out of themselves; the threads converge above the circle into the cupped paws of a hunched OLD SHAMAN.
+SUBJECT (old shaman): ancient, shrunken, burnt-out — his own cracks barely glow (a dying ember); over his palms float thin threads strung with small glowing SEED-BEADS (a tally of debt) which he tells with one claw; weary, sorrowful, not menacing.
+DETAIL: one young brute in the circle has slumped, gone grey and spent, caught by a neighbor.
+PALETTE: deep black, one pool of electric-blue glow, faint ember eyes.
+STYLE: heroic graphic-novel ink-and-color, bold outlines, cel-shaded, heavy quiet chiaroscuro, NOT grimdark.
+--no skulls, warhammer khorne, no english text, no latin letters, no fur, hair, scales, feathers, horns, antlers, human hands/fingers/palms, green orc skin, riveted metal hull/spaceship, grimdark gloom, slime, photorealism
+```
+
+---
+
+## Ч.4 — ЛИЦО (разворот сочувствия)
+
+- **Задача:** Тарх лоб-в-лоб с мягким-погасшим существом в закуте; обломок занесён, но лапа не идёт; два чудища, каждый другому страшен, никто не бьёт. Остранение (врага не называть), без крови (он не ударил).
+- **Референсы:** напряжение/страх/один свет — Caravaggio (тенебризм, живой ужас); линия — Mike Mignola; фигура-громада — Frazetta.
+- **Камера:** тесный глухой закут, чуть из-за плеча/сбоку Тарха — его громада нависает, мелкое существо вжато в угол.
+- **Свет:** хаотичный жёлтый чужой свет из прохода + слабый синий от трещин Тарха; тенебризм.
+
+```text
+Comic-book pulp illustration, vertical, tense tenebrist two-figure standoff.
+TASK: a young stone brute face to face with a small soft creature cornered in a dead-end nook — his crude blade raised but his paw frozen, neither striking; two monsters each terrifying to the other. No gore.
+REFERENCES: dramatic tenebrism and raw human fear of Caravaggio; bold inked blacks of Mike Mignola; looming figure of Frank Frazetta. Crisp cel comic, not painterly.
+SCENE: a cramped dark dead-end nook of a dead alien settlement, lit by chaotic warm-yellow light from the passage behind.
+SUBJECT A (looming, dark): a huge YOUNG stone-hided brute — cracked dark basalt plates with faint blue cracks, bony CREST not horns, jutting TUSKS, ember eyes, war-paint stripes — half-turned, a crude jagged BONE SHARD raised but HELD, paw frozen, hesitating, unsettled.
+SUBJECT B (cornered, the "other"): a small SOFT pale hairless creature pressed into the corner — NO stone hide, NO crest, NO inner glow, dark and unlit inside; plump round WET frightened eyes (yellow light caught in them), trembling, clutching a straight thin tool that shakes; not heroic, not gross — just soft and afraid.
+MOOD: a held breath, dread and pity, neither strikes.
+PALETTE: black tenebrism, warm-yellow enemy light, a little faint blue from the brute's cracks.
+STYLE: heroic graphic-novel ink-and-color, bold outlines, cel-shaded, strong chiaroscuro, NOT grimdark.
+--no gore, no blood spray, no skulls, warhammer khorne, no english text, no latin letters, no fur, hair, scales, feathers, horns, antlers on the brute, no green orc skin, no human hands/fingers on the brute, riveted metal hull/spaceship, slime, photorealism
+```
+
+---
+
+## Ч.5 — БИВАК / ТРАВЁЖКА У КОСТРА (комизм-быт, окопная-озорная)
+
+- **Задача:** ночной бивак на взятом; синий костёр, травёжка; мелкий хитрец-сказитель кует герою миф, орда гогочет; тепло братства с лёгкой горчинкой (раненый в стороне).
+- **Референсы:** тёплая костровая повествовательная сцена — Howard Pyle / N.C. Wyeth (классическая нарративная иллюстрация у огня); линия — Mignola; фигуры — Frazetta.
+- **Камера:** средний, кольцо у костра среди мёртвых развалин.
+- **Свет:** большой синий костёр снизу — тёплый-бликующий по мордам; вокруг ночь и руины.
+
+```text
+Comic-book pulp illustration, horizontal 3:2, warm firelit camp scene.
+TASK: a night bivouac on captured ground — a campfire, tall tales, a sly little teller spinning a hero's legend while the warband roars; warm soldierly camaraderie with a touch of bitterness.
+REFERENCES: warm firelit narrative illustration of Howard Pyle and N.C. Wyeth; bold inked blacks of Mike Mignola; figures of Frank Frazetta. Crisp cel comic, not painterly.
+SCENE: a big blue ETHER-FIRE bonfire among dead grey alien ruins; a ring of stone-hided brutes (cracked basalt plates with blue cracks, bony CREST not horns, tusks, ember eyes) lounging, drinking from horns, gnawing roast boar on spits.
+FOCUS: a SMALL skinny servant-creature (waist-high, NO crest, NO glow, bone tally-beads) standing up on a crate, gesturing big, telling a tall tale; the brutes roar with laughter and point at a YOUNG hero brute who hunches and looks away, sheepish.
+DETAIL (quiet, to the side): a maimed brute lying among wounded in the shadow, a missing arm, dim — a bitter note, not centered.
+PALETTE: black night, electric-blue firelight, ember eyes, warm bone, sparse burnt-orange war-paint.
+STYLE: heroic graphic-novel ink-and-color, bold outlines, cel-shaded, warm and rowdy, NOT grimdark.
+--no skulls, warhammer khorne, no english text, no latin letters, no fur, hair, scales, feathers, horns, antlers, human hands/fingers/palms, green orc skin, riveted metal hull/spaceship, grimdark gloom, slime, photorealism
+```
+
+---
+
+## Ч.6 — ДРАХ ВБИРАЕТ ОРДУ (реверс-кульминация, эпик-горечь)
+
+- **Задача:** живая туша-корабль снизилась к развалу, разверзлась низом, тянет живые жилы и вбирает битую орду под огнём; стяги кроют отход; масштаб + горечь (ушли битыми, не вырезаны).
+- **Референсы:** масштаб/атмосфера — John Harris (огромный sci-fi масштаб); живой левиафан/щупальца — Wayne Barlowe (биоорганические твари); линия — Mignola.
+- **Камера:** широкий нижний, громадная угольная живая туша снижается над серой пустошью, низ раскрывается в тёплое светящееся жерло.
+- **Свет:** холодные серые сумерки пустоши + тёплое рыже-синее жерло снизу туши + редкие синие сгустки-стяги; вдали — тонкий холодный белый огонь врага.
+
+```text
+Comic-book pulp illustration, horizontal, epic wide low shot, vast scale, bitter.
+TASK: a colossal LIVING beast-ship descends over a grey waste and opens its underside into a glowing maw, dragging living tendrils to gather a battered horde under fire; huge scale, grim-but-not-hopeless (they escape battered).
+REFERENCES: vast atmospheric sci-fi scale of John Harris; living biomechanical leviathan and tendrils of Wayne Barlowe; bold inked blacks of Mike Mignola. Crisp comic, not muddy.
+SUBJECT (dominant): a COLOSSAL coal-black LIVING beast-leviathan — an organic ribbed BONE hull like a vast whale-beast, NOT a metal ship, NOT a sailing ship with masts, blue ether-fire glowing in its cracks; its underside SPLITS OPEN into a warm rust-and-blue glowing inner MAW, trailing living TENDRILS / sinews that wrap fallen brutes and pull them up inside, like a mother gathering its young.
+AROUND: a battered, dimmed war-horde of stone brutes streaming toward the maw across a grey waste, dragging wounded; blue ether-bolts firing from the beast to cover them; thin cold WHITE enemy fire-streaks coming from far off; one flank of the living hull is scorched black where white fire struck (it bleeds dim blue).
+LIGHT/PALETTE: cold grey twilight waste, warm rust-blue glow from the maw, electric-blue bolts, cold white distant enemy fire.
+STYLE: heroic graphic-novel ink-and-color, bold outlines, cel-shaded, vast and bitter, NOT grimdark gore.
+--no skulls, warhammer khorne, no sailing ship masts sails rigging, no metal spaceship hull, no english text, no latin letters, no fur, hair, scales, feathers, horns, antlers, human hands/fingers/palms, green orc skin, slime, photorealism
+```
+
+---
+
+## Ч.7 — ПИР В НУТРЕ ДРАХА (финал, удаль-тепло)
+
+- **Задача:** победный пир в тёплом рыжем нутре живой туши; дележ добычи, снежный ком славы, кишение, мелкота на герое; удаль/веселье/тепло с лёгкой горчинкой (раненый в глуби).
+- **Референсы:** teeming-feast composition — Pieter Bruegel the Elder (крестьянский пир, кишение); тёплая нарративность — Howard Pyle; линия — Mignola.
+- **Камера:** широкий, тёплое каверное нутро, костровой пир.
+- **Свет:** рыже-тёплое свечение живых стен + синие костры; густо, тепло.
+
+```text
+Comic-book pulp illustration, vertical, wide warm teeming feast.
+TASK: a victory feast in the warm glowing interior of a living beast-ship — loot shared out, a young hero swarmed and cheered, dense rowdy joy with a faint bitter note.
+REFERENCES: teeming peasant-feast composition of Pieter Bruegel the Elder; warm firelit narrative of Howard Pyle; bold inked blacks of Mike Mignola. Crisp cel comic, not painterly.
+SCENE: the warm rust-and-blue glowing living interior (veined walls) of a beast-ship; tall blue ETHER-FIRE bonfires; stone-hided brutes (cracked basalt plates with blue cracks, bony CREST not horns, tusks, ember eyes) feasting — roaring, drinking from horns, arm-wrestling, tearing roast boar.
+LIFE: throngs of small skinny servant-creatures (NO crest, NO glow, bone tally-beads) counting heaps of loot; CHILDREN swarming and climbing on a big YOUNG hero brute at the center who grins, sheepish-proud, hoisted as the center of attention; a chief dividing the loot piles; tusked boars at a feed-trough.
+DETAIL (quiet, in the dim depths): a maimed brute among the wounded — a faint bitter note, not centered.
+PALETTE: warm rust glow, electric-blue fire, ember eyes, bone, sparse burnt-orange.
+STYLE: heroic graphic-novel ink-and-color, bold outlines, cel-shaded, warm dense rowdy, bright bold NOT grimdark.
+--no skulls, warhammer khorne, no english text, no latin letters, no fur, hair, scales, feathers, horns, antlers, human hands/fingers/palms, green orc skin, riveted metal hull/spaceship, sailing ship masts sails, grimdark gloom, slime, photorealism
+```
 
 ## Лог
 - 2026-06-24 — стиль A + инструмент «а» утв.; пробные промты (обложка + орбита Ч.3).
