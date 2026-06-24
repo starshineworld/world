@@ -2,20 +2,19 @@
 <FictionBook xmlns="http://www.gribuser.ru/xml/fictionbook/2.0" xmlns:l="http://www.w3.org/1999/xlink">
 <description>
 <title-info>
-<genre>sf_space</genre>
-<author><first-name></first-name><last-name>Звёздное Сияние</last-name></author>
+<genre>sf_heroic</genre>
+<author><first-name></first-name><last-name></last-name></author>
 <book-title>Первый набег</book-title>
-<annotation><p>Пилотная повесть вселенной «Звёздное Сияние». Молодой кхарг Тарх со слабым даром горения рвётся в свой первый большой набег — доказать, что годен. Удалая, тёплая и смешная вещь о крутой нечеловеческой расе, в которой под буффонадой прячется цена огня. POV — Тарх-кхарг, 7 частей.</p></annotation>
+<annotation><p>«Гори вполнакала, дурень, — целее будешь».</p><p>Тарх вымахал с гору, кулак — с чужую башку, а толку чуть: огонь, которым родичи плавят броню и жгут врага дотла, в нём едва тлеет. Тусклый. Таких в большое дело не берут — сиди у костра, грей бок да не отсвечивай.</p><p>Только Тарх не из тех, кто сидит. Напросился. Пролез. И вот он в первом набеге — вторым рядом, с тупым обломком вместо клинка и корешем-пройдохой под боком, что уже поставил на него последнюю рубаху.</p><p>А дальше всё пошло не как в песнях. Вот только петь почему-то стали про него.</p><p>Здоровенный, честный, и везёт ему так, что хоть крестись. Удаль, кореша, драки до синих искр да брага у костра — и живое сердце под всей этой бронёй.</p><p>Будет жарко.</p></annotation>
 <lang>ru</lang>
-<sequence name="Звёздное Сияние. Кхарги" number="0"/>
 <coverpage><image l:href="#cover.png"/></coverpage>
 </title-info>
 <document-info>
-<author><nickname>keeper Звёздного Сияния</nickname></author>
+<author><nickname>Claude Code</nickname></author>
 <program-used>Claude Code</program-used>
 <date value="2026-06-24">2026-06-24</date>
-<id>zs-pervyy-nabeg-2026-06-24</id>
-<version>1.0</version>
+<id>pervyy-nabeg-2026-06-24</id>
+<version>1.1</version>
 </document-info>
 </description>
 <body>
