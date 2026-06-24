@@ -170,21 +170,21 @@ STYLE: heroic graphic-novel ink-and-color, bold outlines, cel-shaded, quiet mood
 ## Ч.4 — ЛИЦО (разворот сочувствия)
 
 - **Задача:** Тарх лоб-в-лоб с **перепуганным ЧЕЛОВЕКОМ** в закуте; обломок занесён, но лапа не идёт; никто не бьёт. Враг = ЧЕЛОВЕК (они воюют с людьми!) — мягкий, хрупкий рядом с каменным брутом; разворот сочувствия. **НЕ инопланетная тварь/гремлин/Голлум.** (Остранение — в прозе, не в облике врага.) Без крови.
-- **Референсы:** напряжение/страх/один свет — Caravaggio (тенебризм, живой ужас); линия — Mike Mignola; фигура-громада — Frazetta.
+- **Референсы:** ведёт жёсткий комикс — Mike Mignola (плоская графика, ink, как на обложке); драматичная постановка standoff'а в духе Caravaggio (ТОЛЬКО постановка/свет, держать крупный комикс, НЕ живопись); фигура-громада — Frazetta. **Не уходить в полу-реализм/рендер — стиль как у обложки.**
 - **Камера:** тесный глухой закут, чуть из-за плеча/сбоку Тарха — его громада нависает, мелкое существо вжато в угол.
 - **Свет:** хаотичный жёлтый чужой свет из прохода + слабый синий от трещин Тарха; тенебризм.
 
 ```text
 Comic-book pulp illustration, vertical, tense tenebrist two-figure standoff.
 TASK: a young stone brute face to face with a small soft creature cornered in a dead-end nook — his crude blade raised but his paw frozen, neither striking; two monsters each terrifying to the other. No gore.
-REFERENCES: dramatic tenebrism and raw human fear of Caravaggio; bold inked blacks of Mike Mignola; looming figure of Frank Frazetta. Crisp cel comic, not painterly.
-SCENE: a cramped dark dead-end nook of a dead alien settlement, lit by chaotic warm-yellow light from the passage behind.
-SUBJECT A (looming, dark): a huge YOUNG stone-hided brute — cracked dark basalt plates with faint blue cracks, bony CREST not horns, jutting TUSKS, ember eyes, war-paint stripes — half-turned, a crude jagged BONE SHARD raised but HELD, paw frozen, hesitating, unsettled.
-SUBJECT B (cornered): an ordinary HUMAN PERSON — clearly and unmistakably HUMAN, NOT an alien, NOT a creature, NOT a goblin/gremlin/gollum — a frightened civilian (a slight young human), soft, pale and fragile beside the towering stone brute; plain bare human skin, normal human face with wide terrified human eyes welling with tears, trembling, pressed into the corner, clutching a thin stick/tool that shakes in human hands; small and pitiful, evoking pity. Keep the human partly in shadow for a touch of mystery, but unmistakably a human being.
-MOOD: a held breath, dread and pity, neither strikes.
+REFERENCES: lead with BOLD CRISP COMIC look matching the cover — Mike Mignola flat graphic shapes and ink; dramatic standoff staging in the spirit of Caravaggio (STAGING/LIGHT ONLY, keep it crisp comic, NOT painterly, NOT a realistic render); figure of Frank Frazetta.
+SCENE: a cramped dead-end nook of a dead settlement, lit by warm-yellow light from the passage behind; moody but everything readable.
+SUBJECT A (looming): a huge YOUNG stone-hided brute — cracked dark basalt plates with faint blue cracks, bony CREST not horns, jutting TUSKS, ember eyes, war-paint stripes — half-turned, a crude jagged BONE SHARD raised but HELD, paw frozen, hesitating, unsettled.
+SUBJECT B (cornered): an ordinary HUMAN PERSON — clearly and unmistakably HUMAN, NOT an alien, NOT a creature, NOT a goblin/gremlin/gollum — a frightened civilian (a slight young human), soft, pale and fragile beside the towering stone brute; plain human skin, a normal human face with wide terrified human eyes welling with tears, trembling, pressed into the corner; he grips a LONG, STRAIGHT, MACHINED cold-steel BLADE (a clean man-made long blade / bayonet-spear, neatly forged — contrasting the brute's crude chipped bone shard), thrusting it up at the brute with shaking hands but too terrified to strike; small and pitiful, evoking pity. Keep him partly in shadow for a touch of mystery, but unmistakably a human being.
+MOOD: a held breath, dread and pity, neither strikes; the human holds a long blade but cannot bring himself to use it.
 PALETTE: moody but READABLE — warm-yellow light filling the nook, faint blue from the brute's cracks; tense shadows but everything visible, NOT black, NOT murky.
-STYLE: heroic graphic-novel ink-and-color, bold outlines, cel-shaded, moody readable lighting (not dark/murky), bright bold NOT grimdark.
---the cornered figure must be a HUMAN: no alien, no gremlin, no goblin, no gollum, no grey alien, no bald monster, no non-human creature, no big black alien eyes; no near-black murky underexposed image, no gore, no blood spray, no skulls, warhammer khorne, no english text, no latin letters, no fur, hair, scales, feathers, horns, antlers on the brute, no green orc skin, no human hands/fingers on the brute, riveted metal hull/spaceship, slime, photorealism
+STYLE: crisp BOLD CEL-SHADED COMIC with flat graphic inks like a comic-book cover (match the cover's style), strong outlines, moody readable lighting; NOT painterly, NOT semi-realistic, NOT a rendered illustration, bright bold NOT grimdark.
+--the cornered figure must be a HUMAN holding a long straight machined cold-steel blade (NOT a firearm, NOT a gun, NOT a short stick): no alien, no gremlin, no goblin, no gollum, no grey alien, no bald monster, no non-human creature, no big black alien eyes; no painterly rendering, no semi-realism, no realistic render (keep bold flat comic); no near-black murky underexposed image, no gore, no blood spray, no skulls, warhammer khorne, no english text, no latin letters, no fur, hair, scales, feathers, horns, antlers on the brute, no green orc skin, no human hands/fingers on the brute, riveted metal hull/spaceship, slime, photorealism
 ```
 
 ---
