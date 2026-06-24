@@ -288,12 +288,15 @@ A lesson is not promoted to a binding rule unilaterally inside the work that pro
 - Commit only worldbuilding content — never runtime state or secrets (see *dual role*).
 - **Append-only knowledge → resolve tail conflicts by UNION, not ours/theirs.** When a knowledge branch and `main` both appended to the same growing file (`notes/lessons.md`, `notes/decisions.md`, `notes/owner-taste.md`, `wiki/topics/chronicle.md`, glossary), a merge conflict at the tail means *both sides added entries* — keep **both blocks**, never pick a side (picking silently drops the other branch's record). Consider `.gitattributes merge=union` for these files so git unions them automatically.
 
-### Collaboration & visibility (shared hub) — RULE (owner directive 2026-06-23)
+### Collaboration & visibility — RULE (owner directive 2026-06-23)
 
-Parallel agents in separate worktrees/sessions go blind to each other's in-flight branches and IDs — that blindness *is* the root of the cNNN collisions above. Mitigate with shared visibility:
-- **Shared tmux hub.** The keeper runs in the **named tmux session `world`** so the owner (and any parallel agent) can `tmux attach -t world` and watch the work live. Don't scatter across `world`/`world2`/ad-hoc sessions — converge on the one hub.
-- **Worktree + frequent main-sync** (see *Git rules → Sync `main` often*): a worktree is the unit of work, but it must not drift from `main` — sync before IDs/PRs and daily.
-- **Look before you claim.** Before assigning a cNNN, opening a PR, or starting a work, glance at the other sessions/branches (`git branch -a`, `tmux ls`) — assume someone else is also writing.
+Parallel keepers in separate sessions go blind to each other's branches and IDs — the root of the cNNN collisions above. Coordinate **through tmux itself** (no separate board/files); helper: `scripts/hub.sh`.
+
+- **Fixed hub session `world`.** The owner and the main keeper live in the tmux session named **`world`**; everyone attaches there (`tmux attach -t world`). Don't scatter across ad-hoc `world2`/etc. — converge on the one hub.
+- **State lives in tmux metadata.** Every session carries live user-options — `@role`, `@branch`, `@task`, `@status` — set on start (`hub.sh register <role> "<task>"`) and updated as work moves (`hub.sh status "<…>"`). One glance shows who's on what: **`scripts/hub.sh list`** (= `tmux list-sessions -F '#{session_name} [#{@role}/#{@branch}] #{@task} :: #{@status}'`). No coordination files.
+- **Big subtask → its own tmux, launched yolo + rc.** Spin a separate session per substantial subtask: `tmux new-session -d -s world-<slug> -c <worktree> "claude --dangerously-skip-permissions --remote-control world-<slug>"` (**yolo** = no permission prompts, **rc** = remote-controllable/visible). The subtask runs `hub.sh register subtask "<what>"` on start and **reports interim + final results back to the hub** with `hub.sh report "<result>"` (updates its `@status` and appends to the hub's `@feed`; read it with `hub.sh feed`).
+- **Look before you claim.** Before assigning a cNNN, opening a PR, or starting work: `scripts/hub.sh list` + `git branch -a` — assume someone else is also writing.
+- **Worktree + frequent main-sync** (see *Git rules → Sync `main` often*): the worktree is the unit of work but must not drift from `main` — sync before IDs/PRs and daily.
 
 ## Current state
 
