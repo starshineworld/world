@@ -124,7 +124,7 @@ STYLE: heroic graphic-novel ink-and-color, bold outlines, cel-shaded, dark cramp
 
 ---
 
-## Ч.1 — СТАН КИШИТ (establishing, эталон густоты)
+## Ч.1 — СТАН КИШИТ ✅ принят (establishing, эталон густоты)
 
 - **Задача:** живой стан внутри туши-корабля — кишение жизни, синие костры, ярусы без дна; показать мир-вещество (тут густота — самоцель).
 - **Референсы:** teeming-life composition — Pieter Bruegel the Elder (множество мелких живых сценок в одном кадре); линия/чёрные массы — Mike Mignola; фигуры/тон — Frank Frazetta. Crisp comic, не painterly.
