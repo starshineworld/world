@@ -212,20 +212,22 @@ STYLE: heroic graphic-novel ink-and-color, bold outlines, cel-shaded, warm and r
 
 ## Ч.6 — ДРАХ ВБИРАЕТ ОРДУ (реверс-кульминация, эпик-горечь)
 
-- **Задача:** живая туша-корабль снизилась к развалу, разверзлась низом, тянет живые жилы и вбирает битую орду под огнём; стяги кроют отход; масштаб + горечь (ушли битыми, не вырезаны).
-- **Референсы:** масштаб/атмосфера — John Harris (огромный sci-fi масштаб); живой левиафан/щупальца — Wayne Barlowe (биоорганические твари); линия — Mignola.
-- **Камера:** широкий нижний, громадная угольная живая туша снижается над серой пустошью, низ раскрывается в тёплое светящееся жерло.
-- **Свет:** холодные серые сумерки пустоши + тёплое рыже-синее жерло снизу туши + редкие синие сгустки-стяги; вдали — тонкий холодный белый огонь врага.
+- **Задача:** живая туша-корабль села НИЗКО к самой земле, разверзлась низом — жерло у грунта; орда **ЗАБЕГАЕТ внутрь НА НОГАХ** (не залетает!), жилы только **волокут упавших ПО ЗЕМЛЕ**; стяги кроют отход; масштаб + горечь (ушли битыми).
+- **Референсы:** масштаб/атмосфера — John Harris; живой левиафан/жилы — Wayne Barlowe; линия — Mignola.
+- **Камера:** широкий нижний, громадная угольная туша **низко над землёй**, раскрытое жерло **спускается к самому грунту** (как пасть выброшенного на берег левиафана); орда бежит в него по земле.
+- **Свет:** холодные серые сумерки пустоши + тёплое рыже-синее жерло у земли + синие стяги; вдали — тонкий холодный белый огонь врага.
+- **КЛЮЧ-правка:** брутья **на ногах, бегут по грунту** в пасть — НЕ парят, НЕ вздёрнуты жилами в воздух (рецидив: «залетали»). Жилы низкие, по земле, тащат лежачих.
 
 ```text
 Comic-book pulp illustration, horizontal, epic wide low shot, vast scale, bitter.
-TASK: a colossal LIVING beast-ship descends over a grey waste and opens its underside into a glowing maw, dragging living tendrils to gather a battered horde under fire; huge scale, grim-but-not-hopeless (they escape battered).
+TASK: a colossal LIVING beast lands LOW over a grey waste and opens its underside into a glowing maw down at GROUND LEVEL; a battered horde RUNS INTO the maw ON FOOT under fire; huge scale, grim-but-not-hopeless (they escape battered).
 REFERENCES: vast atmospheric sci-fi scale of John Harris; living biomechanical leviathan and tendrils of Wayne Barlowe; bold inked blacks of Mike Mignola. Crisp comic, not muddy.
-SUBJECT (dominant): a COLOSSAL coal-black LIVING beast-leviathan — an organic ribbed BONE hull like a vast whale-beast, NOT a metal ship, NOT a sailing ship with masts, blue ether-fire glowing in its cracks; its underside SPLITS OPEN into a warm rust-and-blue glowing inner MAW, trailing living TENDRILS / sinews that wrap fallen brutes and pull them up inside, like a mother gathering its young.
-AROUND: a battered, dimmed war-horde of stone brutes streaming toward the maw across a grey waste, dragging wounded; blue ether-bolts firing from the beast to cover them; thin cold WHITE enemy fire-streaks coming from far off; one flank of the living hull is scorched black where white fire struck (it bleeds dim blue).
-LIGHT/PALETTE: cold grey twilight waste, warm rust-blue glow from the maw, electric-blue bolts, cold white distant enemy fire.
+SUBJECT (dominant): a COLOSSAL coal-black LIVING beast-leviathan — an organic ribbed BONE hull like a vast whale-beast, NOT a metal ship, NOT a sailing ship with masts, blue ether-fire glowing in its cracks; it has settled LOW, almost touching the ground, and its underside SPLITS OPEN into a warm rust-and-blue glowing inner MAW that reaches DOWN TO THE GROUND like a beached whale's mouth — a low opening the horde can run straight into.
+THE HORDE (key): a battered, dimmed war-horde of stone brutes RUNNING ON FOOT across the grey ground, scrambling up into the low ground-level maw, feet on the earth — NOT flying, NOT floating, NOT lifted into the air; low living TENDRILS snake along the GROUND and drag FALLEN/wounded brutes in across the dirt (they do not hoist crowds up through the air).
+AROUND: blue ether-bolts firing from the beast to cover the retreat; thin cold WHITE enemy fire-streaks from far off; one flank of the living hull scorched black where white fire struck (bleeding dim blue); dragged wounded.
+LIGHT/PALETTE: cold grey twilight waste, warm rust-blue glow from the low maw, electric-blue bolts, cold white distant enemy fire.
 STYLE: heroic graphic-novel ink-and-color, bold outlines, cel-shaded, vast and bitter, NOT grimdark gore.
---no skulls, warhammer khorne, no sailing ship masts sails rigging, no metal spaceship hull, no english text, no latin letters, no fur, hair, scales, feathers, horns, antlers, human hands/fingers/palms, green orc skin, slime, photorealism
+--no brutes flying, no floating figures, no figures lifted high into the air, no airborne horde, no levitation; no skulls, warhammer khorne, no sailing ship masts sails rigging, no metal spaceship hull, no english text, no latin letters, no fur, hair, scales, feathers, horns, antlers, human hands/fingers/palms, green orc skin, slime, photorealism
 ```
 
 ---
