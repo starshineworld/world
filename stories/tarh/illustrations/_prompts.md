@@ -18,6 +18,7 @@ updated: 2026-06-24
 3. Промт **структурировать блоками** (см. шаблон ниже) + давать **конкретику** (ракурс, свет, поза, выражение, точные цвета, кадрирование), не общие слова.
 4. Надписи — **RU only, явно**: что есть и чего нет. Кириллицу генераторы корёжят → для финала лучше БЕЗ текста, титул наложу в пост.
 5. **Не пестрить** (чисто, ограниченная палитра, один фокус). **Долой черепа/гримдарк** — морды/раскраска, не черепа.
+6. **НЕ темнить** (правка владельца по тёмным кадрам): даже «тёмные/тихие» сцены держать **ярко и читаемо** — мрак заливать синим/угольным свечением, всё в кадре видно; никакого near-black/murky/underexposed. «Тёмная сцена» ≠ чёрный кадр.
 
 ## Шаблон кадра
 
@@ -112,14 +113,14 @@ Comic-book pulp illustration, horizontal 3:2, dramatic.
 TASK: claustrophobic awe shot — a packed troop pod, a face squashed flat to a tiny window, a vast battle seen outside; scale, vertigo, dread-and-awe.
 REFERENCES: inked graphic-novel look of Mike Mignola / Hellboy (heavy blacks, bold shapes, spot glow) for the dark cramped interior; sci-fi scale and atmosphere of John Harris for the battle seen through the window.
 CAMERA: from inside the pod, just behind and beside the pressed face, looking past it toward a small bright porthole.
-LIGHT: most of the frame dark, warm ember highlights on cramped bodies; a hard cold blue-white light spills from the porthole, rim-lighting the snout and a dangling paw.
-COMPOSITION: dark cramped interior fills ~70% of the frame; the glowing porthole is a small bright disc (~25%) right-of-center; the squashed face in the near foreground at left; a dangling clawed paw entering from top.
+LIGHT: the interior is DIM BUT CLEARLY READABLE — NOT black, NOT murky — strongly filled by blue glow spilling from the porthole and by ember light on the faces and on the brutes' glowing cracks; everything in the pod is visible; bright bold comic lighting, not a dark muddy frame.
+COMPOSITION: the cramped interior fills ~55% of the frame, the bright porthole a larger glowing disc (~35%) right-of-center; the squashed face in the near foreground at left; a dangling clawed paw entering from top; keep the whole image legible and punchy.
 SCENE: the claustrophobic dark warm interior of a cramped grown BONE drop-pod PACKED FULL of stone-hided brutes crammed shoulder to shoulder like sardines in a barrel, bodies and bony crests jammed in; another brute's big clawed paw dangles from above into frame.
 SUBJECT (near foreground): a young heavy humanoid brute — hide of cracked dark BASALT-STONE plates with faint dim glowing blue cracks, a bony CREST instead of horns, jutting TUSKS, one wide ember-orange eye — presses his SNOUT and cheek FLAT against a small round cloudy MEMBRANE-PORTHOLE, face squished and distorted against the glassy bone.
-THROUGH THE PORTHOLE (bright, distant, the only bright spot): a BATTLE OVER A PLANET — far below a curved WORLD-BOWL with a city under a soapy translucent bubble-DOME; a colossal coal-black LIVING beast-ship of organic bone (not metal) hangs above hurling mountain-sized BLUE ether bolts down onto the dome (flashing, cracking); thin cold WHITE fire-streaks rise from below; more plain bone pods rain down like a swarm.
+THROUGH THE PORTHOLE (bright, distant, the brightest part): a BATTLE OVER A PLANET — far below a curved WORLD-BOWL with a city under a soapy translucent bubble-DOME; a colossal coal-black LIVING beast-ship of organic bone (not metal) hangs above hurling mountain-sized BLUE ether bolts down onto the dome (flashing, cracking); thin cold WHITE fire-streaks rise from below; more plain bone pods rain down like a swarm.
 PALETTE: charcoal-black interior, ember-orange highlights, cold blue-white battle in the window.
-STYLE: heroic graphic-novel ink-and-color, bold outlines, cel-shaded, dark cramped interior vs bright cold battle outside, NOT grimdark.
---no skulls, skull faces on pods, skull emblems, warhammer khorne, no text, no lettering, no latin letters, no english words, no clutter, no fur, hair, scales, feathers, horns, antlers, human hands/fingers/palms, green orc skin, riveted metal hull/spaceship, grimdark gloom, slime, photorealism
+STYLE: heroic graphic-novel ink-and-color, bold outlines, cel-shaded, moody dim interior but READABLE and punchy (not dark/murky), bright bold NOT grimdark.
+--no near-black murky underexposed image, no skulls, skull faces on pods, skull emblems, warhammer khorne, no text, no lettering, no latin letters, no english words, no clutter, no fur, hair, scales, feathers, horns, antlers, human hands/fingers/palms, green orc skin, riveted metal hull/spaceship, grimdark gloom, slime, photorealism
 ```
 
 ---
@@ -158,8 +159,8 @@ REFERENCES: single-candle chiaroscuro intimacy of Georges de La Tour; bold inked
 SCENE: a low blue ETHER-FIRE bowl in a dark nook; a ring of YOUNG stone-hided brutes (cracked basalt plates with glowing blue cracks, bony CREST not horns, tusks, ember eyes) sit knee to knee, drawing thin glowing BLUE LIGHT-THREADS up out of themselves; the threads converge above the circle into the cupped paws of a hunched OLD SHAMAN.
 SUBJECT (old shaman): ancient, shrunken, burnt-out — his own cracks barely glow (a dying ember); over his palms float thin threads strung with small glowing SEED-BEADS (a tally of debt) which he tells with one claw; weary, sorrowful, not menacing.
 DETAIL: one young brute in the circle has slumped, gone grey and spent, caught by a neighbor.
-PALETTE: deep black, one pool of electric-blue glow, faint ember eyes.
-STYLE: heroic graphic-novel ink-and-color, bold outlines, cel-shaded, heavy quiet chiaroscuro, NOT grimdark.
+PALETTE: dim but READABLE — a strong warm pool of electric-blue glow lighting all the faces and the threads, ember eyes; moody, NOT black, NOT murky.
+STYLE: heroic graphic-novel ink-and-color, bold outlines, cel-shaded, quiet moody glow but clearly readable (not dark/murky), bright bold NOT grimdark.
 --no skulls, warhammer khorne, no english text, no latin letters, no fur, hair, scales, feathers, horns, antlers, human hands/fingers/palms, green orc skin, riveted metal hull/spaceship, grimdark gloom, slime, photorealism
 ```
 
@@ -180,9 +181,9 @@ SCENE: a cramped dark dead-end nook of a dead alien settlement, lit by chaotic w
 SUBJECT A (looming, dark): a huge YOUNG stone-hided brute — cracked dark basalt plates with faint blue cracks, bony CREST not horns, jutting TUSKS, ember eyes, war-paint stripes — half-turned, a crude jagged BONE SHARD raised but HELD, paw frozen, hesitating, unsettled.
 SUBJECT B (cornered, the "other"): a small SOFT pale hairless creature pressed into the corner — NO stone hide, NO crest, NO inner glow, dark and unlit inside; plump round WET frightened eyes (yellow light caught in them), trembling, clutching a straight thin tool that shakes; not heroic, not gross — just soft and afraid.
 MOOD: a held breath, dread and pity, neither strikes.
-PALETTE: black tenebrism, warm-yellow enemy light, a little faint blue from the brute's cracks.
-STYLE: heroic graphic-novel ink-and-color, bold outlines, cel-shaded, strong chiaroscuro, NOT grimdark.
---no gore, no blood spray, no skulls, warhammer khorne, no english text, no latin letters, no fur, hair, scales, feathers, horns, antlers on the brute, no green orc skin, no human hands/fingers on the brute, riveted metal hull/spaceship, slime, photorealism
+PALETTE: moody but READABLE — warm-yellow enemy light filling the nook, faint blue from the brute's cracks; tense shadows but everything visible, NOT black, NOT murky.
+STYLE: heroic graphic-novel ink-and-color, bold outlines, cel-shaded, moody readable lighting (not dark/murky), bright bold NOT grimdark.
+--no near-black murky underexposed image, no gore, no blood spray, no skulls, warhammer khorne, no english text, no latin letters, no fur, hair, scales, feathers, horns, antlers on the brute, no green orc skin, no human hands/fingers on the brute, riveted metal hull/spaceship, slime, photorealism
 ```
 
 ---
