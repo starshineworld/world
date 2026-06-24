@@ -148,20 +148,20 @@ STYLE: heroic graphic-novel ink-and-color, bold outlines, cel-shaded, dense but 
 ## Ч.2 — ОБРЯД ВЕКШИ (тише, весомо)
 
 - **Задача:** ночной обряд — молодые тянут синюю нить света к старому выгоревшему шаману; счёт-зёрна Долга; тихо, весомо, лёгкий холодок (не зловеще — усталый старик).
-- **Референсы:** свет/интим одного источника — Georges de La Tour (свеча-чиароскуро, сакральная тишина); линия — Mike Mignola; фигуры — Frazetta.
+- **Референсы:** интимный тёплый свет в духе Georges de La Tour, но **ЯРЧЕ и читаемо**; ясная графика — Mike Mignola; фигуры — Frazetta.
 - **Камера:** средний, чуть сверху на круг сидящих молодых вокруг низкой синей чаши; нити света сходятся к согнутому старику.
-- **Свет:** один источник — низкий синий костерок + светящиеся нити/зёрна; всё прочее тонет в тёплой тьме.
+- **Свет:** синий костёр + светящиеся нити/зёрна заливают сцену — **мрак подсвечен синим, все лица и фигуры читаются** (не near-black).
 
 ```text
-Comic-book pulp illustration, vertical, quiet and weighty, single-source glow.
+Comic-book pulp illustration, vertical, quiet and weighty, warm glowing but clearly READABLE.
 TASK: a hushed nighttime ritual — young warriors drawing threads of blue light to a spent old shaman; sacral, heavy, a faint chill (NOT sinister — a weary old man).
-REFERENCES: single-candle chiaroscuro intimacy of Georges de La Tour; bold inked blacks of Mike Mignola; figures of Frank Frazetta. Crisp cel comic, not painterly.
-SCENE: a low blue ETHER-FIRE bowl in a dark nook; a ring of YOUNG stone-hided brutes (cracked basalt plates with glowing blue cracks, bony CREST not horns, tusks, ember eyes) sit knee to knee, drawing thin glowing BLUE LIGHT-THREADS up out of themselves; the threads converge above the circle into the cupped paws of a hunched OLD SHAMAN.
+REFERENCES: intimate warm glow in the spirit of Georges de La Tour but BRIGHTER and clearly readable; bold inked clarity of Mike Mignola; figures of Frank Frazetta. Crisp cel comic, not painterly.
+SCENE: a low blue ETHER-FIRE bowl in a nook, its glow lighting the whole scene so every figure reads clearly (dim and moody but NOT black); a ring of YOUNG stone-hided brutes (cracked basalt plates with glowing blue cracks, bony CREST not horns, tusks, ember eyes) sit knee to knee, drawing thin glowing BLUE LIGHT-THREADS up out of themselves; the threads converge above the circle into the cupped paws of a hunched OLD SHAMAN.
 SUBJECT (old shaman): ancient, shrunken, burnt-out — his own cracks barely glow (a dying ember); over his palms float thin threads strung with small glowing SEED-BEADS (a tally of debt) which he tells with one claw; weary, sorrowful, not menacing.
 DETAIL: one young brute in the circle has slumped, gone grey and spent, caught by a neighbor.
 PALETTE: dim but READABLE — a strong warm pool of electric-blue glow lighting all the faces and the threads, ember eyes; moody, NOT black, NOT murky.
 STYLE: heroic graphic-novel ink-and-color, bold outlines, cel-shaded, quiet moody glow but clearly readable (not dark/murky), bright bold NOT grimdark.
---no skulls, warhammer khorne, no english text, no latin letters, no fur, hair, scales, feathers, horns, antlers, human hands/fingers/palms, green orc skin, riveted metal hull/spaceship, grimdark gloom, slime, photorealism
+--no near-black murky underexposed image, no pitch-black background, no skulls, warhammer khorne, no english text, no latin letters, no fur, hair, scales, feathers, horns, antlers, human hands/fingers/palms, green orc skin, riveted metal hull/spaceship, grimdark gloom, slime, photorealism
 ```
 
 ---
