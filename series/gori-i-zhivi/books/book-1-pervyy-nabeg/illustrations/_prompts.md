@@ -2,7 +2,7 @@
 id: prompts-tarh
 title: Промты визряда — пилот «Первый набег» (стиль A, инструмент «а»)
 type: prompts
-work: stories/tarh
+work: series/gori-i-zhivi/books/book-1-pervyy-nabeg
 status: WORK (пробные кадры — на сверку владельцу)
 updated: 2026-06-24
 ---

@@ -2,7 +2,7 @@
 id: visryad-plan-tarh
 title: План визряда — пилот «Первый набег»
 type: plan
-work: stories/tarh
+work: series/gori-i-zhivi/books/book-1-pervyy-nabeg
 status: PROPOSAL (ждёт добра владельца перед массовой генерацией)
 updated: 2026-06-24
 ---
