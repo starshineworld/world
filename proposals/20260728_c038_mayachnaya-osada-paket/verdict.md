@@ -23,10 +23,11 @@ updated: 2026-07-28
 Открытые хвосты — записать в `wiki/topics/open-questions.md` (close-the-loop).
 
 ## Close-the-loop (check before turn ends)
-- [ ] `notes/decisions.md` updated
+- [x] `notes/decisions.md` updated (2026-07-28, librarian)
 - [x] CANON → canon file(s) written (ether-chaos, potok-navigatsiya, efir-inzheneriya, ether-methods) + `glossary.md` (15 терминов + 2 правки)
-- [ ] `wiki/topics/canon-status.md` — строка c038
-- [ ] `wiki/topics/open-questions.md` — снять строку «Канон-кандидаты ч.12–13»; внести хвосты (ч.11-аудит, кхарги)
-- [ ] `wiki/topics/dead-ends.md` — кандидат «эфир-горение носителя» 2026-06-25 («пересмотрен владельцем 2026-07-24»)
-- [ ] `ontology/store.ttl` — Concept-узлы + `w:introducedBy` c038
-- [ ] new insight → `notes/lessons.md` (если librarian сочтёт)
+- [x] `wiki/topics/canon-status.md` — строка c038
+- [x] `wiki/topics/open-questions.md` — строка «Канон-кандидаты ч.12–13» СНЯТА; хвост кхарги-горение внесён (ч.11:373 — уже поправлен прозой 2026-07-28, хвоста не осталось)
+- [x] `wiki/topics/dead-ends.md` — кандидат «эфир-горение носителя» 2026-06-25 занесён (отменён владельцем 2026-07-24, заменён c038)
+- [x] `ontology/store.ttl` — `w:proposal_c038` + 5 Concept-узлов (`slyshimost_dvuhosnaya` / `gorenie_podvizhnika` / `dyra_tishiny` / `stavets` / `podvizhka_nad_mirom`) с `w:introducedBy`; Turtle валиден
+- [x] new insight → `notes/lessons.md` — N/A (нового урока нет: «проза первична, канон догоняет» уже зафиксирован на c026)
+- [x] RAG reindex (1161 chunks)
