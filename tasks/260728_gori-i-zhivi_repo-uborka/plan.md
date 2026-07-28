@@ -1,7 +1,7 @@
 ---
 title: План — уборка репозитория (продолжение, владелец 28.07.2026)
 type: task-plan
-status: IN PROGRESS
+status: DONE
 updated: 2026-07-28
 ---
 
@@ -22,14 +22,15 @@ updated: 2026-07-28
 
 - [x] `.gitignore` + CLAUDE.md (task log rule, dual-role правка)
 - [x] Каркас `tasks/260728_.../` + перенос `tasks/260724_uborka-repo/` с пометкой SUPERSEDED
-- [ ] Реорганизация `series/gori-i-zhivi/` (git mv + правка ссылок)
-- [ ] Мерж c046 (кхаргский эпос «Яра», issue-122-khargi-epos)
-- [ ] Мерж c039 (навигация вне Потока, canon-039-navigatsiya-borta)
-- [ ] Мерж story-13-vklad
-- [ ] Ручной перенос enrich-piety-and-detail (c036 + mif-aysberg fix + L46/L47)
-- [ ] Ручной перенос styles-base-dedup-fix
-- [ ] Close-the-loop проверка (canon-status/decisions/ontology консистентны, ссылки не биты)
-- [ ] Финальная сверка (git status/diff --stat, бинарники целы)
-- [ ] Мерж рабочей ветки в main + push (прямая авторизация владельца)
-- [ ] Удаление разобранных/мёртвых веток на origin
-- [ ] results.md + отчёт владельцу
+- [x] Реорганизация `series/gori-i-zhivi/` (git mv + правка ссылок)
+- [x] Мерж c046 (кхаргский эпос «Яра», issue-122-khargi-epos)
+- [x] Мерж c039 (навигация вне Потока, canon-039-navigatsiya-borta)
+- [x] Мерж story-13-vklad
+- [x] Ручной перенос enrich-piety-and-detail (c036 + mif-aysberg fix + L46/L47)
+- [x] Ручной перенос styles-base-dedup-fix
+- [x] Close-the-loop проверка (canon-status/decisions/ontology консистентны, ссылки не биты)
+- [x] Финальная сверка (git status/diff --stat, бинарники целы)
+- [x] Мерж рабочей ветки в main + push (прямая авторизация владельца)
+- [x] Удаление разобранных/мёртвых веток на origin (39 веток, включая случайно пропущенную
+      canon-036-khargi-xenos — найдена и разобрана дополнительно)
+- [x] results.md + отчёт владельцу
