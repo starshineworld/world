@@ -21,7 +21,6 @@ cache/
 backups/
 plans/
 plugins/
-tasks/
 *.lock
 *.tmp
 *.pid
@@ -31,6 +30,9 @@ tasks/
 !/projects/-home/
 /projects/-home/*
 !/projects/-home/memory/
+# harness-control injected session files (not project content)
+AGENTS.md
+GIT_LINK.md
 # tooling
 __pycache__/
 *.pyc

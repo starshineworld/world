@@ -38,7 +38,7 @@ Loose, frank, equal — like two co-authors who respect each other enough to be 
 
 ## Repo's dual role — what is tracked vs. ignored
 
-This directory is **also its own `CLAUDE_CONFIG_DIR`**: it holds live Claude Code runtime state (`.claude.json`, `sessions/`, `plugins/`, `cache/`, `backups/`, `shell-snapshots/`, secrets) — **all gitignored**. Only the **worldbuilding tree** is version-controlled. When committing, stage only project content (`canon/`, `series/`, `proposals/`, `wiki/`, `ontology/`, `knowledge/`, `templates/`, `notes/`, `CLAUDE.md`). Never commit runtime state, `.env`, or credentials. Note: `tasks/`, `plans/`, and `/projects/*` are gitignored — that is why the canon pipeline lives in **`proposals/`**, not `tasks/`.
+This directory is **also its own `CLAUDE_CONFIG_DIR`**: it holds live Claude Code runtime state (`.claude.json`, `sessions/`, `plugins/`, `cache/`, `backups/`, `shell-snapshots/`, secrets) — **all gitignored**. Only the **worldbuilding tree** is version-controlled. When committing, stage only project content (`canon/`, `series/`, `stories/`, `proposals/`, `tasks/`, `wiki/`, `ontology/`, `knowledge/`, `templates/`, `styles/`, `notes/`, `CLAUDE.md`). Never commit runtime state, `.env`, or credentials. Note: `plans/` and `/projects/*` are gitignored runtime state; `tasks/` is **tracked** — it is the repo's task journal (see *Task log*), distinct from the canon pipeline, which lives in **`proposals/`**.
 
 ## Architecture: canon · process · knowledge
 
@@ -180,6 +180,19 @@ The issue carries, and is kept current as work proceeds:
 - **Status** line (OPEN / IN PROGRESS / BLOCKED / DONE) + closing verdict.
 
 Conventions: title `Epic: <thing>` (or `Proposal cNNN: <thing>`); labels `epic` / `worldbuilding` / `canon-proposal`. Branches reference the issue (`#N`); commits reference it. Update the issue **in the same turn** the work advances — close-the-loop covers files; the issue covers narrative/plan. Current foundational epic: **#1**.
+
+## Task log (`tasks/`) — MANDATORY (owner rule, 2026-07-24)
+
+Every task (an epic, or any distinct non-trivial unit of work under one) also keeps its **in-repo working journal** — the cross-session place any keeper, orchestrator session, or subagent can read and append to. One folder per task:
+
+```
+tasks/YYMMDD_<серия-если-есть>_<произведение>_<короткое-название>/
+  plan.md      # план работ: чек-лист; тикать по ходу
+  log.md       # лог процесса: датированные записи — шаги, решения, сюрпризы, промежуточные результаты
+  results.md   # итог: что получилось, где лежит, что осталось / хвосты
+```
+
+Omit the series/work segments when not applicable (e.g. `tasks/260724_uborka-repo/`); use them when the task belongs to a work (e.g. `tasks/260801_gori-i-zhivi_podavala_ch03/`). Division of labor: the **GitHub issue** stays the fleet-visible "what's in flight" summary; **`tasks/`** holds the working detail (full plans, raw logs, intermediate artifacts). A dispatched subagent/session writes into the task's folder — starting substantive work without a task folder is a process bug, same as starting an epic without an issue.
 
 ## Knowledge infrastructure & retrieval
 
