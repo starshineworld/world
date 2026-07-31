@@ -41,7 +41,7 @@ Owner-развилка №1 ревизии (2026-07-31, decisions): рамка �
 | 7 | Plausibility — числа пакета (хор 300, сроки) на ROAST; механика ядра намеренно не числовая | **YES** |
 
 ## Blast radius (файлы к обновлению при CANON)
-`canon/systems/ether-methods.md` (ядро А — в блок «Горение подвижника»); `canon/systems/potok-navigatsiya.md` (Б: по-памяти-веры, связка, тихий режим); `canon/cosmology/ether-chaos.md` (Б: если заденет слышимость/рой — проверит ROAST); `canon/systems/efir-inzheneriya.md` (Г словарь); `wiki/topics/glossary.md` (Б/В/Г термины); `wiki/topics/canon-status.md`, `wiki/topics/open-questions.md` (снять пакет-строки), `notes/decisions.md`, `ontology/store.ttl` (w:proposal_c039 + концепты). Проза ч.13–15 — БЕЗ правок (канон догоняет написанное); skeleton уже UPD (f06c027).
+`canon/systems/ether-methods.md` (ядро А — в блок «Горение подвижника»); `canon/systems/potok-navigatsiya.md` (Б: по-памяти-веры, связка, тихий режим); `canon/cosmology/ether-chaos.md` (Б: если заденет слышимость/рой — проверит ROAST); `canon/systems/efir-inzheneriya.md` (Г словарь); `wiki/topics/glossary.md` (Б/В/Г термины); `wiki/topics/canon-status.md`, `wiki/topics/open-questions.md` (снять пакет-строки), `notes/decisions.md`, `ontology/store.ttl` (w:proposal_c039 + концепты). Проза ч.13–15 — одна словарная правка ч.14 («всё намоленное под пломбу» → «под затвор») — УЖЕ ВНЕСЕНА в рабочий файл ch14-v3.md 2026-07-31 как хвост S3-свипа Фазы A (ссылка драфтера на ch14-v1 — legacy-файл, не рабочий); прочее БЕЗ правок, канон догоняет написанное; skeleton уже UPD (f06c027).
 
 ## Критерии
 - **Acceptance:** ROAST R1 (canon-checker + engineer-geek + mirror-тема) — блокирующие сняты; R2 независимый прогон — 0 blocking; после этого пакет уходит владельцу на вердикт CANON.
@@ -49,7 +49,7 @@ Owner-развилка №1 ревизии (2026-07-31, decisions): рамка �
 
 ## Ход
 - [x] PROPOSE (этот файл), гейты подписаны
-- [ ] DRAFT (drafts/canon-blocks.md — голос Свода, prose-drafter)
-- [ ] ROAST R1 (3 линзы) → фиксы
-- [ ] ROAST R2 (независимый) 
-- [ ] Пакет владельцу на вердикт
+- [x] DRAFT (drafts/canon-blocks.md — голос Свода, prose-drafter)
+- [x] ROAST R1 (canon К-МЕРЖУ-после-фиксов + engineer REVISE + mirror REVISE-лёгкий) → все фиксы внесены (драфт v2)
+- [x] ROAST R2 (независимый canon-checker): 1 word-blocking («единственная оговорка» — их две) + 7 миноров — все внесены при подготовке к вердикту (драфт v3), по прецеденту c038
+- [ ] **Пакет владельцу на вердикт — ГОТОВ** (drafts/canon-blocks.md v3)
