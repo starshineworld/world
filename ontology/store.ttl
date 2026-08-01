@@ -1693,3 +1693,39 @@ w:concept_podvizhka_nad_mirom a w:Concept ; rdfs:label "Подвижка над 
     w:summary "Новый раздел ether-chaos (7 статей, голос космологический с бытовой фактурой): подвижка (рубец поплыл, сектор в половодье) — беда ЧАСТАЯ против редкого прорыва; большинство беженцев державы — беженцы подвижки. Счёт один по порядку, разный по тяжести: (1) мир садится на голодный паёк — ОТРЕЗАЕТСЯ (валы рвут тропы, окно уступами; город тускнеет по кварталам); (2) монахов слепит на месте (хроническая Рана-слепота; молёное поле проседает); (3) твари сочатся на землю (мелочь роями — казённый огонь по периметрам; крупная — на самое намоленное; выпитый выселок); (4) поле выходит из берегов (врёт то, что читает Поток; немое железо техпола работает, c033); (5) обительский свет — плотина и мишень разом; (6) людской счёт наружу и внутрь теми же узкими ушками; (7) схлынуло — не зажило (глухие пятна, выстуженные полосы, отчитка ослепших месяцами; рубец поплывёт опять). Фактурная опора дампов-обрывков беженцев в ранних главах «Смотрителя» (whole-book-notes п.21)." ;
     w:canonFile "canon/cosmology/ether-chaos.md" ; w:introducedBy w:proposal_c038 ; w:status "CANON" .
 w:concept_podvizhka_nad_mirom w:relatedTo w:concept_polovode, w:concept_polovode_temp, w:concept_tvari_proryva, w:concept_dyra_tishiny, w:concept_molyonoe-pole, w:concept_namolenny_zapas, w:location_zaryan .
+
+# ============================================================
+# c039 — Служение зажигает: пакет (исключение предела горения · канон-пакет ч.14/ч.15 · словарная правка Фазы A)
+# ============================================================
+w:proposal_c039 a w:Proposal ; rdfs:label "c039 — Служение зажигает: пакет (подвиг-служение зажигает намоленное горение мирянина — исключение предела к c038 · канон-пакет ч.14/ч.15 · словарная правка Фазы A)" ; w:hasVerdict w:CANON ; w:updated "2026-08-01"^^xsd:date .
+
+# --- Ключевые концепты c039 (термины пакета живут в глоссарии; сюда — несущие узлы) ---
+w:concept_sluzhenie_zazhigaet a w:Concept ; rdfs:label "Служение зажигает («у отдавших сверх меры — так бывает»)" ;
+    w:summary "Подвиг-служение = КРАЙНЕЕ делание: мирянин в пределе отдачи ЗАТЛЕВАЕТ намоленным — свет его дела встаёт подлинным и может стоять дольше всякого счёта по расходу (ether-methods, подблок при «Горении подвижника»; исключение предела к c038 «сами горят только монахи»). Четыре ограничителя: (1) норма цела — мирянин НЕ самосветится, у подлинно отдавших чаще НЕ встаёт; (2) не воспроизводимо — не техника, не награда, не чин, желанием не вызывается; (3) телесная цена c030 (срыв-черпание) никуда не девается — свет платы не отменяет; (4) МЕХАНИКА МИРУ НЕИЗВЕСТНА — народное поверье («у отдавших сверх меры — так бывает»), Церковь объяснения не канонизировала; в прозе только показ. Рамка финала ч.14–15 «Смотрителя». Памятка mirror R1: «мера чина — отданное, не чин отдавшего» героям в прозу не цитировать." ;
+    w:canonFile "canon/systems/ether-methods.md" ; w:introducedBy w:proposal_c039 ; w:appearsIn w:work_smotritel ; w:status "CANON" .
+w:concept_sluzhenie_zazhigaet w:relatedTo w:concept_gorenie_podvizhnika, w:concept_slyshimost_dvuhosnaya, w:concept_smotritel, w:concept_othodnaya .
+
+w:concept_pamyat_very a w:Concept ; rdfs:label "По памяти веры (обратное чтение хоженой тропы)" ;
+    w:summary "Обратное чтение хоженой рядовой тропы БЕЗ пеленга (potok-navigatsiya, уточнение к c032): только СВОЁ СВЕЖЕЕ сквозное чтение (счёт на дни — чтение стынет, как след), только тихое поле, живой мирской промер, хор-подпор. Маяка НЕ заменяет: буря, рваньё, порог без своей опоры-чтения — только по пеленгу (ограничители владельца №61–62: возврат объясняется не «тихое поле читается само» — это обесценило бы маяк). Суб-строка Б-0а (включена владельцем): большой подлинный свет садит зрение веры смотревшего — прозой не объяснять. Несущая механика возврата конвоя ч.14 «Смотрителя»." ;
+    w:canonFile "canon/systems/potok-navigatsiya.md" ; w:introducedBy w:proposal_c039 ; w:appearsIn w:work_smotritel ; w:status "CANON" .
+w:concept_pamyat_very w:relatedTo w:concept_nyrok, w:concept_peleng, w:concept_mayak_stantsiya, w:concept_monah_navigator, w:concept_namolennaya_tropa, w:concept_hor_podpor .
+
+w:concept_svyazka a w:Concept ; rdfs:label "Связка / общее чтение (нырок малых бортов под одним чтением)" ;
+    w:summary "Флотский аварийный приём под рукой старшего навигатора (potok-navigatsiya, уточнение к c032): нырок малых бортов КУЧЕЙ — стенка к стенке, малым ходом (одно чтение кроет лишь вплотную; тяжёлый в связку не встаёт — масса и след рвут чтение) — под ОДНИМ чтением навигатора, идущего в связке. Чтение можно раздать, нить — только живая, изнутри; один счёт на всех — и одна ошибка на всех. Ч.14 «Смотрителя»." ;
+    w:canonFile "canon/systems/potok-navigatsiya.md" ; w:introducedBy w:proposal_c039 ; w:appearsIn w:work_smotritel ; w:status "CANON" .
+w:concept_svyazka w:relatedTo w:concept_nyrok, w:concept_monah_navigator, w:concept_pamyat_very .
+
+w:concept_tihiy_rezhim a w:Concept ; rdfs:label "Тихий режим (ордерная форма правила темноты)" ;
+    w:summary "Ордерная форма правила темноты (potok-navigatsiya): антенны в минимум, переговоры служебные, горение до искры, намоленное под затвор, ход только по слову командира. Строевое обобщение станционного гашения ч.12 на ордер; опора проводки ч.14 «Смотрителя»." ;
+    w:canonFile "canon/systems/potok-navigatsiya.md" ; w:introducedBy w:proposal_c039 ; w:appearsIn w:work_smotritel ; w:status "CANON" .
+w:concept_tihiy_rezhim w:relatedTo w:concept_slyshimost_dvuhosnaya, w:concept_stavets, w:concept_dyra_tishiny .
+
+w:concept_othodnaya a w:Concept ; rdfs:label "Отходная по отдавшему сверх меры («Владыко света, приими…»)" ;
+    w:summary "Чин по отдавшему себя сверх меры — мирянину наравне с монахом (ether-methods, блок горения подвижника): «Владыко света, приими отдавшего сверх меры своей…» — первые слова чина; читается службой, где застало (и в открытом канале). Полный чин канонично НЕ раскрыт. Ч.14 «Смотрителя»." ;
+    w:canonFile "canon/systems/ether-methods.md" ; w:introducedBy w:proposal_c039 ; w:appearsIn w:work_smotritel ; w:status "CANON" .
+w:concept_othodnaya w:relatedTo w:concept_sluzhenie_zazhigaet, w:concept_gorenie_podvizhnika ; w:governedBy w:faction_church .
+
+w:concept_hor_podpor a w:Concept ; rdfs:label "Хор-подпор («хор не вёл — подпирал»)" ;
+    w:summary "Голоса строя (годятся мирянские экипажи) под чтением навигатора (potok-navigatsiya, при «по памяти веры»): хор НЕ ведёт и НЕ читает — подпирает присутствием, на пороге ДО нырка; вера одна — читающего. НЕ хоровой перечерп (не поёт выработку) — присутствие, не пение. Ограничитель владельца №62. Ч.14 «Смотрителя»." ;
+    w:canonFile "canon/systems/potok-navigatsiya.md" ; w:introducedBy w:proposal_c039 ; w:appearsIn w:work_smotritel ; w:status "CANON" .
+w:concept_hor_podpor w:relatedTo w:concept_pamyat_very, w:concept_monah_navigator, w:concept_choral_perecherp .
