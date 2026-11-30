@@ -21,7 +21,6 @@ cache/
 backups/
 plans/
 plugins/
-tasks/
 *.lock
 *.tmp
 *.pid
