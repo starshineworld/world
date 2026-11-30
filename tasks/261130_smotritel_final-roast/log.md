@@ -87,3 +87,9 @@
 - ВСЕ 5 ЛИНЗ СОБРАНЫ. Сведение: 19 текстовых blocking (все — строки/полфразы, ни одна не
   требует пересборки сцен) + 1 процессный блокер (гравитяга-канон). Вердикт: REVISE —
   см. results.md.
+
+- Сведение завершено: results.md (вердикт REVISE, F1–F21). decisions.md — строка вердикта;
+  open-questions.md — гравитяга-долг (F21). Попутно починен stale .gitignore ветки (правило
+  `tasks/` снято — на main tasks/ трекается). Коммент в issue #86:
+  https://github.com/starshineworld/world/issues/86#issuecomment-7285235020
+- Коммит 13acab7 в book-smotritel (+ этот довоз тиков), отчёт владельцу отправлен.

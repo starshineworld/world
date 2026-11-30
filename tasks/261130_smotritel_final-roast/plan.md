@@ -19,9 +19,9 @@ substantial-proposal из CLAUDE.md.
 - [x] 3. Свести находки, разделить blocking / non-blocking, отсеять вкусовщину от дефектов
 - [x] 4. Явный вердикт: финальная версия ДА/НЕТ; если нет — конкретный список правок (глава/место/что)
 - [x] 5. results.md в этой папке; `notes/decisions.md` — строка вердикта; блокеры → `wiki/topics/open-questions.md` (если будут)
-- [ ] 6. Коммент в GitHub issue #86 с итоговым статусом
-- [ ] 7. Коммит в ветку `book-smotritel` (не main, без force)
-- [ ] 8. Отчёт владельцу через send_message (sess-d8990d990d5142639a4efdd31f0dcae0)
+- [x] 6. Коммент в GitHub issue #86 с итоговым статусом
+- [x] 7. Коммит в ветку `book-smotritel` (не main, без force)
+- [x] 8. Отчёт владельцу через send_message (sess-d8990d990d5142639a4efdd31f0dcae0)
 
 ## Материал
 
