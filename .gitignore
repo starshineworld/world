@@ -30,6 +30,9 @@ plugins/
 !/projects/-home/
 /projects/-home/*
 !/projects/-home/memory/
+# harness-control injected session files (not project content)
+AGENTS.md
+GIT_LINK.md
 # tooling
 __pycache__/
 *.pyc
@@ -37,3 +40,7 @@ __pycache__/
 .rag/
 .DS_Store
 debug/
+.claude/worktrees/
+settings.json
+.last-update-result.json
+.last-cleanup
