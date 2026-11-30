@@ -63,7 +63,7 @@ updated: 2026-11-30
 | 3 | Dead-end adjacency — похожая идея уже отвергалась? | **NO prior kill** (проверено: dead-ends.md, open-questions.md, glossary.md — чисто) |
 | 4 | Scope — одно решение? | **YES** — одно следствие одного параграфа одного файла |
 | 5 | Thematic fit — служит премизе/тону? | **YES** — усиливает инженерную/ремесленную текстуру навигации (числа, расчёт, цена ошибки), ровно то, за что отвечает §1 |
-| 6 | Blast radius — какие файлы это forces обновить? | `canon/systems/potok-navigatsiya.md` (§1, +абзац); `wiki/topics/glossary.md` (термины «разбег», «нырок-захват»); `ontology/store.ttl` (новый concept + introducedBy c049); `wiki/topics/canon-status.md` |
+| 6 | Blast radius — какие файлы это forces обновить? | `canon/systems/potok-navigatsiya.md` (§1, +абзац, +коинажи «разбег»/«захват»); `wiki/topics/glossary.md` (термины «разбег», «захват»); `ontology/store.ttl` (новый concept + introducedBy c049); `wiki/topics/canon-status.md` |
 | 7 | Plausibility — числа/геометрия внутренне состоятельны? | **YES** — «разбег ≥ глубина прыжка» — простое, проверяемое инженерами-читателями правило, согласуется с численным эпизодом ч.9 (карман 1.5 км, лоскуты короче нужного разбега) |
 
 Все гейты YES → proceed to DRAFT.
