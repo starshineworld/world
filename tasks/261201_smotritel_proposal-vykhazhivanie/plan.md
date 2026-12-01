@@ -39,10 +39,10 @@
       Р1 + повторный проход после фиксов.
 - [x] 10. VERDICT: `verdict.md`.
 - [x] 11. Внести ратифицированный текст в `canon/systems/potok-navigatsiya.md` + Лог (одна строка).
-- [x] 12. CLOSE-THE-LOOP: `canon-status.md`; `glossary.md` (новый термин «выхаживание нити»);
+- [ ] 12. (в работе — librarian) CLOSE-THE-LOOP: `canon-status.md`; `glossary.md` (новый термин «выхаживание нити»);
       `ontology/store.ttl`; `open-questions.md` п.17 → ЗАКРЫТ со ссылкой на c050;
       `notes/decisions.md`; `notes/lessons.md` (если выйдет урок).
-- [x] 13. `results.md` + push ветки. PR НЕ открывать.
+- [ ] 13. `results.md` готов; push ветки ветки. PR НЕ открывать.
 
 ## Что проверить отдельно (риски, замеченные при чтении — под этот материал)
 
