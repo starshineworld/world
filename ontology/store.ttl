@@ -2315,3 +2315,10 @@ w:concept_zahod_nazad w:relatedTo w:concept_efir_radar, w:concept_para_na_povodu
 
 # Явная связь-РАЗЛИЧИЕ: c051 помечает область действия c048-связки, по существу её не меняя.
 w:concept_svyazka w:relatedTo w:concept_para_na_povodu .
+
+# c051, довесок после вердикта (находки canon-checker'а ветки smotritel-etap2-svyazka):
+# подхват повода не есть вторая нить + узкое исключение к норме «смотритель не ведёт борт за руку».
+w:concept_podhvat_ne_vtoraya_nit a w:Concept ; rdfs:label "Подхват повода — не вторая нить (c051)" ;
+    w:summary "КЛАУЗА c051 (внесена после вердикта, по находке canon-checker'а прозной ветки). Повод накалом ДЕРЖАТ, А НЕ СТАВЯТ: нить-пеленг маяк по-прежнему кладёт одному борту за раз (c050), и повод в этот счёт НЕ ИДЁТ — он уже лежит, положенный верой, и живой конец у него свой. Оттого смотритель может светить поводу ведомого, ПОКУДА НА ЕГО ЕДИНСТВЕННОЙ НИТИ СТОИТ ВЕДУЩИЙ: нитей у маяка по-прежнему одна. Закрывает узел, который в прозе ч.7 виден прямо (S3: ведущий зависло на своём пеленге, и тем же моментом накал идёт на связную ведомой) и которого правило эксклюзивности нити само по себе не покрывало. ОТЛИЧАТЬ от остаточного открытого вопроса о судьбе маячного якоря УШЕДШЕГО борта: здесь ведущий ещё У ПОРОГА, и нить его стоит." ;
+    w:canonFile "canon/systems/potok-navigatsiya.md" ; w:introducedBy w:proposal_c051 ; w:appearsIn w:work_smotritel ; w:status "CANON" .
+w:concept_podhvat_ne_vtoraya_nit w:relatedTo w:concept_para_na_povodu, w:concept_povod, w:concept_peleng, w:concept_mayak_stantsiya, w:concept_smotritel .
