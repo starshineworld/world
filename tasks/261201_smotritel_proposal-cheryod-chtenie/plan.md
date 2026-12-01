@@ -30,26 +30,26 @@
 - [x] L59 применён: грep механики по ВСЕМУ корпусу прозы «Смотрителя» (15 глав), не «есть ли упоминания»
 
 ### Этап 1 — PROPOSE
-- [ ] `proposal.md`: вопрос, почему сейчас, варианты, 7 гейтов с подписями, blast radius — ЧЕСТНЫЙ
+- [x] `proposal.md`: вопрос, почему сейчас, варианты, 7 гейтов с подписями, blast radius — ЧЕСТНЫЙ
       (что правка ЗАСТАВЛЯЕТ изменить, а не что я собираюсь редактировать)
-- [ ] kill-early: сверка с `canon-rules.md` и `dead-ends.md`
+- [x] kill-early: сверка с `canon-rules.md` и `dead-ends.md`
 
 ### Этап 2 — DRAFT
-- [ ] `drafts/c052-canon.md`: правка одного предложения c048 + новый подраздел §2, голос Свода/инженерный
-- [ ] область ложности клаузы названа ЯВНО (требование задачи)
+- [x] `drafts/c052-canon.md` (р.4 итоговая; р.1 и р.2 убиты ROAST'ом): правка одного предложения c048 + новый подраздел §2, голос Свода/инженерный
+- [x] область ложности клаузы названа ЯВНО (требование задачи)
 
 ### Этап 3 — ROAST (substantial → адверсариальный субагент обязателен)
-- [ ] R1, три линзы параллельно: `canon-checker` + `engineer-geek` + `continuity-checker`
-- [ ] редакция 2 по блокирующим
-- [ ] **независимый второй проход** (substantial-требование): свежие линзы, не видевшие R1
+- [x] R1, три линзы параллельно: `canon-checker` + `engineer-geek` + `continuity-checker`
+- [x] редакции 2–4 по блокирующим (46 blocking, принято 46)
+- [x] **независимый второй проход** (substantial-требование): свежие линзы, не видевшие R1
 
 ### Этап 4 — VERDICT + close-the-loop
-- [ ] `verdict.md`
-- [ ] `wiki/topics/canon-status.md`, `glossary.md`, `open-questions.md`, `ontology/store.ttl`, `notes/decisions.md`
-- [ ] порядок ратификации и union-конфликты описаны в `results.md`
+- [x] `verdict.md` — CANON
+- [x] `wiki/topics/canon-status.md`, `glossary.md`, `open-questions.md`, `ontology/store.ttl`, `notes/decisions.md`
+- [x] порядок ратификации и union-конфликты описаны в `results.md`
 
 ### Этап 5 — сдача
-- [ ] push, summary/plan, `done_at=now`, `send_message` на sess-d8990d990d5142639a4efdd31f0dcae0
+- [x] push, summary/plan, `done_at=now`, `send_message` на sess-d8990d990d5142639a4efdd31f0dcae0
 
 ## Что в этой ветке НЕ делаю (сознательно)
 - `stories/` — ни одного файла (условие задачи); прозные долги передаю текстом в `results.md`
