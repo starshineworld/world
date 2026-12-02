@@ -33,6 +33,7 @@ plugins/
 # harness-control injected session files (not project content)
 AGENTS.md
 GIT_LINK.md
+.harness/
 # tooling
 __pycache__/
 *.pyc
@@ -44,3 +45,4 @@ debug/
 settings.json
 .last-update-result.json
 .last-cleanup
+.harness/
