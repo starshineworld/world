@@ -45,3 +45,4 @@ debug/
 settings.json
 .last-update-result.json
 .last-cleanup
+.harness/

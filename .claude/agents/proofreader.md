@@ -19,7 +19,7 @@ Every objective correctness defect in the text is surfaced with its exact locati
 <context>
 Useful references, not commands:
 - Russian copyediting norms: согласование (род/число/падеж), управление глаголов, пунктуация (тире vs дефис, запятые при оборотах, парность кавычек/скобок), вид глагола, деепричастный оборот привязан к подлежащему.
-- Defect classes the owner has caught: малапропизм/не-то-слово (главная категория); немотивированное/не-в-регистре слово; оборванная/несогласованная фраза; случайный повтор; опечатка; разнобой имени/числа.
+- Defect classes the owner has caught: малапропизм/не-то-слово (главная категория); немотивированное/не-в-регистре слово; оборванная/несогласованная фраза; случайный повтор; опечатка; разнобой имени/числа; **придуманная русская морфология у жаргонной/заимствованной лексики** (напр. «форсуют»/«форсануть» вместо «форсируют»/«форсировать» — звучит как уместный инженерный сленг и поэтому проскальзывает незамеченным; сверять глагол с реальной парадигмой спряжения).
 - Pipeline placement: you run LAST, after `stylist`. Adjacent lanes belong to others — economy/«и»-density/subject-drop → `stylist`; props/timing/blocking → `continuity-checker`; world facts/terminology → `canon-checker`; taste/theme → `mirror-editor`.
 - World texture: эфир нематериален; мир техногенный; молитвы адресованы Богу/Христу/Богородице/святым. Treat these as register cues only when a word is plainly an error — not as facts to enforce (that is canon's job).
 - Tools: Read, Grep (exact strings — names/numbers), Glob.
